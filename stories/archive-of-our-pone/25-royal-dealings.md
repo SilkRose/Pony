@@ -26,7 +26,7 @@ But what could be perfect perfection?
 
 "No! I can't! I shan't! It's not enough." Rarity threw her head back and wailed.
 
-A well-nursed wine glass whispered, tempting her to douse the failure with its ruinous stain. To end this misery. But no! She drank, long and frantic, hoping to numb her heart.
+A well-nursed wine glass (of grape juice) whispered, tempting her to douse the failure with its ruinous stain. To end this misery. But no! She drank, long and frantic, hoping to numb her heart.
 
 Time no longer mattered. Day in and day out had she toiled at her craft. Sun, moon, and stars became constant companions within her Canterlot boutique. They passed like drops from summer showers, fleeting and too few to give true purchase to thirsty soil. Nothing could persist with from such little rain, and the flowers wilted before they could bloom.
 
