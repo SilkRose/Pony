@@ -16,12 +16,11 @@ Twilight’s ears perked up.
 
 Twilight took the notebook with her own magic and opened it, deciding to read the note out loud first.
 
-> [!note] Cadance's Letter
 > *Dear Twilight Sparkle,*
 >
 > *I got your friends’ message, and as luck would have it, I was already in the middle of writing my memoirs.*
 >
-> *Well, actually, it wasn’t really my idea. Princess Celestia wanted me to write them as part of my royal duties.I can’t say I was very excited about it at first, but once I started writing and remembering all those things from years ago. I actually began to enjoy it.*
+> *Well, actually, it wasn’t really my idea. Princess Celestia wanted me to write them as part of my royal duties. I can’t say I was very excited about it at first, but once I started writing and remembering all those things from years ago. I actually began to enjoy it.*
 >
 > *So, I thought I might as well send you the draft. I figured you could proofread it for me, since I know how much you love reading, and I trust you to catch anything I might have missed.*
 >
@@ -55,14 +54,12 @@ With that settled, Twilight finally began reading to herself.
 
 The faint smell of lavender brought back memories of when she was just a little filly, and when she noticed the small drawing of a toy soldier at the top of the page, she started to get an idea of what this particular memory might be about.
 
-> [!quote] Cadance's Memoir
 > I loved foalsitting. Apologies, my dear readers, you’ve probably read that sentence hundreds of times throughout this book.
 
 Twilight chuckled.
 
 *Forty-two times, to be precise,* she thought.
 
-> [!quote] Cadance's Memoir — Continued
 > But it wasn't always easy, even with my favourite little filly. Still, her unique talents at such a young age helped the younger me understand something important about myself.
 >
 > “Twilight! Are you in Shining Armor's room again?! You know you're not supposed to go in there, even when we're playing hide-and-seek!”
