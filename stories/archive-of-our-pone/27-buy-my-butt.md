@@ -48,7 +48,7 @@ Pinkie grinned. "It is!"
 
 Rarity giggled. "Of course, darling. I'm curious about how it would turn out myself."
 
-> "Its so soft!"
+> "It's so soft!"
 >
 > Rarity blushed. "It matches you exactly."
 >
@@ -104,7 +104,9 @@ Rarity gave her a look.
 
 > Even Twilight Sparkle bought one. "I like the idea of having something to remind me of you in my bed," she said.
 >
-> Pinkie completely sold out on her first day. Unfortunately, her luck would not last. The next day, right across from her cushion stand setup, Pinkie saw another. It claimed to sell 'Princess Pillows.'
+> Pinkie completely sold out on her first day.
+>
+> Unfortunately, her luck would not last. The next day, right across from her cushion stand setup, Pinkie saw another. It claimed to sell 'Princess Pillows.'
 >
 > Worst of all, it was run by Flim and Flam.
 >
