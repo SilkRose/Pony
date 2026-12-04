@@ -36,19 +36,19 @@ They’re both confident, they’re both mares, they have so much in common! See
 
 Rainbow Dash would be aghast if she didn’t say yes to a duel of wits! So she says, “Obviously I’ll have some competition!” She’d get so close to Applejack that their muzzles nearly touch, glaring at her. “Race to the barn and back; fastest wins.”
 
-Applejack would smirk, eyeing the blue Pegasus suspiciously. “No funny business?”
+Applejack would smirk, eyeing the blue pegasus suspiciously. “No funny business?”
 
 “None of the sort!”
 
 “You’re on!”
 
-They’d start racing immediately, dashing off from the tree they met at and heading toward the barn. Applejack would buck at trees as she passed, trying to throw Rainbow Dash off the trail, but the mare is far too clever to fall for that! Instead, she catches plenty of the apples and sends them hurtling down toward the orange Earth Pony, cackling as one of them strikes her flank and makes her stumble.
+They’d start racing immediately, dashing off from the tree they met at and heading toward the barn. Applejack would buck at trees as she passed, trying to throw Rainbow Dash off the trail, but the mare is far too clever to fall for that! Instead, she catches plenty of the apples and sends them hurtling down toward the orange earth pony, cackling as one of them strikes her flank and makes her stumble.
 
 “Gotcha!” Rainbow would gloat, slowing down to keep pace as she teased her friend. “No way you’ll beat the fastest pony in Equestria!”
 
 “Oh yeah?” Applejack isn’t one to turn down a challenge, even amidst another. She sees the great big apple tree, the one the family has to harvest as a team every year, and she winds up as Rainbow Dash heads straight for it, “How sure are you about that, Dashy?” 
 
-Before Rainbow can even consider what’s coming her way, Applejack bucks the tree, and about a hundred apples pour down from the leaves, knocking the Pegasus off course and giving Applejack a head start toward the barn.
+Before Rainbow can even consider what’s coming her way, Applejack bucks the tree, and about a hundred apples pour down from the leaves, knocking the pegasus off course and giving Applejack a head start toward the barn.
 
 “You cheat!” Rainbow cries, jumping out of the apple avalanche with a wicked smile on her face. Applejack is too busy laughing to listen. She taps the barn and turns on her hoof, sprinting back toward the tree they came from.
 
@@ -58,7 +58,7 @@ In the end, Applejack wins by a second; no more funny business on the return tra
 
 Applejack would look up with fondness in her eyes as she nods alongside Rainbow, “Yeah. I think I do.”
 
-And then they would kiss! But I’m bad at writing romance. I should ask Cheerilee for advice there, or maybe Sweetie Bell! She’s great with romance! In fact, I think she wrote one about Rarity, but I’ll have to check.
+And then they would kiss! But I’m bad at writing romance. I should ask Cheerilee for advice there, or maybe Sweetie Belle! She’s great with romance! In fact, I think she wrote one about Rarity, but I’ll have to check.
 
 Okay, Diary! I’ve gotta get back to chores now. Bye!!
 
