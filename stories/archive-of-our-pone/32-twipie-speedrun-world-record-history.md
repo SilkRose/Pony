@@ -122,7 +122,7 @@ The two leaned forward and their lips met. They held it for a while, and when it
 
 ***
 
-## Filing Feelings
+## Filing Feelings (Needs a better name?)
 
 Twilight Sparkle stood in the middle of Pinkie's Party Planning Cave. She was looking for a clue of where to find Pinkie.
 
@@ -183,6 +183,92 @@ Twilight leaned in and they kissed.
 After the kiss, Pinkie asked, "Will you go out with me?"
 
 Twilight hugged Pinkie. "Yes!"
+
+***
+
+## (Needs a name?)
+
+Pinkie Pie had a crush on her best friend Twilight Sparkle.
+
+Did she know how she was going to ask her friend out? Well, no.
+
+But she did know her best friend was super-duper cute, and pretty, and smart, and nice, and thoughtful, and the best pony ever!
+
+Yes, she loved Twilight, she just needed to tell her about these amazing feelings she was keeping secret inside her.
+
+But she was a little tiny bit scared though.
+
+Pinkie was worried her friend wouldn't feel the same way.
+
+Still, she knew she had to ask Twilight out eventually.
+
+Luckily, Twilight had asked her to come over and help her sort books.
+
+This did surprise Pinkie though, as usually she wasnt very helful when it came to sorting books.
+
+She didn't mind though, she loved helping her friends, especially Twilight.
+
+She made her way pronto over to Twilight and materialized out of a book laying on the floor.
+
+Twilight didn't react and just hugged Pinkie.
+
+"Pinkie, I'm so glad to see you!"
+
+Pinkie smiled and returned the hug. "Me too!"
+
+Twilight said in a worried tone, "Pinkie, I actually didn't need help with my books, but I do have something I need to ask you."
+
+"Oh, what is it?"
+
+Twilight tried to explain her feelings for Pinkie, but she kept stalling and stammering.
+
+Luckily for her, Pinkie told her about her own feelings.
+
+"Twilight, I have a super big crush on you… I really like you and I want to hold your hoof and kiss you like a lot, like a lot a lot."
+
+Both mares blushed as Twilight replied, "I want that too."
+
+They leaned in and shared their first kiss. It was magical and super cute!
+
+***
+
+## (Needs a name?)
+
+Their enemies had won. The world was over. There was nothing left for Twilight and her friends.
+
+The world would be destroyed, perhaps even the whole universe.
+
+but alas, nothing could stop the future…
+
+Well, nothing but the most amazing-est awesome cute pretty cool couple ever!
+
+Yes, that's right, all they had to do was get Twilight and Pinkie together and the world would be saved!
+
+How you might ask, I'll explain.
+
+Twilight is super duper smart, and very cute.
+
+Pinkie is super duper cute, and very cute.
+
+They ***need*** to date, otherwise the whole everything will explode, okay?
+
+Rarity pleaded with Twilight. "Darling, you need to kiss her, please. Don't you see how adorable she is?"
+
+Rainbow rallied Pinkie. "Listen Pinks, you need to go over there and kiss Twilight like you've never kissed anypony ever before!"
+
+Applejack gave Twilight a pep talk. "I don't know if you got them there feelings for Pinkie, but you need to kiss her real good to save our friends, ya hear?"
+
+Fluttershy hugged Pinkie. "I would kiss her for you if I could."
+
+They both agreed to try this absolutely crazy adorable idea.
+
+Twilight leaned in to kiss.
+
+Pinkie followed suit.
+
+Their lips met and…
+
+The world exploded from the sheer amount of cuteness, oh my gosh!!!!!1
 
 ***
 
