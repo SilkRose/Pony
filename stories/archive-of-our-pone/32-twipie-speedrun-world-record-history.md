@@ -34,13 +34,7 @@ Nopony had any further comments, so Twilight began the reading…
 >
 > For this first story I decided the cutoff for short was one thousand words. This story is also glitch-less, but that'll be explained with a later story.
 >
-> So, without further comment, the first story: $STORY by Silk Rose.
-
-***
-
-## $STORY
-
-
+> So, without further comment, the first story: Mathematical Match by Silk Rose.
 
 ***
 
@@ -60,7 +54,7 @@ After Twilight had finished, she answered, "It says we have a fifty percent chan
 
 She started frantically adjusting the numbers and redoing the calculations.
 
-Pinkie's cuteness level was adjusted from ten out of ten to an eleven.
+Pinkie's cuteness level was adjusted from nine out of ten to a ten.
 
 Twilight's cuteness also increased from a six to a seven. Which Pinkie disagreed with. Clearly it should be higher.
 
@@ -80,7 +74,13 @@ Pinkie studied the chalkboard, trying to decipher the meaning and flow on the ma
 
 After Twilight tried and failed to make the percentage go up, Pinkie picked up a piece of chalk and started to help.
 
+Pinkie explained, "Some of these numbers should go even higher!"
+
 Twilight's cuteness level was changed to an eleven out of five.
+
+Twilight looked confused. "But that doesn't make sense."
+
+Pinkie just continued to adjust the numbers.
 
 Pinkie's desire for romance was changed to a ten out of seventeen.
 
@@ -89,6 +89,8 @@ Twilight changed her own to the same.
 Pinkie changed Twilight's kiss-ability to one hundred out of ten. Which made Twilight blush.
 
 Twilight changed Pinkie's hug-ability to one thousand out of ten. Which made Pinkie giggle.
+
+More numbers were changed as they each giggled and peeked blushes on the other's face.
 
 They were both having a lot of fun by now, with blushes firmly planted on their faces.
 
