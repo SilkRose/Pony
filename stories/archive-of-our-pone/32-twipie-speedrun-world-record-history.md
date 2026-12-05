@@ -34,7 +34,13 @@ Nopony had any further comments, so Twilight began the reading…
 >
 > For this first story I decided the cutoff for short was one thousand words. This story is also glitch-less, but that'll be explained with a later story.
 >
-> So, without further comment, the first story: Mathematical Match by Silk Rose.
+> So, without further comment, the first story: $STORY by Silk Rose.
+
+***
+
+## $STORY
+
+
 
 ***
 
@@ -103,6 +109,70 @@ After the hug was over, Pinkie asked something she's wanted to for quite a while
 Twilight answered bashfully, "Yes."
 
 The two leaned forward and their lips met. They held it for a while, and when it was over they both smiled and giggled at each other like a pair of schoolgirls.
+
+***
+
+## Filing Feelings
+
+Twilight Sparkle stood in the middle of Pinkie's Party Planning Cave. She was looking for a clue of where to find Pinkie.
+
+Pinkie had given her a post it note that said:
+
+> Twilight, I hid something in my party planning cave, if you find it I'll give you a ~~kis~~ surprise!
+>
+> Pinkie
+
+Twilight didn't know what the surprise was, but she did know what she hoped that crossed out word was: *kiss*.
+
+She had looked everywhere she thought to look, and was now lost.
+
+Twilight and Pinkie had been getting closer over the last few weeks. Their relationship was about to start in earnest, Twilight just had to find Pinkie and get over her anxiety and ask her out.
+
+As Twilight looked around at all the filing cabinets, she realized her mistake.
+
+*I've been trying to find the clue as if I organized everything here.*
+
+*I need to search like Pinkie!*
+
+Twilight pictured Pinkie in her mind. She saw her coming down the slide and bouncing into the cave.
+
+Pinkie bounced seven times before stopping in front of a random filing cabinet. She opened a drawer and then shut it again. Then she bounced two more times to another secluded filing cabinet.
+
+Twilight made her way to that cabinet and continued her imagination.
+
+Pinkie opened the filing cabinet and pulled out a folder labeled *Twilight Sparkle, the cutest most prettiest mare ever, who I have a secret crush on*.
+
+Pinkie put something in the folder and put it back before looking around for anypony. "Hi, Twilight."
+
+Twilight replied to her own imagination, "Hi, imaginary Pinkie."
+
+Imaginary Pinkie said, "You're cute!"
+
+Twilight blushed and shook her head before opening the same folder and finding the clue.
+
+> Twilight, I agree with your imaginary version of me, you're so cute!
+>
+> I'm at your house. Come see me!
+>
+> Pinkie
+
+Twilight continued to blush as she teleported home.
+
+Soon after she found herself wrapped in a hug from Pinkie. "Twilight!"
+
+Twilight hugged back. "Pinkie!"
+
+After the hug was over, Pinkie asked as a blush formed on her face, "Can I give you your surprise now?"
+
+Twilight answered, "If it's what I think it is yes."
+
+Pinkie slowly leaned in waiting for Twilight to do the same before committing.
+
+Twilight leaned in and they kissed.
+
+After the kiss, Pinkie asked, "Will you go out with me?"
+
+Twilight hugged Pinkie. "Yes!"
 
 ***
 
