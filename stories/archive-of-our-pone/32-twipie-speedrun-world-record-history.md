@@ -176,6 +176,83 @@ Twilight hugged Pinkie. "Yes!"
 
 ***
 
+## 
+
+
+
+***
+
+## Predicate Pinkie
+
+Twilight Sparkle befriended Pinkie Pie.
+
+Twilight Sparkle developed feelings for Pinkie Pie.
+
+Twilight Sparkle asked out Pinkie Pie.
+
+Twilight Sparkle cheered when Pinkie Pie said yes.
+
+Twilight Sparkle was surprised when Pinkie Pie kissed her.
+
+Twilight Sparkle married Pinkie Pie.
+
+Twilight Sparkle lived happily ever after with Pinkie Pie.
+
+***
+
+## Predicate Pinkie Partial
+
+Twilight befriended Pinkie.
+
+Twilight developed feelings for Pinkie.
+
+Twilight asked out Pinkie.
+
+Twilight cheered when Pinkie said yes.
+
+Twilight was surprised when Pinkie kissed her.
+
+Twilight married Pinkie.
+
+Twilight lived happily ever after with Pinkie.
+
+***
+
+## Three-piece TwiPie
+
+Twilight Sparkle had a crush on Pinkie Pie.
+
+Twilight asked Pinkie out.
+
+Twilight kissed Pinkie after she said yes.
+
+***
+
+## TwiPie Ten
+
+Pinkie loved Twilight.
+
+Twilight loved Pinkie.
+
+The pair kissed passionately.
+
+***
+
+## Short TwiPies
+
+Short TwiPie stories to use:
+
+- Twilight Sparkle was in love with Pinkie Pie.
+- Twilight and Pinkie loved each other romantically.
+- Twilight and Pinkie kiss. Big surprise.
+- Twilight Sparkle loved Pinkie Pie.
+- Twilight loved Pinkie.
+- Twi loved Pinkie.
+- TS♥️PP.
+- TwiPie.
+
+***
+
 ## […]
 
 > What do those of us who participate in the TwiPie appreciation community call ourselves? Somepony whose name is unfortunately lost to time had the delightful insight to combine the mares' first names into another portmanteau, the absolutely adorable autonym "Twink."
