@@ -2,7 +2,7 @@
 
 Sunset Shimmer stands just offstage, waiting for her name to be called. She is next in line after all her friends got their diplomas. She waits for what feels like eternity. To pass the time, she tries to fix her graduation gown. It's a little oversized, and keeps almost getting caught on her heels.
 
-As she finally thinks she has it fixed, her name is called. She proceeds onto the stage where principal Celestia hands her a diploma with her name on it. She takes in all the cheers from a student body she at one point never thought she would be friends with. Here she was, though. She had redeemed herself, and this was the proof.
+As she finally thinks she has it fixed, her name is called. She proceeds onto the stage where principal Celestia hands her a diploma with her name on it. She takes in all the cheers from the student body she at one point never thought she would be friends with. Here she was, though. She had redeemed herself, and this was the proof.
 
 It's time to leave the stage, so she walks towards her group of friends who are waiting for her offstage. They all have big smiles on their faces, and are already in formation for a giant congratulatory group hug. Sunset smiles as she reaches the stairs, but before she can make it down to them, she trips on her gown.
 
@@ -58,7 +58,7 @@ After the last hug is over, Sunset is ambushed with one more hug, a big group wi
 
 ***
 
-Sunset sits on the last train to Canterlot. She looks out the windows as snow flies past at speed. She's wearing a scarf and earmuffs Twilight had given her. Sunset is still shocked to find that it's Hearth's Warming on this site of the portal, where back at C.H.S. it was the middle of summer.
+Sunset sits on the last train to Canterlot. She looks out the windows as snow flies past at speed. She's wearing a scarf and earmuffs Twilight had given her. Sunset is still shocked to find that it's Hearth's Warming on this sidoe of the portal, where back at C.H.S. it was the middle of summer.
 
 With every measure of distance passed, she feels better somehow, like she knows she's getting closer to the solution to her problems, even if she doesn't fully know what her problems are. She just knows Celestia would be able to help.
 
@@ -150,7 +150,7 @@ But, she's still accepted by them. Sunset smiles and moves onto finding her next
 
 Sunset opens the door to her old room. It looks like it hasn't changed much since she was here last time. She looks over to the bookshelves and notices a pile of books on the floor. Upon further inspections, she sees something on the books. She goes over to investigate.
 
-She sees her spoon. It's standing up next to the books, holding up a plate on one end, while the other is being supported by the stack of books. On top the plate are six forks, each covered in a colored napkin of the following colors: purple, white, blue, yellow, pink, and orange.
+She sees her spoon. It's standing up next to the books, holding up a plate on one end, while the other is being supported by the stack of books. On top of the plate are six forks, each covered in a colored napkin of the following colors: purple, white, blue, yellow, pink, and orange.
 
 Sunset picks up the spoon and rests the plate on the book as the meaning hits her. This shows her supporting her friends and being there for them. Sunset smiles again and leaves the room.
 
