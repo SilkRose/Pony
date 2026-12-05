@@ -208,6 +208,26 @@ Oh, and they kissed! hehe
 
 ***
 
+## Slumber Party Cuddles
+
+Twilight was staying the night with Pinkie at a sleepover.
+
+They had all kinds of fun together, but now it was time to go to bed.
+
+Pinkie offered to share her bed with Twilight.
+
+Twilight hesitated but agreed to sleep in the bed with Pinkie.
+
+Twilight had a crush on Pinkie and was worried about sharing a bed with her crush.
+
+They both managed to fall asleep, but when Pinkie woke up, she felt Twilight holding her in her sleep.
+
+She cuddled up to Twilight and kissed her chest.
+
+"I love you, Twilight."
+
+***
+
 ## Vanilla TwiPie
 
 Pinkie pronked all the way to Twilight's tree house. she found Twilight reading a book.
