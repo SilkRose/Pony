@@ -34,9 +34,79 @@ Nopony had any further comments, so Twilight began the reading…
 >
 > For this first story I decided the cutoff for short was one thousand words. This story is also glitch-less, but that'll be explained with a later story.
 >
-> So, without further comment, the first story:
+> So, without further comment, the first story: Mathematical Match by Silk Rose.
 
-[…]
+***
+
+## Mathematical Match
+
+Twilight had just finished explaining to Pinkie the mathematical model she made to predict if two ponies would be a good match for each other.
+
+"Any questions?"
+
+"What happens when you put us in it?"
+
+Twilight's eye twitched. "That's a good question, I've actually been working on that…" She started scribbling numbers on the blackboard, filling out boxes and blank spaces.
+
+Pinkie watched in amazement as the mare she had a crush on tried in vain to justify her own feelings for Pinkie. It was cute, she thought.
+
+After Twilight had finished, she answered, "It says we have a fifty percent chance of being a good match, but that's wrong…"
+
+She started frantically adjusting the numbers and redoing the calculations.
+
+Pinkie's cuteness level was adjusted from ten out of ten to an eleven.
+
+Twilight's cuteness also increased from a six to a seven. Which Pinkie disagreed with.
+
+After the readjustments, the results were in.
+
+"Now it says its a seventy percent chance, but that's still wrong…"
+
+Pinkie studied the chalkboard, trying to decipher the meaning and flow on the math.
+
+After Twilight tried and failed to make the percentage go up, Pinkie picked up a piece of chalk and started to help.
+
+Twilight's cuteness level was changed to an eleven out of five.
+
+Pinkie's desire for romance was changed to a ten out of seventeen.
+
+Twilight changed her own to the same.
+
+Pinkie changed Twilight's kiss-ability to one hundred out of ten. Which made Twilight blush.
+
+Twilight changed Pinkie's hug-ability to one thousand out of ten. Which made Pinkie giggle.
+
+They were both having a lot of fun by now, with blushes firmly planted on their faces.
+
+Finally after all their adjustments, twilight ran the numbers again.
+
+"One hundred percent!"
+
+Pinkie asked, "Do you know what this means?"
+
+Twilight replied, "What?"
+
+Pinkie took Twilight's hoof and held it. "It means we can finally stop pretending this isn't real."
+
+Twilight was taken aback. "Oh, yea… I'm sorry I didn't tell you about my feelings earlier."
+
+Pinkie smiled. "It's okay, we got their in the end."
+
+Twilight hugged Pinkie. "I can't believe I just spend several days coming up with a bogus math algorithm to try and justify my feelings for you…"
+
+Pinkie giggled. "Hey, it was fun, and now we know we're a perfect match!"
+
+Twilight giggled too.
+
+After the hug was over, Pinkie asked something she's wanted to for quite a while now, "Can we kiss now?"
+
+Twilight answered bashfully, "Yes."
+
+The two leaned forward and their lips met. They held it for a while, and when it was over they both smiled and giggled at each other like a pair of schoolgirls.
+
+***
+
+## […]
 
 > What do those of us who participate in the TwiPie appreciation community call ourselves? Somepony whose name is unfortunately lost to time had the delightful insight to combine the mares' first names into another portmanteau, the absolutely adorable autonym "Twink."
 
