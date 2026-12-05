@@ -54,7 +54,7 @@ Twilight had just finished explaining to Pinkie the mathematical model she made 
 
 Twilight's eye twitched. "That's a good question, I've actually been working on that…" She started scribbling numbers on the blackboard, filling out boxes and blank spaces.
 
-Pinkie watched in amazement as the mare she had a crush on tried in vain to justify her own feelings for Pinkie. It was cute, she thought.
+Pinkie watched in amazement as the mare she had a crush on tried in vain to justify her own feelings for Pinkie. It was cute, she thought, correctly.
 
 After Twilight had finished, she answered, "It says we have a fifty percent chance of being a good match, but that's wrong…"
 
@@ -62,7 +62,15 @@ She started frantically adjusting the numbers and redoing the calculations.
 
 Pinkie's cuteness level was adjusted from ten out of ten to an eleven.
 
-Twilight's cuteness also increased from a six to a seven. Which Pinkie disagreed with.
+Twilight's cuteness also increased from a six to a seven. Which Pinkie disagreed with. Clearly it should be higher.
+
+Pinkie's cuddle-ability was increased from a flat ten to ten point thirty seven.
+
+Twilight shyness level was decreased from a six out of ten to a two out of ten.
+
+Pinkie adorableness score was increased to twelve.
+
+You might think cuteness level and adorableness score are the same, but they're not.
 
 After the readjustments, the results were in.
 
