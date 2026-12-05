@@ -176,9 +176,59 @@ Twilight hugged Pinkie. "Yes!"
 
 ***
 
-## 
+## The Princess of Parties
 
+Twilight and Pinkie both had longstanding crushes on each other.
 
+Neither of them entertained the idea of dating for one reason: princess-ness.
+
+If they started to date, Twilight would obviously have to make Pinkie a princess.
+
+She would be the princess of parties, and it would be amazing. (In my opinion lol)
+
+But, if Pinkie became a princess, that would be like unfair to their other friends.
+
+So, Twilight did the only reasonable thing in such a situation: she made them all princesses.
+
+Applejack was the princess of apples.
+
+Fluttershy the princess of animals.
+
+Rarity the princess of pretty.
+
+Rainbow Dash the princess of ??.
+
+Twilight was already the princess of friendship.
+
+And now, Pinkie was the princess of parties! (And cuteness! ^-^)
+
+Now, they could be together forever!
+
+Oh, and they kissed! hehe
+
+***
+
+## Vanilla TwiPie
+
+Pinkie pronked all the way to Twilight's tree house. she found Twilight reading a book.
+
+"Hi, Twilight!"
+
+Twilight said spooked, "Ah!"
+
+"I'm sorry for startling you," Pinkie said before hugging her friend.
+
+Twilight hugged back. "It's okay."
+
+Pinkie blushed after the hug was over. "I had something I wanted to ask you…"
+
+"Okay, what is it?"
+
+"Will you go out with me?"
+
+Twilight blushed. "Yes."
+
+Pinkie cheered and hugged Twilight again. "Yay!"
 
 ***
 
