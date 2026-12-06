@@ -24,11 +24,11 @@ Twilight stopped reading and asked, "Pinkie, are you okay with me reading this i
 
 Pinkie nodded and Twilight continued.
 
-> I love you and everything about you. I love the way you smile at me. I love the way you hug me. I love how understanding and patient you are with me, even when I'm overexcited or having an episode.
+> I love you and everything about you. I love the way you smile at me. I love how gentle and soft you hug me even when I'm squeezing too hard because I love you so much! I love how understanding and patient you are with me, even when I'm overexcited or having an episode.
 
 Twilight nuzzled Pinkie, who's ears folded back and blushed even more.
 
-> I love how gentle and soft you hug me even when I'm squeezing too hard because I love you so much! I love the way you smell. I love the way you explain things to me in a way I can understand. I love the way you nerd out about things your excited for.
+> I love the way you smell. I love the way you explain things to me in a way I can understand. I love the way you nerd out about things your excited for. I love the way you look, you're so pretty and cute!
 
 Twilight was blushing now too.
 
@@ -37,4 +37,8 @@ Twilight was blushing now too.
 > I decided to write this letter after the one you got the other day. And I do agree with them, your appendages are absolutely beautiful!
 
 Twilight put her wing over Pinkie, pulling her even closer. Pinkie leaned into her and nuzzled her chest.
+
+> I wish I could have written this letter anywhere near as eloquently as they did. It reminded me a lot of you, actually. I would have said something, but I was a little too busy staring at you… sorry.
+
+Twilight commented, "It's okay, Pinkie. I don't mind…"
 
