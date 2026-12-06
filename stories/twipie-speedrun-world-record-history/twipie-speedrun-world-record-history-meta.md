@@ -6,6 +6,8 @@ World Record history of the shortest Twilight x Pinkie romance stories.
 ## Description:
 
 
+Written in collaboration with [Night Shine Lives](https://www.fimfiction.net/user/183881/Night+Shine+Lives).
+
 ## Short Description:
 
 
@@ -19,6 +21,7 @@ World Record history of the shortest Twilight x Pinkie romance stories.
 - The author could Speed Date.
 - Somehow make this into a real TwiPie and they end up together outside the story?
 - the mane 6 argue over what constitutes a story.
+- 
 
 ## Story:
 [TwiPie Speedrun World Record History](./twipie-speedrun-world-record-history.md)
