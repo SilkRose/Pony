@@ -22,7 +22,7 @@ Nopony had any further comments, so Twilight began the reading…
 >
 > Everypony loves a good romance story. I know I do! And do you know what's better than a good romance? A good *TwiPie* romance!
 >
-> For anypony not in the know, TwiPie is the short name for Twilight Sparkle and Pinkie Pie's romantic relationship.
+> For anypony not in the know, TwiPie is what we call Twilight Sparkle and Pinkie Pie's romantic relationship.
 > 
 > Technically, its existence has yet to be proven. We still await any confirmation that they are actually in a relationship. But we can still dream! The TwiPie fandom has been rooting for them ever since they published their friendship lessons in the Friendship Journal.
 > 
@@ -124,19 +124,21 @@ The two leaned forward and their lips met. They held it for a while, and when it
 
 ## Filing Feelings (Needs a better name?)
 
-Twilight Sparkle stood in the middle of Pinkie's Party Planning Cave. She was looking for a clue of where to find Pinkie.
+"Pinkie?" Twilight Sparkle's voice echoed off of the walls.
 
-Pinkie had given her a post it note that said:
+Her eyes flicked around Pinkie's Party Planning Cave, wincing at the bright lights.[TODO: is it actually bright?] "Where are you?"
 
-> Twilight, I hid something in my party planning cave, if you find it I'll give you a ~~kis~~ surprise!
+She looked again at the crumpled Post-It Note in her hoof:
+
+> Hiya Twilight! I hid something for you in my party planning cave. If you find it then I'll give you a super-duper fantabulasterrific ~~kis~~ surprise!
 >
 > Pinkie
 
-Twilight didn't know what the surprise was, but she did know what she hoped that crossed out word was: *kiss*.
+Twilight didn't know what the surprise was, but she did know what she hoped that crossed-out word was!
 
-She had looked everywhere she thought to look, and was now lost.
+Twilight trotted deeper into the cave. She looked at the the table to her left and did a double take. Had she seen that $PARTYOBJECT before?
 
-Twilight and Pinkie had been getting closer over the last few weeks. Their relationship was about to start in earnest, Twilight just had to find Pinkie and get over her anxiety and ask her out.
+As Twilight's search drew her deeper into the cave, moments with Pinkie from the past few weeks filled her wandering mind. Her heart rate quickened as she remembered the little nuzzle Pinkie gave her yesterday. So many feelings and questions bubbled up in her mind. [TODO her and Pinkie getting closer: Twilight and Pinkie had been getting closer over the last few weeks. Their relationship was about to start in earnest, Twilight just had to find Pinkie and get over her anxiety and ask her out.]
 
 As Twilight looked around at all the filing cabinets, she realized her mistake.
 
@@ -144,23 +146,23 @@ As Twilight looked around at all the filing cabinets, she realized her mistake.
 
 *I need to search like Pinkie!*
 
-Twilight pictured Pinkie in her mind. She saw her coming down the slide and bouncing into the cave.
+Twilight looked up at the multicolored slide. She pictured Pinkie [TODO: synonym for "sliding down the slide"] and bouncing into the cave.
 
-Pinkie bounced seven times before stopping in front of a random filing cabinet. She opened a drawer and then shut it again. Then she bounced two more times to another secluded filing cabinet.
+Pinkie bounced seven times before stopping in front of a random filing cabinet. She opened a drawer, looked, and then slammed it shut. Then she bounced two more times to another cabinet, this one in a secluded corner.
 
 Twilight made her way to that cabinet and continued her imagination.
 
-Pinkie opened the filing cabinet and pulled out a folder labeled *Twilight Sparkle, the cutest most prettiest mare ever, who I have a secret crush on*.
+Pinkie opened the filing cabinet and pulled out a folder. She slipped something inside, but replaced it before Twilight could read the label.
 
-Pinkie put something in the folder and put it back before looking around for anypony. "Hi, Twilight."
+"Hi, Twilight!"
 
-Twilight replied to her own imagination, "Hi, imaginary Pinkie."
+Twilight smiled. She replied to her own imagination, "Hi, imaginary Pinkie."
 
 Imaginary Pinkie said, "You're cute!"
 
 Twilight blushed and shook her head before opening the same folder and finding the clue.
 
-> Twilight, I agree with your imaginary version of me, you're so cute!
+> Twilight, I agree with your imaginary version of me. You're so cute!
 >
 > I'm at your house. Come see me!
 >
@@ -172,7 +174,7 @@ Soon after she found herself wrapped in a hug from Pinkie. "Twilight!"
 
 Twilight hugged back. "Pinkie!"
 
-After the hug was over, Pinkie asked as a blush formed on her face, "Can I give you your surprise now?"
+Pinkie released her. "Can I give you your surprise now?" Red tinged Pinkie's cheeks.
 
 Twilight answered, "If it's what I think it is yes."
 
@@ -232,23 +234,25 @@ They leaned in and shared their first kiss. It was magical and super cute!
 
 ***
 
-## (Needs a name?)
+## Apocalypse Averted
 
-Their enemies had won. The world was over. There was nothing left for Twilight and her friends.
+The world was over.
+
+Their enemies had won. Nothing remained for Twilight and her friends.
 
 The world would be destroyed, perhaps even the whole universe.
 
-but alas, nothing could stop the future…
+Alas, nothing could stop the future…
 
 Well, nothing but the most amazing-est awesome cute pretty cool couple ever!
 
 Yes, that's right, all they had to do was get Twilight and Pinkie together and the world would be saved!
 
-How you might ask, I'll explain.
+How, you might ask? I'll explain!
 
 Twilight is super duper smart, and very cute.
 
-Pinkie is super duper cute, and very cute.
+Pinkie is super duper cute, and very smart.
 
 They ***need*** to date, otherwise the whole everything will explode, okay?
 
@@ -419,29 +423,57 @@ Short TwiPie stories to use:
 
 ***
 
+
 ## […]
 
-> What do those of us who participate in the TwiPie appreciation community call ourselves? Somepony whose name is unfortunately lost to time had the delightful insight to combine the mares' first names into another portmanteau, the absolutely adorable autonym "Twink."
+> What do those of us who participate in the TwiPie appreciation community call ourselves? Somepony whose name is unfortunately lost to time had the delightful insight to combine the mares' first names into another portmanteau, an absolutely adorable autonym: "Twink."
 
 > Us faithful Twinks can only pray that should one of our journals find itself in the purple and pink hooves that intertwine in our dreams, [TODO say they'll confirm their relationship ]
 
 […]
 
-> $AUTHOR2 wrested back the crown from $AUTHOR3 only two weeks later, confident in their achievement 
+> News of the competition broke on $DATE in $EDITION of *TwiPie Quarterly*. The editors found themselves swamped with submissions
 
-[…]
+> A flurry of activity followed. The first two months brought word counts quickly dropped from the hundreds to the dozens. $AUTHOR2 claimed the crown in $MONTH $YEAR
 
-> Of all known candidates for the title of shortest TwiPie story, none has inspired more controversy than the simplest possible entry. In $YEAR, a young upstart made waves with their very first TwiPie story by claiming eternal victory in its announcement. This story, $AUTHOR alleged, could never be topped by any conceivable future competitor. The allegedly unbeatable candidate story consisted only of one word, if it may be called a word at all: 'TwiPie.'"
+> Word leaked on $DATE that several *TwiPie Quarterly* editors threw out many of the shortest competition entries. According to the anonymous leak, the editors disqualified every entry under two sentences. Rumors of the leak spread and festered until the *TwiPie Quarterly* editorial board felt compelled to release an official statement. To the community's shock and horror, the board confirmed the rumor and even defended the decision. The now-infamous statement claimed that every entry under two sentences "does not really deserve to be called a story *per se*," and therefore was removed from consideration.
 > 
-> As a novice Twink, having only joined the Twinks' ranks three months prior, $AUTHOR's brazen attempt at a permanent win naturally ignited a firestorm of heated arguments throughout the TwiPie fandom. In some circles, simply mentioning $AUTHOR's name is enough to raise any Twink's hackles. Dictionaries sold out across Equestria over the next month, fueled by the vain hopes of many a Twink to finally settle the debate by appealing to a higher linguistic authority. 
+> The ensuing uproar consumed the community's attention. A common joke sprung up among devout Twinks to mock the decision: replying to any description by saying, "Does it really deserve to be called that, *per se*?" Dictionaries sold out across Equestria in the month after the statement's publication, fueled by the vain hopes of many a Twink to finally settle the debate by appealing to a higher linguistic authority. 
 > 
-> For proof, check out a dictionary in your local library. You're more likely than not to find a dog-eared page in the "S" section. Flip to it and you may even find the definition of "story" circled or underlined in fading ink or hastily-erased graphite.
+> For proof, check out a dictionary in your local library. You're more likely than not to find a dog-eared page in the "S" section. Flip to it and you may even find the definition of "story" circled or underlined in messy ink or hastily-erased graphite.
 
 [TODO A skeptical Twi asks RD to check their dictionary; RD says "no way" & confirms it]
 
+> Yet as $MONTH's events revealed, the apparent unanimity of the editorial decision belied a growing schism. On $DATE, half of the editorial board resigned in protest. They immediately launched their own competing journal, *TwiPie Monthly*. As the name suggested, it offered competitors a quicker turnaround between submission and publication. Its founding issue began with a fateful promise: the editors unanimously pledged to accept and consider all entries for the shortest TwiPie story competition. The pledge would return to haunt them.
+> 
+> Twinks celebrated the new journal's creation by flooding them with short
+> 
+> Thanks to its shorter turnaround, the journal's first five editions catalyzed one of the best-known Twink feuds. $AUTHOR2 and $AUTHOR3 were, of course, both well-established members of the TwiPie community. The $MONTH $DATE issue featured each author's simple opening salvo. $AUTHOR2 wrote "Twilight Sparkle was in love with Pinkie Pie." $AUTHOR3 wrote "Twilight and Pinkie loved each other romantically." Until that issue, few had considered exactly what "shortest" should mean. Nopony bothered to formalize it as a rule. 
+> 
+> What makes a story "shortest"? Is it having the fewest words? Fewest letters? Fewest symbols? It may seem like a distinction without a difference, but the editorial board had to make a decision. Any choice they made would end with unhappy ponies making accusations of unfairness and changing the rules. 
+
+- Twilight Sparkle was in love with Pinkie Pie.
+- Twilight and Pinkie loved each other romantically.
+- Twilight and Pinkie kiss. Big surprise.
+- Twilight Sparkle loved Pinkie Pie.
+- Twilight loved Pinkie.
+- Twi loved Pinkie.
+- TS♥️PP.
+- TwiPie.
+
+> $AUTHOR3 wrested back the crown from $AUTHOR2 in the next issue, confident in their achievement 
+
+> $AUTHOR2 retook the crown by submitting "Twilight Sparkle loved Pinkie Pie." The two authors' competition evolved into a true feud when $AUTHOR3 responded by 
+
+[…]
+
+> Of all known candidates for the title of shortest TwiPie story, none has inspired more controversy than the seemingly simplest possible entry. In $YEAR, a young upstart made waves with their very first TwiPie story by claiming eternal victory in its announcement. This story, $AUTHOR alleged, could never be topped by any conceivable future competitor. The purportedly unbeatable candidate story consisted only of one word, if it may be called a word at all: 'TwiPie.'"
+> 
+> As a novice Twink, having only joined the Twinks' ranks three months prior, $AUTHOR's brazen attempt at a permanent win naturally ignited a firestorm of heated arguments throughout the TwiPie fandom. In some circles, the mere mention of $AUTHOR's name is enough to raise any Twink's hackles. 
+>
 > In a $YEAR poll at the annual Fillydelphia TwiPie convention $FAKE_CITATION, an overwhelming majority denied that the so-called story deserved any right to call itself by that name. Pronouncing a purple Princess's and pink party pony's names in portmanteau form does not a story make, the convention's patrons [TODO: can "patrons" mean attendees?] declared.
 >
-> $AUTHOR cried foul, launching allegations of bias in the survey's wording. A prejudiced partisan push poll, they declared it in their column of the $MONTH $YEAR edition of TwiPie Monthly. 
+> $AUTHOR cried foul, launching allegations of bias in the survey's wording. "A prejudiced partisan push poll," $FAKE_CITATION they declared it in their column of the $MONTH $YEAR edition of TwiPie Monthly. 
 >
 > To some, the survey decisively ended the debate — and $AUTHOR's claim to the Shortest TwiPie Story throne. Some TwiPie journals' editorial boards refuse to publish newly penned defenses of $AUTHOR's literary coup, seeing the poll as just punishment for $AUTHOR's hubris. Like the inventor's son of legend, the Earth pony soaring high on his father's wax wings, perhaps in their attempt at apotheosis $AUTHOR flew too close to the sun.
 > 
