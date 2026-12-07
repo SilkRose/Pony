@@ -84,7 +84,7 @@ Fluttershy squeaked in fright before nervously saying, "W-well… I-it's just re
 
 "It's gross is what it is," Applejack grumbled, turning to give Rarity an uncomfortable sneer. She then quickly backtracked and said, "And no, I'm not callin' _you_ gross, I'm just sayin' that whoever wrote this-"
 
-"Fret not, Applejack," Rarity quickly interrupted. "I'm not offended in the slightest. This book is well-written, but I do not appreciate ponies creating entire novels in which they fabricate relationships for me, nor my friends. We a real ponies, not some characters in a romance book."
+"Fret not, Applejack," Rarity quickly interrupted. "I'm not offended in the slightest. This book is well-written, but I do not appreciate ponies creating entire novels in which they fabricate relationships for me, nor my friends. We are real ponies, not some characters in a romance book."
 
 "You said it," Applejack groaned, turning away as she made a truly icky sound with her mouth.
 
