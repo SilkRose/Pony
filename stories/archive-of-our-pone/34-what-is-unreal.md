@@ -106,10 +106,10 @@ Whichever the case for the Princess of Friendship and her friends, her greatest 
 
 “Ah still can’t wrap my head on why Mistmane would have Winona on there.” Applejack lightly shook her head, trying to make sense of it all.
 
-“I wasn’t even on it!” Spike cried out from the side.
+“I wasn’t even in it!” Spike cried out from the side.
 
 “It might be like one of those pony tales that our parents read to us when we were little fillies!” Pinkie suggested.
 
 On the other hoof, while the others were speculating, Twilight kept droning at the leather-bound book that she had just finished narrating. Slightly unnerved at the implications that the ending may have brought.
 
-She called it ‘safety purposes’, but Twilight slotted the book into her own personal collection.
+She called it ‘safety purposes,’ but Twilight slotted the book into her own personal collection.
