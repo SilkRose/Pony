@@ -22,6 +22,10 @@ Written in collaboration with [Night Shine Lives](https://www.fimfiction.net/use
 - They learn a lot about the culture surround their imagined romantic relationship.
 - The book mentions the convention they go to in chapter 2.
 - They get the idea to go there to announce that they're now dating?
+- The first chapter will end with a Works Cited, like any good academic essay. My idea is that most of the cited papers will be written by a certain "Cadenza, M.A."
+- In the second chapter, Pinkie & Twi totally catch and expose Cadance undercover at the conference.
+- Cadance has secretly been nurturing the TwiPie fandom for years.
+- Should we try and make an acronym out of a ship name? Like name the working group Cadence leads T.W.I.P.I.E. or something.
 - 
 
 ## Chapters:
