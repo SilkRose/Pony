@@ -34,7 +34,101 @@ Nopony had any further comments, so Twilight began the reading…
 >
 > For this first story I decided the cutoff for short was one thousand words. This story is also glitch-less, but that'll be explained with a later story.
 >
-> So, without further comment, the first story: Mathematical Match by Silk Rose.
+> So, without further comment, the first story: Romantic Research by Silk Rose.
+
+***
+
+## Romantic Research
+
+Twilight was pacing in front of Pinkie. She was thinking of what to say to broach the subject her friend was there to help her with in the first place.
+
+After a while Pinkie asked, "What is it you needed help with?"
+
+Twilight bit her lip before sighing. "I want to do some studying on the topic of romance."
+
+"Okay."
+
+"And to study it I need somepony who would be okay with doing *stuff* with me."
+
+"Oh, what kind of stuff?"
+
+Twilight's heart fluttered as she thought about the things she wanted to do with Pinkie.
+
+"Twilight, you're blushing. That can be romantic, right?"
+
+Twilight cleared her throat. "Yes, good observation. I want to study what it's like to kiss somepony."
+
+Pinkie replied excitedly, "that sounds fun!"
+
+Twilight blushed even more. "W-would it be okay if we kissed now?"
+
+Pinkie nodded enthusiastically as a hint of a blush became visible on her face.
+
+Both ponies leaned in until their lips met. They stared into each other eyes taking in the moment as the euphoria of their first kiss washed over them.
+
+As their lips parted, Twilight almost went in for another kiss, but stopped herself.
+
+Pinkie commented, "Wow, that was awesome! I love kissing you."
+
+Twilight wrote something in her notes before she gave in and asked, "Can we do it again? Surely one data point isn't enough."
+
+Pinkie didn't even answer and just leaned in for the next kiss.
+
+They loved the second kiss just as much as the first, and when they were pulling away from each other, Pinkie planted an extra kiss on Twilight's cheek.
+
+Twilight giggled and returned the favor, kissing Pinkie on the cheek.
+
+Before long they had devolved into a giggle-fit with the occasional kiss on the other's cheek.
+
+After the fun was over, Pinkie hugged Twilight.
+
+Twilight hugged back. "Oh, we should try and hug romantically."
+
+Pinkie squeezed Twilight. "I think we already are…"
+
+Twilight realized she had melted into Pinkie's embrace. She didn't want to let go, ever.
+
+"I really like this…"
+
+Pinkie agreed in a softer tone than usual, "Me too!"
+
+After the hug was over they experimented more with hugging. They would try from different directions and with each of them as the one to initiate.
+
+After they had hugged dozens of times, Pinkie jumped on Twilight's back and hugged her tight.
+
+Twilight just giggled and said, "You're really cute… you know that."
+
+"You are too!" Pinkie said before sneaking a kiss onto Twilight cheek from behind.
+
+After Pinkie let go and go off Twilight's back, Twilight wrote more in her notes then looked at her list.
+
+"Have you ever nuzzled somepony *romantically*?"
+
+Pinkie shook her head.
+
+Twilight asked, bashfully, "Can I nuzzle you?"
+
+Pinkie nodded with a smile.
+
+Twilight nuzzled Pinkie, who wrapped her hooves around Twilight and held her tight.
+
+Pinkie commented, "This is nice."
+
+After their embrace was over Pinkie nuzzled Twilight.
+
+Less shenanigans ensued with the nuzzling, but at some point they did start nuzzling each other's chests.
+
+After it was all said and done, Pinkie asked, "Can I hold your hoof?"
+
+Twilight wrote more notes before she nodded with a smile and held her hoof out.
+
+Pinkie took it and kissed it before holding it to her chest.
+
+Twilight giggled as she stared at Pinkie.
+
+Pinkie smiled back.
+
+
 
 ***
 
