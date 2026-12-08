@@ -1,6 +1,6 @@
 # Slow Motion Surprise Party
 
-Fluttershy stood over her garden. She had just finished weeding and was admiring the progress her plants had made. Feeling something wrapping [EITHER WRAPPING AROUND OR ATTACHING TO] itself around her back leg, she turned to see a sloth was now clinging to her.
+Fluttershy stood over her garden. She had just finished weeding and was admiring the progress her plants had made. Feeling something wrapping itself around her back leg, she turned to see a sloth was now clinging to her.
 
 Fluttershy asked, "Hello there, little critter. What's your name?"
 
@@ -10,7 +10,7 @@ The sloth answered, practically in slow motion, "I'm Lola."
 
 "I would like some food."
 
-"Oh, I can definitely help with that. Do you want to come with me to my cottage so [IMPROPER COORDINATION OF CLAUSES] I can get you a big plate of leafy greens?"
+"Oh, I can definitely help. Do you want to come with me to my cottage so I can get you a big plate of leafy greens?"
 
 "That sounds great."
 
@@ -86,7 +86,7 @@ Fluttershy had an idea. "Why don't you come with me so we can try to ask her wha
 
 Pinkie nodded. "Lead the way!"
 
-Fluttershy led her [WHO IS "THEM"? ONLY PINKS IS WITH FLUTTERSHY] toward her house, and they talked about their plan and sloths on the way.
+Fluttershy led her toward her house, and they talked about their plan and sloths on the way.
 
 "Now, you might think it would be easy to surprise a sloth with a party, but I don't think it will be that easy."
 
@@ -110,7 +110,7 @@ Fluttershy smiled. "Thank you for helping."
 
 "I don't even know what kind of games a sloth could do. Wouldn't they move too slowly for a piñata?"
 
-"I can make a special one that breaks from the slightest touch. That kind is used for little, little ponies that can't swing [THE PINATA IS WHACKED, BUT THE STICK ITSELF IS NOT] the stick very hard."
+"I can make a special one that breaks from the slightest touch. That kind is used for little, little ponies that can't swing the stick very hard."
 
 "Yay!"
 
@@ -150,7 +150,7 @@ Pinkie asked her next question, "I work at Sugarcube Corner in town. It's a bake
 
 "I haven't had many sweets, to tell you the truth. I would like to try some cake and cupcakes. I don't know if Fluttershy mentioned, but I've actually never been to a party."
 
-Pinkie tried to hide her cutie mark. "Oh, wow. I love cake and cupcakes.[COMMA SPLICE] I bet you'd love them too!"
+Pinkie tried to hide her cutie mark. "Oh, wow. I love cake and cupcakes. I bet you'd love them too!"
 
 Lola nodded.
 
@@ -158,7 +158,7 @@ Lola nodded.
 
 Lola shrugged. "I'm not sure, probably until I hear about another party."
 
-Pinkie nodded. "I gotta go for now, but it was nice meeting you, Lola, and it was nice hanging out,[VOCATIVE COMMAS] Fluttershy."
+Pinkie nodded. "I gotta go for now, but it was nice meeting you, Lola, and it was nice hanging out, Fluttershy."
 
 Lola said, "Goodbye."
 
@@ -170,7 +170,7 @@ Over the next few days, they prepped for the party.
 
 Fluttershy watched over Lola and kept track of the places she frequented. She also talked with her other animal friends to get them on board with the party and asked them for help.
 
-Pinkie prepped the party decorations and games. She made the easy-bursting piñata. She got her party cannon ready[COMPOUND PREDICATE, NOT DIFFERENT CLAUSES] and baked Lola a cake and many flavors of cupcakes to try.
+Pinkie prepped the party decorations and games. She made the easy-bursting piñata. She got her party cannon ready and baked Lola a cake and many flavors of cupcakes to try.
 
 ***
 
@@ -222,7 +222,7 @@ More animals joined in to set up the first half of the party. Harry came back ca
 
 "I've had a lot of fun having you here. You're welcome to stay as long as you want."
 
-"Thank you;[COMMA SPLICE] it means a lot to hear you say that."
+"Thank you; it means a lot to hear you say that."
 
 Pinkie pushed her party cannon so it was next to one end of the picnic table. Harry returned for the third time, carrying the punch bowl filled with punch. A group of raccoons carried glasses and set them down on the table by the punch bowl. Pinkie blew a different whistle, signaling this side of the party was done.
 
@@ -240,7 +240,7 @@ More animals moved into action. The gophers from before brought more balloons to
 
 The field mice from before returned, placing streamers on the ground all around the pair. Pinkie carefully brought the piñata and hung it from the post. Harry carried his last item, a tray full of wrapped presents, and set it on the empty side of the table. Pinkie returned again and set down a tray of cupcakes between the cake and the presents.
 
-"What do you think Pinkie Pie is doing right now?"
+"What do you think Pinkie is doing right now?"
 
 "She's probably making those cupcakes she said she would bring me."
 
@@ -254,13 +254,13 @@ Pinkie said, "Lola."
 
 Fluttershy pulled her mane away while Lola turned to look at Pinkie.
 
-Everypony present yelled in unison[IN UNISON AUTOMATICALLY IMPLIES TOGETHER], "Surprise!"
+Everypony present yelled in unison, "Surprise!"
 
-Lola took in the moment, looking around at all the decorations, animals, and ponies. She was definitely surprised--her mouth hung open and her eyes started to water.
+Lola took in the moment, looking around at all the decorations, animals, and ponies. She was definitely surprised–her mouth hung open and her eyes started to water.
 
 She was in disbelief. Her friends had planned a party all for her. All these ponies and animals were there for her. How did they do all this without her noticing?
 
-She stood up along with Fluttershy and Pinkie.
+She stood up alongside Fluttershy and Pinkie.
 
 Pinkie asked, "You want some cake?!"
 
@@ -272,7 +272,7 @@ She loved the punch, it went well with all the sweets present.
 
 She loved the decorations, especially the trail of streamers caught in her claws dragging behind her for most of the party.
 
-She loved how many ponies and animals showed up for her. Every pony and animal was excited to meet her and happy to help with her first-ever [COMPOUND MODIFIER] party.
+She loved how many ponies and animals showed up for her. Every pony and animal was excited to meet her and happy to help with her first-ever party.
 
 She loved the games. She burst the piñata on her first try, spewing out candy she'd never tried before. She might have taken a while, but she got the pin pretty close at Pin the Tail on the Pony.
 
