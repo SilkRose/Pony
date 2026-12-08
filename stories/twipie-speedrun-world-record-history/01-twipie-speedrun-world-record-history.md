@@ -451,33 +451,38 @@ Short TwiPie stories to use:
 > Thanks to its shorter turnaround, the journal's first five editions catalyzed one of the best-known Twink feuds. $AUTHOR2 and $AUTHOR3 were, of course, both well-established members of the TwiPie community. The $MONTH $DATE issue featured each author's simple opening salvo. $AUTHOR2 wrote "Twilight Sparkle was in love with Pinkie Pie." $AUTHOR3 wrote "Twilight and Pinkie loved each other romantically." Until that issue, few had considered exactly what "shortest" should mean. Nopony bothered to formalize it as a rule. 
 > 
 > What makes a story "shortest"? Is it having the fewest words? Fewest letters? Fewest symbols? It may seem like a distinction without a difference, but the editorial board had to make a decision. Any choice they made would end with unhappy ponies making accusations of unfairness and changing the rules. 
-
-- Twilight Sparkle was in love with Pinkie Pie.
-- Twilight and Pinkie loved each other romantically.
-- Twilight and Pinkie kiss. Big surprise.
-- Twilight Sparkle loved Pinkie Pie.
-- Twilight loved Pinkie.
-- Twi loved Pinkie.
-- TS♥️PP.
-- TwiPie.
-
+> 
+> Ultimately, they awarded the crown to $AUTHOR2. Shortest, they decreed, means fewest letters — or perhaps fewest symbols; a distinction the importance of which was yet to make itself known.[TODO rephrase last sentence]
+> 
+> Both butted heads again in the next issue: $AUTHOR3's straightforward 29-letter "Twilight Sparkle loved Pinkie Pie." defeated $AUTHOR2's cheeky 32-letter "Twilight and Pinkie kiss. Big surprise." In *TwiPie Monthly* $ISSUE_NUMBER_OR_DATE, the competition's crown transferred hooves.
+> 
+> $AUTHOR2's choice to include their second sentence still befuddles modern TwiPie scholars. That the two words are unnecessary is a position commanding near-universal acceptance in the literature $FAKE_CITATIONS. Yet nopony knows what compelled $AUTHOR2 to seize defeat from the jaws of victory via the pair's inclusion.
+> 
+> Hubris is among the most popular candidate motives $FAKE_CITATIONS. Some lean conspiratorial, accusing editors (or even $AUTHOR2) of throwing the round for some reason or another $FAKE_CITATION. $AUTHOR2's only public statement on the matter thus far focused on questioning whether the verb "loved" suffices to establish a romantic relationship, a question that the editorial board answered affirmatively despite the word's apparent ambiguity. Without a scholarly consensus or another public statement from $AUTHOR2, the world may never know what drove $AUTHOR2 to lose their crown.
+> 
+> $AUTHOR3 played conservative in their next month's entry, hoping to keep the crown by sticking to the strategy to which they owed its delivering:[TODO rephrase?] "Twilight loved Pinkie." Short, simple, and sweet. Alas, $AUTHOR3 found the crown a fickle friend, losing it again to $AUTHOR2's nearly identical entry: "*Twi* loved Pinkie" (emphasis mine).
+> 
+> Conspiratorial voices rose to a deafening volume, especially among $AUTHOR3's most ardent allies. Surely such similarity could not stem from mere *coincidence*, they argued $FAKE_CITATION. The entries differed by a mere three letters! In a later interview, $AUTHOR2 said that the pushback they faced exceeded rational scrutiny and grew to full-blown harassment, up to and including accusations of espionage $FAKE_CITATION!
+> 
+> Improbable as it may seem, coincidence seems the most likely suspect. $OCKHAM_PONY's razor cautions against multiplying explanations beyond necessity. Each author's phrasing already closely paralleled the other's. The shrinking letter count also by necessity shrinks the space of possible entries, especially when they must express the same meaning.
+> 
+> $AUTHOR2 proved a victim of their own success. They kept the crown for several months, but this only extended the harassment campaign [TODO rephrase to smooth it and to increase pompousness]. $AUTHOR5, a new challenger, tried to seize glory by submitting "Twi loved Pie." The editorial board ruled in favor of keeping $AUTHOR2 crowned, reasoning that "Twi loved Pie" could mean any member of the Pie family — or even the tasty treat itself!
+> 
+[TODO Use these phrasings somewhere?
 > $AUTHOR3 wrested back the crown from $AUTHOR2 in the next issue, confident in their achievement 
-
 > $AUTHOR2 retook the crown by submitting "Twilight Sparkle loved Pinkie Pie." The two authors' competition evolved into a true feud when $AUTHOR3 responded by 
-
-[…]
-
-> Of all known candidates for the title of shortest TwiPie story, none has inspired more controversy than the seemingly simplest possible entry. In $YEAR, a young upstart made waves with their very first TwiPie story by claiming eternal victory in its announcement. This story, $AUTHOR alleged, could never be topped by any conceivable future competitor. The purportedly unbeatable candidate story consisted only of one word, if it may be called a word at all: 'TwiPie.'"
+> 
+> Yet of all known candidates for the title of shortest TwiPie story, even $AUTHOR2's, none has inspired more controversy than the seemingly simplest possible entry. In $YEAR, a young upstart made waves with their very first TwiPie story by claiming eternal victory in its announcement. This story, $AUTHOR alleged, could never be topped by any conceivable future competitor. The purportedly unbeatable candidate story consisted only of one word, if it may be called a word at all: 'TwiPie.'"
 > 
 > As a novice Twink, having only joined the Twinks' ranks three months prior, $AUTHOR's brazen attempt at a permanent win naturally ignited a firestorm of heated arguments throughout the TwiPie fandom. In some circles, the mere mention of $AUTHOR's name is enough to raise any Twink's hackles. 
 >
 > In a $YEAR poll at the annual Fillydelphia TwiPie convention $FAKE_CITATION, an overwhelming majority denied that the so-called story deserved any right to call itself by that name. Pronouncing a purple Princess's and pink party pony's names in portmanteau form does not a story make, the convention's patrons [TODO: can "patrons" mean attendees?] declared.
 >
-> $AUTHOR cried foul, launching allegations of bias in the survey's wording. "A prejudiced partisan push poll," $FAKE_CITATION they declared it in their column of the $MONTH $YEAR edition of TwiPie Monthly. 
+> $AUTHOR cried foul, launching allegations of bias in the survey's wording. Their $MONTH $YEAR guest column in TwiPie Monthly dismissed it as "A prejudiced partisan push poll" $FAKE_CITATION. (Footnote: The TwiPie Monthly editors graciously extended $AUTHOR the opportunity to publish an opinion column. Judging by the reaction, I doubt that they will repeat that mistake.[TODO: not objective enough; say "I doubt that they will extend another"?]
 >
-> To some, the survey decisively ended the debate — and $AUTHOR's claim to the Shortest TwiPie Story throne. Some TwiPie journals' editorial boards refuse to publish newly penned defenses of $AUTHOR's literary coup, seeing the poll as just punishment for $AUTHOR's hubris. Like the inventor's son of legend, the Earth pony soaring high on his father's wax wings, perhaps in their attempt at apotheosis $AUTHOR flew too close to the sun.
+> To some, the survey decisively ended the debate — and $AUTHOR's claim to the Shortest TwiPie Story throne. The TwiPie Quarterly editorial board, among other journals, refused to publish newly penned defenses of $AUTHOR's literary coup. $EDITOR1 called the poll a "just punishment for $AUTHOR's hubris." Like the inventor's son of legend, the Earth pony soaring high on his father's wax wings, perhaps in their attempt at apotheosis $AUTHOR flew too close to the sun.
 > 
-> This author would of course never endorse $AUTHOR's claim, but nonetheless cannot help but find themself drawn to the affair with something between pity and fascination. When $AUTHOR penned those fateful six letters, could they have possibly foreseen the far-reaching consequences? Did they dismay or delight in the ensuing discord? Does $AUTHOR really exist, or are they merely an avatar of the great draconequus himself? 
+> This author (Speed Date) would of course never endorse $AUTHOR's claim, but nonetheless cannot help but find themself drawn to the affair with something between pity and fascination. When $AUTHOR penned those fateful six letters, could they have possibly foreseen the far-reaching consequences? Did they dismay or delight in the ensuing discord? Does $AUTHOR really exist, or are they merely an avatar of the great draconequus himself? 
 >
 > Everytwink thought the tremendous tempest thoroughly through. Finished. Drama that the fandom outlived. $AUTHOR's vilification by the TwiPie community deterred anypony, even the boldest, from trying a similar stunt for a long time.
 >
