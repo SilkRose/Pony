@@ -1,40 +1,26 @@
 # TwiPie Speedrun World Record History
 
-Twilight called out to everypony, "Hey, everypony come over here. Pinkie found a story and we want to read it to you all!"
-
-Everypony assembled around Twilight and Pinkie. Twilight and Pinkie sat next to each other on the couch, while the rest used floor pillows.
-
-"What's the story, darling?" Rarity asked.
-
-Pinkie answered excitedly, "TwiPie Speedrun World Record History!"
-
-Rainbow Dash looked confused. "What?"
-
-Twilight answered, "It'll make sense when we start reading."
-
-Nopony had any further comments, so Twilight began the reading…
-
 > TwiPie Speedrun World Record History
 > or
 > A Brief History of TwiPie Speedwriting, and the Dangerous Temptation of Concision
 >
 > by Speed Date
->
-> Everypony loves a good romance story. I know I do! And do you know what's better than a good romance? A good *TwiPie* romance!
->
-> For anypony not in the know, TwiPie is what we call Twilight Sparkle and Pinkie Pie's romantic relationship.
-> 
-> Technically, its existence has yet to be proven. We still await any confirmation that they are actually in a relationship. But we can still dream! The TwiPie fandom has been rooting for them ever since they published their friendship lessons in the Friendship Journal.
-> 
-> I've been collecting any and all TwiPie stories I come across. And I've collected quite a lot, so many in fact I'm writing a book about a select few.
->
-> This book focuses on the shorter end of stories. I wanted to know what the shortest TwiPie story was.
->
-> As we get into each story, I'll explain the relevant categorization and information that you will need to know.
->
-> For this first story I decided the cutoff for short was one thousand words. This story is also glitch-less, but that'll be explained with a later story.
->
-> So, without further comment, the first story: Romantic Research by Silk Rose.
+
+Everypony loves a good romance story. I know I do! And do you know what's better than a good romance? A good *TwiPie* romance!
+
+For anypony not in the know, TwiPie is what we call Twilight Sparkle and Pinkie Pie's romantic relationship.
+
+Technically, its existence has yet to be proven. We still await any confirmation that they are actually in a relationship. But we can still dream! The TwiPie fandom has been rooting for them ever since they published their friendship lessons in the Friendship Journal.
+
+I've been collecting any and all TwiPie stories I come across. And I've collected quite a lot, so many in fact I'm writing a book about a select few.
+
+This book focuses on the shorter end of stories. I wanted to know what the shortest TwiPie story was.
+
+As we get into each story, I'll explain the relevant categorization and information that you will need to know.
+
+For this first story I decided the cutoff for short was one thousand words. This story is also glitch-less, but that'll be explained with a later story.
+
+So, without further comment, the first story: Romantic Research by Silk Rose.
 
 ***
 
@@ -546,65 +532,65 @@ Short TwiPie stories to use:
 
 > What do those of us who participate in the TwiPie appreciation community call ourselves? Somepony whose name is unfortunately lost to time had the delightful insight to combine the mares' first names into another portmanteau, an absolutely adorable autonym: "Twink."
 
-> Us faithful Twinks can only pray that should one of our journals find itself in the purple and pink hooves that intertwine in our dreams, [TODO say they'll confirm their relationship ]
+Us faithful Twinks can only pray that should one of our journals find itself in the purple and pink hooves that intertwine in our dreams, [TODO say they'll confirm their relationship ]
 
 […]
 
 > News of the competition broke on $DATE in $EDITION of *TwiPie Quarterly*. The editors found themselves swamped with submissions
 
-> A flurry of activity followed. The first two months brought word counts quickly dropped from the hundreds to the dozens. $AUTHOR2 claimed the crown in $MONTH $YEAR
+A flurry of activity followed. The first two months brought word counts quickly dropped from the hundreds to the dozens. $AUTHOR2 claimed the crown in $MONTH $YEAR
 
-> Word leaked on $DATE that several *TwiPie Quarterly* editors threw out many of the shortest competition entries. According to the anonymous leak, the editors disqualified every entry under two sentences. Rumors of the leak spread and festered until the *TwiPie Quarterly* editorial board felt compelled to release an official statement. To the community's shock and horror, the board confirmed the rumor and even defended the decision. The now-infamous statement claimed that every entry under two sentences "does not really deserve to be called a story *per se*," and therefore was removed from consideration.
-> 
-> The ensuing uproar consumed the community's attention. A common joke sprung up among devout Twinks to mock the decision: replying to any description by saying, "Does it really deserve to be called that, *per se*?" Dictionaries sold out across Equestria in the month after the statement's publication, fueled by the vain hopes of many a Twink to finally settle the debate by appealing to a higher linguistic authority. 
-> 
-> For proof, check out a dictionary in your local library. You're more likely than not to find a dog-eared page in the "S" section. Flip to it and you may even find the definition of "story" circled or underlined in messy ink or hastily-erased graphite.
+Word leaked on $DATE that several *TwiPie Quarterly* editors threw out many of the shortest competition entries. According to the anonymous leak, the editors disqualified every entry under two sentences. Rumors of the leak spread and festered until the *TwiPie Quarterly* editorial board felt compelled to release an official statement. To the community's shock and horror, the board confirmed the rumor and even defended the decision. The now-infamous statement claimed that every entry under two sentences "does not really deserve to be called a story *per se*," and therefore was removed from consideration.
+
+The ensuing uproar consumed the community's attention. A common joke sprung up among devout Twinks to mock the decision: replying to any description by saying, "Does it really deserve to be called that, *per se*?" Dictionaries sold out across Equestria in the month after the statement's publication, fueled by the vain hopes of many a Twink to finally settle the debate by appealing to a higher linguistic authority. 
+
+For proof, check out a dictionary in your local library. You're more likely than not to find a dog-eared page in the "S" section. Flip to it and you may even find the definition of "story" circled or underlined in messy ink or hastily-erased graphite.
 
 [TODO A skeptical Twi asks RD to check their dictionary; RD says "no way" & confirms it]
 
 > Yet as $MONTH's events revealed, the apparent unanimity of the editorial decision belied a growing schism. On $DATE, half of the editorial board resigned in protest. They immediately launched their own competing journal, *TwiPie Monthly*. As the name suggested, it offered competitors a quicker turnaround between submission and publication. Its founding issue began with a fateful promise: the editors unanimously pledged to accept and consider all entries for the shortest TwiPie story competition. The pledge would return to haunt them.
-> 
-> Twinks celebrated the new journal's creation by flooding them with short
-> 
-> Thanks to its shorter turnaround, the journal's first five editions catalyzed one of the best-known Twink feuds. $AUTHOR2 and $AUTHOR3 were, of course, both well-established members of the TwiPie community. The $MONTH $DATE issue featured each author's simple opening salvo. $AUTHOR2 wrote "Twilight Sparkle was in love with Pinkie Pie." $AUTHOR3 wrote "Twilight and Pinkie loved each other romantically." Until that issue, few had considered exactly what "shortest" should mean. Nopony bothered to formalize it as a rule. 
-> 
-> What makes a story "shortest"? Is it having the fewest words? Fewest letters? Fewest symbols? It may seem like a distinction without a difference, but the editorial board had to make a decision. Any choice they made would end with unhappy ponies making accusations of unfairness and changing the rules. 
-> 
-> Ultimately, they awarded the crown to $AUTHOR2. Shortest, they decreed, means fewest letters — or perhaps fewest symbols; a distinction the importance of which was yet to make itself known.[TODO rephrase last sentence]
-> 
-> Both butted heads again in the next issue: $AUTHOR3's straightforward 29-letter "Twilight Sparkle loved Pinkie Pie." defeated $AUTHOR2's cheeky 32-letter "Twilight and Pinkie kiss. Big surprise." In *TwiPie Monthly* $ISSUE_NUMBER_OR_DATE, the competition's crown transferred hooves.
-> 
-> $AUTHOR2's choice to include their second sentence still befuddles modern TwiPie scholars. That the two words are unnecessary is a position commanding near-universal acceptance in the literature $FAKE_CITATIONS. Yet nopony knows what compelled $AUTHOR2 to seize defeat from the jaws of victory via the pair's inclusion.
-> 
-> Hubris is among the most popular candidate motives $FAKE_CITATIONS. Some lean conspiratorial, accusing editors (or even $AUTHOR2) of throwing the round for some reason or another $FAKE_CITATION. $AUTHOR2's only public statement on the matter thus far focused on questioning whether the verb "loved" suffices to establish a romantic relationship, a question that the editorial board answered affirmatively despite the word's apparent ambiguity. Without a scholarly consensus or another public statement from $AUTHOR2, the world may never know what drove $AUTHOR2 to lose their crown.
-> 
-> $AUTHOR3 played conservative in their next month's entry, hoping to keep the crown by sticking to the strategy to which they owed its delivering:[TODO rephrase?] "Twilight loved Pinkie." Short, simple, and sweet. Alas, $AUTHOR3 found the crown a fickle friend, losing it again to $AUTHOR2's nearly identical entry: "*Twi* loved Pinkie" (emphasis mine).
-> 
-> Conspiratorial voices rose to a deafening volume, especially among $AUTHOR3's most ardent allies. Surely such similarity could not stem from mere *coincidence*, they argued $FAKE_CITATION. The entries differed by a mere three letters! In a later interview, $AUTHOR2 said that the pushback they faced exceeded rational scrutiny and grew to full-blown harassment, up to and including accusations of espionage $FAKE_CITATION!
-> 
-> Improbable as it may seem, coincidence seems the most likely suspect. $OCKHAM_PONY's razor cautions against multiplying explanations beyond necessity. Each author's phrasing already closely paralleled the other's. The shrinking letter count also by necessity shrinks the space of possible entries, especially when they must express the same meaning.
-> 
-> $AUTHOR2 proved a victim of their own success. They kept the crown for several months, but this only extended the harassment campaign [TODO rephrase to smooth it and to increase pompousness]. $AUTHOR5, a new challenger, tried to seize glory by submitting "Twi loved Pie." The editorial board ruled in favor of keeping $AUTHOR2 crowned, reasoning that "Twi loved Pie" could mean any member of the Pie family — or even the tasty treat itself!
+
+Twinks celebrated the new journal's creation by flooding them with short
+
+Thanks to its shorter turnaround, the journal's first five editions catalyzed one of the best-known Twink feuds. $AUTHOR2 and $AUTHOR3 were, of course, both well-established members of the TwiPie community. The $MONTH $DATE issue featured each author's simple opening salvo. $AUTHOR2 wrote "Twilight Sparkle was in love with Pinkie Pie." $AUTHOR3 wrote "Twilight and Pinkie loved each other romantically." Until that issue, few had considered exactly what "shortest" should mean. Nopony bothered to formalize it as a rule. 
+
+What makes a story "shortest"? Is it having the fewest words? Fewest letters? Fewest symbols? It may seem like a distinction without a difference, but the editorial board had to make a decision. Any choice they made would end with unhappy ponies making accusations of unfairness and changing the rules. 
+
+Ultimately, they awarded the crown to $AUTHOR2. Shortest, they decreed, means fewest letters — or perhaps fewest symbols; a distinction the importance of which was yet to make itself known.[TODO rephrase last sentence]
+
+Both butted heads again in the next issue: $AUTHOR3's straightforward 29-letter "Twilight Sparkle loved Pinkie Pie." defeated $AUTHOR2's cheeky 32-letter "Twilight and Pinkie kiss. Big surprise." In *TwiPie Monthly* $ISSUE_NUMBER_OR_DATE, the competition's crown transferred hooves.
+
+$AUTHOR2's choice to include their second sentence still befuddles modern TwiPie scholars. That the two words are unnecessary is a position commanding near-universal acceptance in the literature $FAKE_CITATIONS. Yet nopony knows what compelled $AUTHOR2 to seize defeat from the jaws of victory via the pair's inclusion.
+
+Hubris is among the most popular candidate motives $FAKE_CITATIONS. Some lean conspiratorial, accusing editors (or even $AUTHOR2) of throwing the round for some reason or another $FAKE_CITATION. $AUTHOR2's only public statement on the matter thus far focused on questioning whether the verb "loved" suffices to establish a romantic relationship, a question that the editorial board answered affirmatively despite the word's apparent ambiguity. Without a scholarly consensus or another public statement from $AUTHOR2, the world may never know what drove $AUTHOR2 to lose their crown.
+
+$AUTHOR3 played conservative in their next month's entry, hoping to keep the crown by sticking to the strategy to which they owed its delivering:[TODO rephrase?] "Twilight loved Pinkie." Short, sweet, and simple. Alas, $AUTHOR3 found the crown a fickle friend, losing it again to $AUTHOR2's nearly identical entry: "*Twi* loved Pinkie" (emphasis mine).
+
+Conspiratorial voices rose to a deafening volume, especially among $AUTHOR3's most ardent allies. Surely such similarity stemmed from something surpassing simple *coincidence*, they argued $FAKE_CITATION. The entries differed by a mere three letters! In a later interview, $AUTHOR2 said that the pushback they faced exceeded rational scrutiny and grew to full-blown harassment, up to and including accusations of espionage $FAKE_CITATION!
+
+Improbable as it may seem, coincidence seems the most likely suspect. $OCKHAM_PONY's razor cautions against multiplying explanations beyond necessity. Each author's phrasing already closely paralleled the other's. The shrinking letter count also by necessity shrinks the space of possible entries, especially when they must express the same meaning.
+
+$AUTHOR2 proved a victim of their own success. They kept the crown for several months, but this only extended the harassment campaign [TODO rephrase to smooth it and to increase pompousness]. $AUTHOR5, a new challenger, tried to seize glory by submitting "Twi loved Pie." The editorial board ruled in favor of keeping $AUTHOR2 crowned, reasoning that "Twi loved Pie" could mean any member of the Pie family — or even the tasty treat itself!
 > 
 [TODO Use these phrasings somewhere?
 > $AUTHOR3 wrested back the crown from $AUTHOR2 in the next issue, confident in their achievement 
 > $AUTHOR2 retook the crown by submitting "Twilight Sparkle loved Pinkie Pie." The two authors' competition evolved into a true feud when $AUTHOR3 responded by 
-> 
-> Yet of all known candidates for the title of shortest TwiPie story, even $AUTHOR2's, none has inspired more controversy than the seemingly simplest possible entry. In $YEAR, a young upstart made waves with their very first TwiPie story by claiming eternal victory in its announcement. This story, $AUTHOR alleged, could never be topped by any conceivable future competitor. The purportedly unbeatable candidate story consisted only of one word, if it may be called a word at all: 'TwiPie.'"
-> 
-> As a novice Twink, having only joined the Twinks' ranks three months prior, $AUTHOR's brazen attempt at a permanent win naturally ignited a firestorm of heated arguments throughout the TwiPie fandom. In some circles, the mere mention of $AUTHOR's name is enough to raise any Twink's hackles. 
->
-> In a $YEAR poll at the annual Fillydelphia TwiPie convention $FAKE_CITATION, an overwhelming majority denied that the so-called story deserved any right to call itself by that name. Pronouncing a purple Princess's and pink party pony's names in portmanteau form does not a story make, the convention's patrons [TODO: can "patrons" mean attendees?] declared.
->
-> $AUTHOR cried foul, launching allegations of bias in the survey's wording. Their $MONTH $YEAR guest column in TwiPie Monthly dismissed it as "A prejudiced partisan push poll" $FAKE_CITATION. (Footnote: The TwiPie Monthly editors graciously extended $AUTHOR the opportunity to publish an opinion column. Judging by the reaction, I doubt that they will repeat that mistake.[TODO: not objective enough; say "I doubt that they will extend another"?]
->
-> To some, the survey decisively ended the debate — and $AUTHOR's claim to the Shortest TwiPie Story throne. The TwiPie Quarterly editorial board, among other journals, refused to publish newly penned defenses of $AUTHOR's literary coup. $EDITOR1 called the poll a "just punishment for $AUTHOR's hubris." Like the inventor's son of legend, the Earth pony soaring high on his father's wax wings, perhaps in their attempt at apotheosis $AUTHOR flew too close to the sun.
-> 
-> This author (Speed Date) would of course never endorse $AUTHOR's claim, but nonetheless cannot help but find themself drawn to the affair with something between pity and fascination. When $AUTHOR penned those fateful six letters, could they have possibly foreseen the far-reaching consequences? Did they dismay or delight in the ensuing discord? Does $AUTHOR really exist, or are they merely an avatar of the great draconequus himself? 
->
-> Everytwink thought the tremendous tempest thoroughly through. Finished. Drama that the fandom outlived. $AUTHOR's vilification by the TwiPie community deterred anypony, even the boldest, from trying a similar stunt for a long time.
->
-> Yet on one fateful morning, hundreds of Twinks opened their freshly delivered copies of *TwiPie Monthly* 's $MONTH $YEAR edition and felt a sudden, spine-chilling sense of deja vu. Sometwink finally surpassed $AUTHOR's record of sheer gall. Hundreds stared stupefied at three simple symbols who promised to tear apart the scarred wounds of bygone semantic wars and wreak unimaginable havoc among the Twinks.
-> 
-> Centered on the front cover, in bold and underlined font, under the provocative headline "$AUTHOR4: the next $AUTHOR?,"  a harbinger of resurrected shouting matches and endless redefinitions, sat an innocent-looking equation: "T+P."
+
+Yet of all known candidates for the title of shortest TwiPie story, even $AUTHOR2's, none has inspired more controversy than the seemingly simplest possible entry. In $YEAR, a young upstart made waves with their very first TwiPie story by claiming eternal victory in its announcement. This story, $AUTHOR1 alleged, could never be topped by any conceivable future competitor. The purportedly unbeatable candidate story consisted only of one word, if it may be called a word at all: 'TwiPie.'"
+
+As a novice Twink, having only joined the Twinks' ranks three months prior, $AUTHOR1's brazen attempt at a permanent win naturally ignited a firestorm of heated arguments throughout the TwiPie fandom. In some circles, the mere mention of $AUTHOR1's name is enough to raise any Twink's hackles. 
+
+In a $YEAR poll at the annual Fillydelphia TwiPie convention $FAKE_CITATION, an overwhelming majority denied that the so-called story deserved any right to call itself by that name. Pronouncing a purple Princess's and pink party pony's names in portmanteau form does not a story make, the convention's patrons [TODO: can "patrons" mean attendees?] declared.
+
+$AUTHOR1 cried foul, launching allegations of bias in the survey's wording. Their $MONTH $YEAR guest column in TwiPie Monthly dismissed it as "A prejudiced partisan push poll" $FAKE_CITATION. (Footnote: The TwiPie Monthly editors graciously extended $AUTHOR1 the opportunity to publish an opinion column. Judging by the reaction, I doubt that they will repeat that mistake.[TODO: not objective enough; say "I doubt that they will extend another"?]
+
+To some, the survey decisively ended the debate — and $AUTHOR1's claim to the Shortest TwiPie Story throne. The *TwiPie Quarterly* editorial board, among other journals, subsequently refused to publish newly penned defenses of $AUTHOR1's literary coup. $EDITOR1 called the poll a "just punishment for $AUTHOR1's hubris." Like the mythical Earth pony soaring high on his father's wax wings, perhaps in their attempt at apotheosis $AUTHOR1 flew too close to the sun.
+
+This author (Speed Date) would of course never endorse $AUTHOR1's claim, but nonetheless cannot help but find themself drawn to the affair with something between pity and fascination. When $AUTHOR1 penned those fateful six letters, could they have possibly foreseen the far-reaching consequences? Did they dismay or delight in the ensuing discord? Does $AUTHOR1 really exist, or are they merely an avatar of the great draconequus himself? 
+
+Everytwink thought the tremendous tempest thoroughly through. Finished. Drama that the fandom outlived. $AUTHOR1's vilification by the TwiPie community deterred anypony, even the boldest, from trying a similar stunt for a long time.
+
+Yet on one fateful morning, hundreds of Twinks opened their freshly delivered copies of *TwiPie Monthly* 's $MONTH $YEAR edition and felt a sudden, spine-chilling sense of deja vu. Sometwink finally surpassed $AUTHOR1's record of sheer gall. Hundreds stared stupefied at three simple symbols who promised to tear apart the scarred wounds of bygone semantic wars and wreak unimaginable havoc among the Twinks.
+
+Centered on the front cover, in bold and underlined font, under the provocative headline "Silk Rose: the next $AUTHOR1?,"  a harbinger of resurrected shouting matches and endless redefinitions, sat five symbols that would look far more innocent carved into a tree than where they were. The cover prominently displayed Silk Rose's new contender for shortest TwiPie story of all time: "TS♥️PP."
 
