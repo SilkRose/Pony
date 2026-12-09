@@ -1,4 +1,4 @@
-# Draconequus
+# Dimensional Discord
 
 Twilight spotted a crumpled page and said, "Huh, what's this? I… this doesn't make any sense at all! It's just gibberish!"
 
