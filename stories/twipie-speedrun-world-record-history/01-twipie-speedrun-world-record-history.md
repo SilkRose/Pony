@@ -138,7 +138,71 @@ They loved the second kiss just as much as the first, and when they were pulling
 
 Twilight giggled and returned the favor, kissing Pinkie on the cheek again.
 
+Pinkie asked in curious voice, "What's next?"
 
+Twilight checked her list. They were at the last item. "C-cuddling."
+
+Pinkie gasped. "Twilight!"
+
+Twilight was shocked. "What?"
+
+"I can't believe you're trying to get me in your bed and you haven't even asked me out yet."
+
+"Oh, I'm sorry."
+
+"You are going to ask, right?"
+
+Twilight steadied herself. "Pinkie Pie, will you go out with me?"
+
+Pinkie smiled, leaning in to kiss Twilight again. After the kiss Pinkie answered, "Yes."
+
+Twilight hugged Pinkie and cheered. "Yay!"
+
+Pinkie hugged back as Twilight wrote the last thing in her notes.
+
+"Hey, what's in your notes anyway?"
+
+Twilight blushed and gave Pinkie the note card to read.
+
+> Hoof holding: Pinkie Pie is cute.
+>
+> Hugging: Pinkie Pie is cute.
+>
+> Nuzzling: Pinkie Pie is cute.
+>
+> Hoof kissing: Pinkie Pie is cute.
+>
+> Cheek kissing: Pinkie Pie is cute.
+>
+> Kissing: Pinkie Pie is cute.
+
+Pinkie giggled. "Wow, you really had a big crush on me."
+
+Twilight blushed even harder than before. "You had to have had a pretty big crush on me to do all that!"
+
+Pinkie just nodded. "Do you want to go cuddle now?"
+
+Twilight nodded and led Pinkie to her bed.
+
+They laid down facing each other before Pinkie grabbed and held Twilight's hoof.
+
+Twilight asked, "What exactly do ponies do when cuddling?"
+
+Pinkie answered, "Usually they hold each other in different ways."
+
+"I like the sound of that."
+
+"Me too."
+
+Twilight took the initiative and wrapped her hooves around Pinkie, pulling her into a tight embrace.
+
+Pinkie responded by kissing Twilight.
+
+Twilight kissed back before nuzzling Pinkie.
+
+Pinkie said softly, "I love you, Twilight."
+
+Twilight replied in kind, "I love you too, Pinkie."
 
 ***
 
