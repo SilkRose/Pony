@@ -252,7 +252,7 @@ Rainbow Dash smiled sheepishly, rubbing the back of her mane. "So, about that…
 
 Twilight let out a loud groan before facehoofing. "Of course you didn't… ugh. I guess I'll go trace the sender myself."
 
-As Twilight walked away, Pinkie Pie turned towards Rainbow Dash, whispering. "What was that about?"
+As Twilight walked away, Pinkie Pie turned towards Rainbow Dash, whispering, "What was that about?"
 
 "Some nerdy stuff that I'm *way too cool* to understand. Hey, you wanna go grab some ice cream?"
 
