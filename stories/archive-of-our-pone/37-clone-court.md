@@ -36,7 +36,7 @@ Pinkie commented, "Hey, that's me!"
 >
 > Also, please don't come after me...
 >
-> Love,
+> Love,  
 > Yourself
 
 Twilight said, "That's interesting, I never considered one of the clones getting away…"
@@ -107,7 +107,7 @@ Twilight said, "Those are all very reasonable demands, but I don't know how you 
 
 Pinkie asked, "Do you think we can try and help this Pinkie?"
 
-Twilight shrugged. "I don't know if we can, it sounds like they don't want to be found."
+Twilight shrugged. "I don't know if we can, it sounds like she doesn't want to be found."
 
 > The plaintiff Pie's lawyer sat down.
 >
