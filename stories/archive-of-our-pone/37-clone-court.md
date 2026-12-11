@@ -88,7 +88,7 @@ Twilight nodded.
 > 
 > Was it for the time she ate an entire cake and told Mrs. Cake that she only ate half?
 >
-> Was it for the time she forgot to pay for a pack of bubble gum when she visited Manhattan for the first time as a filly?
+> Was it for the time she forgot to pay for a pack of bubble gum when she visited Manehattan for the first time as a filly?
 >
 > Was it for the time she booped the statue of Discord, thirty-seven days before he escaped his stone prison?
 
@@ -184,6 +184,8 @@ Rainbow joked, "Sounds like our Pinkie."
 
 Rarity retorted, "Sounds like *you*."
 
+Everypony beside Rainbow giggled.
+
 > Twilight sighed. "Pinkie may have made a mistake, but her ability to throw parties shouldn't be taken away! That would be _no fun!_"
 >
 > Suddenly the whole jury sat up and gasped.  "No fun?" they shouted.  "No fun?"
@@ -202,7 +204,7 @@ Rarity retorted, "Sounds like *you*."
 >
 > So Pinkie Pie was set free.  She promised all the Pinkies that from now on, everyponk would be allowed to have fun.
 
-Twilight commented, "Aww, that was *fun*!"
+Twilight commented, "Aww, that was a *fun* story!"
 
 Pinkie repeated her. "Fun!"
 
