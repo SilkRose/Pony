@@ -398,81 +398,109 @@ Luckily for her, Pinkie told her about her own feelings.
 
 Both mares blushed as Twilight replied, "I want that too."
 
-They leaned in and shared their first kiss. It was magical and super cute!
+>They leaned in and shared their first kiss. It was magical and super cute!
 
 ***
+
+[…]
+
+What do those of us who participate in the TwiPie appreciation community call ourselves? Somepony whose name is unfortunately lost to time had the delightful insight to combine the mares' first names into another portmanteau, an absolutely adorable autonym: "Twink."
+
+Us faithful Twinks can only pray that should one of our journals find itself in the purple and pink hooves that intertwine in our dreams, [TODO say they'll confirm their relationship ]
+
+[…]
+
+News of the competition broke on $DATE in $EDITION of *TwiPie Quarterly*. A flurry of activity followed. The editors found themselves swamped with submissions. 
+
+[…]
+
+Not everypony entering TwiPie Quarterly's competition did so under their own name, a fact clearly proven by the story *Apocalypse Averted*'s alleged authorship. The following story is credited only to "Pinkie Pie."
 
 ## Apocalypse Averted
 
-The world was over.
+> The world was over.
+> 
+> Their enemies had won. Nothing remained for Twilight and her friends to save.
+> 
+> The world, and perhaps the entire universe,  was all but destroyed already.
+> 
+> Alas, nothing could stop the future…
+> 
+> Well, nothing but the most amazingest awesome cute pretty cool couple ever!
+> 
+> Yes, that's right, all they had to do was get Twilight and Pinkie together and the world would be saved!
+> 
+> How, you might ask? I'll explain!
+> 
+> Twilight is super duper smart, and very cute.
+>
+> Pinkie is super duper cute, and very smart.
+> 
+> They ***need*** to date, otherwise the whole everything will explode, okay?
+> 
+> Rarity pleaded with Twilight. "Darling, you need to kiss her, please. Don't you see how adorable she is?"
+> 
+> Rainbow rallied Pinkie. "Listen Pinks, you need to go over there and kiss Twilight like you've never kissed anypony ever before!"
+> 
+> Applejack gave Twilight a pep talk. "I don't know if you got them there feelings for Pinkie, but you need to kiss her real good to save our friends, ya hear?"
+> 
+> Fluttershy hugged Pinkie. "I would kiss her for you if I could."
+> 
+> They both agreed to try this absolutely crazy adorable idea.
+> 
+> Twilight leaned in to kiss.
+> 
+> Pinkie followed suit.
+> 
+> Their lips met and…
+> 
+> The world exploded from the sheer amount of cuteness, oh my gosh!!!!!1
 
-Their enemies had won. Nothing remained for Twilight and her friends.
+Among the few extant bona fide writings of Pinkie Pie, fewer still are publicly available. Evaluating the verisimilitude of the imposter's style is therefore impossible at worst and at best indirect. However, one may imagine that had the pink party pony herself submitted an entry, it may look something like *Apocalypse Averted* — given certain popular assumptions about the nature of her relationship to Her Highness Princess Sparkle, and perhaps written at a younger age.
 
-The world would be destroyed, perhaps even the whole universe.
+Some scholars see the silly story's stylistic similarity to Pinkie Pie's speaking style as suggesting satirical intent, calling it "a Pinkie Pie parody." $FAKE_CITATION Parodic intent would also explain the attribution to Pinkie; perhaps the story was submitted *as if* written by Pinkie Pie — hopefully in a loving spirit, not to poke fun at our favorite party pony.
 
-Alas, nothing could stop the future…
+*Apocalypse Averted* was not the only entry submitted under the name Pinkie Pie. Yet to date, no known author has come forward and claimed credit for the submissions attributed to her. Tangentially, one may wonder why a Twink would attribute their story to Pinkie but not to Princess Sparkle. Several plausible explanations suggest themselves. Perhaps her title intimidates authors who fear the ramifications of falsely claiming to write in a Princess's name. Perhaps few feel bold enough to attribute their imperfect writing to anypony so famously well-read. 
 
-Well, nothing but the most amazing-est awesome cute pretty cool couple ever!
+And I will of course acknowledge the remote possibility that the entries were penned by the genuine article — that Pinkie Pie knows of our competition and actively contributes her own writing — only as a joke. Obviously, neither mare will read these words, busy as they are saving and/or running Equestria.
 
-Yes, that's right, all they had to do was get Twilight and Pinkie together and the world would be saved!
-
-How, you might ask? I'll explain!
-
-Twilight is super duper smart, and very cute.
-
-Pinkie is super duper cute, and very smart.
-
-They ***need*** to date, otherwise the whole everything will explode, okay?
-
-Rarity pleaded with Twilight. "Darling, you need to kiss her, please. Don't you see how adorable she is?"
-
-Rainbow rallied Pinkie. "Listen Pinks, you need to go over there and kiss Twilight like you've never kissed anypony ever before!"
-
-Applejack gave Twilight a pep talk. "I don't know if you got them there feelings for Pinkie, but you need to kiss her real good to save our friends, ya hear?"
-
-Fluttershy hugged Pinkie. "I would kiss her for you if I could."
-
-They both agreed to try this absolutely crazy adorable idea.
-
-Twilight leaned in to kiss.
-
-Pinkie followed suit.
-
-Their lips met and…
-
-The world exploded from the sheer amount of cuteness, oh my gosh!!!!!1
-
-***
+*TwiPie Quarterly* accepted submissions from all ages and ability levels, evidenced by *The Princess of Parties.* I present the story exactly as it was published, and presumably exactly as it was submitted:
 
 ## The Princess of Parties
 
-Twilight and Pinkie both had longstanding crushes on each other.
+> Twilight and Pinkie both had longstanding crushes on each other.
+> 
+> Neither of them entertained the idea of dating for one reason: princess-ness.
+> 
+> If they started to date, Twilight would obviously have to make Pinkie a princess.
+> 
+> She would be the princess of parties, and it would be amazing. (In my opinion lol)
+> 
+> But, if Pinkie became a princess, that would be like unfair to their other friends.
+> 
+> So, Twilight did the only reasonable thing in such a situation: she made them all princesses.
+> 
+> Applejack was the princess of apples.
+> 
+> Fluttershy the princess of animals.
+> 
+> Rarity the princess of pretty.
+> 
+> Rainbow Dash the princess of awesome.
+> 
+> Twilight was already the princess of friendship.
+> 
+> And now, Pinkie was the princess of parties! (And cuteness! ^-^)
+> 
+> Now, they could be together forever!
+> 
+> Oh, and they kissed! hehe
 
-Neither of them entertained the idea of dating for one reason: princess-ness.
+Clearly the editors believed that imposing quality control or altering the entries in any fashion would violate the spirit of the competition.
 
-If they started to date, Twilight would obviously have to make Pinkie a princess.
+Yet perhaps I judge *The Princess of Parties* too harshly. Without a public statement or any other publication record, there is no way of determining the author's age. Seeing as I'd rather not put anything berating a child on my publication record, I will clarify that the standard my comments apply only holds for well-read adult ponies. 
 
-She would be the princess of parties, and it would be amazing. (In my opinion lol)
-
-But, if Pinkie became a princess, that would be like unfair to their other friends.
-
-So, Twilight did the only reasonable thing in such a situation: she made them all princesses.
-
-Applejack was the princess of apples.
-
-Fluttershy the princess of animals.
-
-Rarity the princess of pretty.
-
-Rainbow Dash the princess of ??.
-
-Twilight was already the princess of friendship.
-
-And now, Pinkie was the princess of parties! (And cuteness! ^-^)
-
-Now, they could be together forever!
-
-Oh, and they kissed! hehe
+[…]
 
 ***
 
@@ -591,18 +619,7 @@ Short TwiPie stories to use:
 
 ***
 
-
-## […]
-
-> What do those of us who participate in the TwiPie appreciation community call ourselves? Somepony whose name is unfortunately lost to time had the delightful insight to combine the mares' first names into another portmanteau, an absolutely adorable autonym: "Twink."
-
-Us faithful Twinks can only pray that should one of our journals find itself in the purple and pink hooves that intertwine in our dreams, [TODO say they'll confirm their relationship ]
-
 […]
-
-> News of the competition broke on $DATE in $EDITION of *TwiPie Quarterly*. The editors found themselves swamped with submissions
-
-A flurry of activity followed. The first two months brought word counts quickly dropped from the hundreds to the dozens. $AUTHOR2 claimed the crown in $MONTH $YEAR
 
 Word leaked on $DATE that several *TwiPie Quarterly* editors threw out many of the shortest competition entries. According to the anonymous leak, the editors disqualified every entry under two sentences. Rumors of the leak spread and festered until the *TwiPie Quarterly* editorial board felt compelled to release an official statement. To the community's shock and horror, the board confirmed the rumor and even defended the decision. The now-infamous statement claimed that every entry under two sentences "does not really deserve to be called a story *per se*," and therefore was removed from consideration.
 
@@ -612,7 +629,7 @@ For proof, check out a dictionary in your local library. You're more likely than
 
 [TODO A skeptical Twi asks RD to check their dictionary; RD says "no way" & confirms it]
 
-> Yet as $MONTH's events revealed, the apparent unanimity of the editorial decision belied a growing schism. On $DATE, half of the editorial board resigned in protest. They immediately launched their own competing journal, *TwiPie Monthly*. As the name suggested, it offered competitors a quicker turnaround between submission and publication. Its founding issue began with a fateful promise: the editors unanimously pledged to accept and consider all entries for the shortest TwiPie story competition. The pledge would return to haunt them.
+Yet as $MONTH's events revealed, the apparent unanimity of the editorial decision belied a growing schism. On $DATE, half of the editorial board resigned in protest. They immediately launched their own competing journal, *TwiPie Monthly*. As the name suggested, it offered competitors a quicker turnaround between submission and publication. Its founding issue began with a fateful promise: the editors unanimously pledged to accept and consider all entries for the shortest TwiPie story competition. The pledge would return to haunt them.
 
 Twinks celebrated the new journal's creation by flooding them with short
 
@@ -635,8 +652,8 @@ Conspiratorial voices rose to a deafening volume, especially among $AUTHOR3's mo
 Improbable as it may seem, coincidence seems the most likely suspect. $OCKHAM_PONY's razor cautions against multiplying explanations beyond necessity. Each author's phrasing already closely paralleled the other's. The shrinking letter count also by necessity shrinks the space of possible entries, especially when they must express the same meaning.
 
 $AUTHOR2 proved a victim of their own success. They kept the crown for several months, but this only extended the harassment campaign [TODO rephrase to smooth it and to increase pompousness]. $AUTHOR5, a new challenger, tried to seize glory by submitting "Twi loved Pie." The editorial board ruled in favor of keeping $AUTHOR2 crowned, reasoning that "Twi loved Pie" could mean any member of the Pie family — or even the tasty treat itself!
-> 
-[TODO Use these phrasings somewhere?
+
+[TODO Use these phrasings somewhere?]
 > $AUTHOR3 wrested back the crown from $AUTHOR2 in the next issue, confident in their achievement 
 > $AUTHOR2 retook the crown by submitting "Twilight Sparkle loved Pinkie Pie." The two authors' competition evolved into a true feud when $AUTHOR3 responded by 
 
@@ -656,5 +673,5 @@ Everytwink thought the tremendous tempest thoroughly through. Finished. Drama th
 
 Yet on one fateful morning, hundreds of Twinks opened their freshly delivered copies of *TwiPie Monthly* 's $MONTH $YEAR edition and felt a sudden, spine-chilling sense of deja vu. Sometwink finally surpassed $AUTHOR1's record of sheer gall. Hundreds stared stupefied at three simple symbols who promised to tear apart the scarred wounds of bygone semantic wars and wreak unimaginable havoc among the Twinks.
 
-Centered on the front cover, in bold and underlined font, under the provocative headline "Silk Rose: the next $AUTHOR1?,"  a harbinger of resurrected shouting matches and endless redefinitions, sat five symbols that would look far more innocent carved into a tree than where they were. The cover prominently displayed Silk Rose's new contender for shortest TwiPie story of all time: "TS♥️PP."
+Centered on the front cover, in bold and underlined font, under the provocative headline "Silk Rose: the next $AUTHOR1?,"  a harbinger of resurrected shouting matches and endless redefinitions, sat five symbols that would look far more innocent carved into a tree than where they were.[TODO: rephrase from "that would" on] The cover prominently displayed Silk Rose's new contender for shortest TwiPie story of all time: "TS♥️PP."
 
