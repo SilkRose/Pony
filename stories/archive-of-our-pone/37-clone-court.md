@@ -133,4 +133,10 @@ Fluttershy comforted Pinkie, stroking her back. "I'm sure she doesn't hate you. 
 
 > Pinkie's lawyer sat back down and the judge addressed the courtroom.
 >
-> 
+> "Plaintiff Pie, would you like to question your client?"
+>
+> They nodded and Pinkie's first clone made her way to the witness stand.
+>
+> Their lawyer asked, "What do you think of Pinkie Prime's use of the Mirror Pool?"
+>
+> The clone took a second before she answered, ""
