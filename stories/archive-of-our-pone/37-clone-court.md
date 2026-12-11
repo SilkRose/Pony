@@ -92,59 +92,46 @@ Twilight nodded in agreement.
 > Twilight comforted her. "Don't worry. We'll win this case, I hope."
 >
 > The bailiff Pinkie stepped forward. "All rise."
-
-
-
-> The judge explained, "Everyponk you created does not live life as you do, as you will find out during this trial."
 >
-> Pinkie turned to her lawyer. "You're supposed to help me, right? What do I do?"
+> Everypony stands up.
 >
-> "You need to let me do the talking whenever I can."
+> "Now presenting the honorable and cute judge Pinkie D. Pie."
 >
-> The judge said, "Plaintiff Pie, would you like to give your opening statement?"
+> The judge Pinkie came out wearing the typical robe and white wig. She sat down and banged a rubber chicken against the sound block. "Order in the court!"
+>
+> the bailiff continued, "We will be proceeding with the case of Pinkie Pie versus Pinkie Pie."
+>
+> the judge looked at the plaintiff. "Your opening statement, plaintiff Pie."
 >
 > The plaintiff's lawyer stood up and walked in front of the judge. "Yes your honor."
 >
-> They turned around the face the audience. "My client was the first clone created by Miss Pie, and she was promised fun —" a few Pinkies shout fun in the courtroom "— but, my client has had to live in the shadow of the defendant, unable to have fun most of her life."
+> They turned around the face the audience. "My client just wants to have fun!"
 >
-> They continued as they looked at their Pinkie, "My client as everyponk here knows gets recognized as one of the most popular ponies in all of a Equestria, a national hero, and savior of the kingdom of multiple occasions."
+> A few random Pinkies from the jury and audience repeat the word fun.
 >
-> They finished while looking at Pinkie prime. "My client seeks justice for her and everyponk. We want the ability to exist in a world that we weren't meant to be in. We want the right to exist, and not be recognized as someponk we aren't. We want the ability to live a normal life like everypony else in Equestria."
+> "She has a dream, like anyponk would. And her dream is…"
+>
+> She turns to her client. "What was your dream again?"
+>
+> "To throw parties!"
+>
+> "Yes, my client wants to throw parties and have lots of fun!"
+>
+> They sat back down. "I believe I've made my point clear. I rest my case your honor."
 
-Twilight said, "Those are all very reasonable demands, but I don't know how you would accomplish them…"
+Twilight said, "I don't think your clone knows how court cases work."
 
-Pinkie asked, "Do you think we can try and help this Pinkie?"
+Pinkie admitted, "I don't think I know how they work…"
 
-Twilight shrugged. "I don't know if we can, it sounds like she doesn't want to be found."
+> Twilight looked at Pinkie with a smile. "Pinkie, this is great, they have no idea what they're doing. We're sure to win this!"
+>
+> Pinkie cheered. "Yay!"
+>
+> The judge called on Twilight. "Defense, your opening statement."
+>
+> Twilight stood up and went in front of the judge. "Ladies and gentleponks of the jury, my client was simply trying to not miss out on any fun."
+>
+> More Pinkies repeated fun after Twilight.
+>
+> She looked at the jury. "Who among you could blame anypinkie for wanting to maximize the fun of themselves and their friends."
 
-> The plaintiff Pie's lawyer sat down.
->
-> The judge looked at Pinkie's lawyer. "Your opening statement, defense."
->
-> Pinkie's lawyer got up and stood facing her.
->
-> "Pinkie prime wants to make this right with everyponk, but she wants to do it without ruining her own life. We can accomplish a solution to satisfy everyponk. We need to work together and let her friends help."
->
-> She looked at the judge. "My client never meant to cause any pain when she created all her clones. She just wanted to have some fun." A few more Pinkie's said fun. "She didn't want to miss hanging out with her friends, who could blame her when her friends were doing such cool activities."
->
-> She looked at the plaintiff Pinkie. "My client would like to apologize to everyponk. She didn't understand how the clones would come out, and didn't think about the consequences. She can make this right, you just need to give her the chance."
-
-Twilight commented, "Pinkie, your opening statement seems a lot weaker than the plaintiff's."
-
-Rarity said, "Well, that makes sense if this is written by one of her clones."
-
-Rainbow agreed. "Yea, they probably hate Pinkie."
-
-Twilight, Applejack, and Rarity all glared at Rainbow.
-
-Fluttershy comforted Pinkie, stroking her back. "I'm sure she doesn't hate you. Remember what she said in the forward."
-
-> Pinkie's lawyer sat back down and the judge addressed the courtroom.
->
-> "Plaintiff Pie, would you like to question your client?"
->
-> They nodded and Pinkie's first clone made her way to the witness stand.
->
-> Their lawyer asked, "What do you think of Pinkie Prime's use of the Mirror Pool?"
->
-> The clone took a second before she answered, ""
