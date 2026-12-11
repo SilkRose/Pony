@@ -60,7 +60,7 @@ Everypony gasped.
 >
 > Please don't look for me.
 >
-> Love,  
+> Love,
 > 
 > Yourself
 
@@ -238,25 +238,25 @@ Even Rarity joined in. "Fun!"
 
 Everypony giggled.
 
-Twilight noticed something., "Oh, wait, there's another page."
+Twilight noticed something. "Oh, wait, there's another page."
 
-She flipped the page and read the last little bit aloud…
+She flipped the page and read the last part aloud…
 
-> ### *Afterwards by Pinkie Pie*
+> ### *Afterword by Pinkie Pie*
 >
 > Dear Pinkie,
 >
-> While writing this story I realized that I could use some help.
+> While writing this story, I realized that I could use some help.
 >
 > I think you may be the only pony who can help me.
 >
-> If you decide you want to help, meet me at *you know where*.
+> If you decide you want to help, then meet me at *you know where*.
 >
 > Love,
 >
 > Myself
 
-Twilight asked, "Where is she talking about Pinkie?"
+Twilight asked, "Where is she talking about, Pinkie?"
 
 Fluttershy asked, "Are you going to help her?"
 
@@ -264,8 +264,10 @@ Pinkie simply nodded and left without a word.
 
 ***
 
-Pinkie stood silent in front of the mirror pool. She stared at her reflection until a second one appeared beside her.
+Pinkie stared silently into the Mirror Pool. Her reflection stared back.
 
-She turned to herself, and before she could say anything, she found a pair of familiar hooves wrapped around her in a hug.
+A second one appeared beside her.
 
-She hugged back.
+She turned to face herself. Before either Pinkie Pie could say anything, she found a pair of familiar hooves wrapped around her.
+
+She hugged herself back.
