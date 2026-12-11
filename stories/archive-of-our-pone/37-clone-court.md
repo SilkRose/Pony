@@ -133,5 +133,9 @@ Pinkie admitted, "I don't think I know how they work…"
 >
 > More Pinkies repeated fun after Twilight.
 >
-> She looked at the jury. "Who among you could blame anypinkie for wanting to maximize the fun of themselves and their friends."
+> She looked at the jury. "Who among you could blame anypinkie for wanting to maximize the fun for themselves and their friends."
+>
+> The jury wasn't really paying attention. A few of them were already asleep somehow. A few were looking around the room. And the rest were staring at their own hooves.
+>
+> Twilight sighed. "Pinkie may have made a mistake, but her ability to throw parties shouldn't be taken away!"
 
