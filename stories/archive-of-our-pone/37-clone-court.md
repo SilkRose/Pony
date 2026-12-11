@@ -179,7 +179,11 @@ Pinkie shrugged. "I don't think *I* know how they work!"
 > She looked at the jury. "Who among you could blame anypinkie for wanting to have fun? For wanting to maximize the fun for themselves and their friends?"
 >
 > The jury wasn't really paying attention. A few of them were already asleep somehow. A few were looking around the room. And the rest were staring at their own hooves.
->
+
+Rainbow joked, "Sounds like our Pinkie."
+
+Rarity retorted, "Sounds like *you*."
+
 > Twilight sighed. "Pinkie may have made a mistake, but her ability to throw parties shouldn't be taken away! That would be _no fun!_"
 >
 > Suddenly the whole jury sat up and gasped.  "No fun?" they shouted.  "No fun?"
@@ -197,4 +201,16 @@ Pinkie shrugged. "I don't think *I* know how they work!"
 > "Fun! Fun! Fun! Fun! Fun!" shouted all the Pinkies.
 >
 > So Pinkie Pie was set free.  She promised all the Pinkies that from now on, everyponk would be allowed to have fun.
+
+Twilight commented, "Aww, that was *fun*!"
+
+Pinkie repeated her. "Fun!"
+
+Fluttershy followed suite, "Fun!"
+
+Rarity finished it, "Fun!"
+
+Everypony giggled.
+
+Twilight noticed something. "Oh, wait, there's another page."
 
