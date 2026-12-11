@@ -61,31 +61,39 @@ Twilight said, "Those are some oddly specific things she thought of."
 
 Pinkie frowned. "It's because they're all true…"
 
-> Finally somepony came out of the courtroom and told Pinkie she could go in.
->
-> Pinkie walked into the courtroom as the pony stayed outside and closed the door behind her.
+> Finally somepony came out of the courtroom. It was Twilight, who led Pinkie into the courtroom.
 >
 > She was not prepared for what was waiting for her in that courtroom.
 >
 > Everypony was her.
 >
-> The judge, jury, lawyers, and even the spectators were all clones of herself.
+> The judge, jury, lawyers, and even the spectators were all clones of herself. Everypony except Twilight.
 
 Rarity said, "Well, that was unexpected."
 
 Twilight nodded in agreement.
 
-> Pinkie makes her way to her seat and looks up at the judge, a clone of her wearing a white wig and holding a gavel.
+> Pinkie makes her way to her seat next to Twilight.
 >
-> Pinkie asked, "Hello judge. What did I do?"
+> Pinkie asked, "Twilight! What did I do?"
 >
-> "You have misused the Mirror Pool and created everyponk you see here, myself included."
+> "They're suing you for the right to party."
 >
-> "Well, don't you all like existing?"
+> "What do you mean? I'm not keeping them from partying."
 >
-> The judge involuntarily said, "Fun!" Then a few Pinkies followed suit.
+> "While that is true, they want to throw *all* the parties in Ponyville."
+>
+> Pinkie gasped. "All of them?"
+>
+> Twilight nodded.
+>
+> Pinkie started to tear up. "They can't do that."
+>
+> Twilight comforted her. "Don't worry. We'll win this case, I hope."
+>
+> The bailiff Pinkie stepped forward. "All rise."
 
-Pinkie winced.
+
 
 > The judge explained, "Everyponk you created does not live life as you do, as you will find out during this trial."
 >
