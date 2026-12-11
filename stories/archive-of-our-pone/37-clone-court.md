@@ -32,11 +32,11 @@ Pinkie nodded and sat beside her.
 
 The rest of their friends gathered around to listen as Twilight read the tale aloud…
 
-> Clone Court
+> ## Clone Court
 >
 > By Pinkie Pie
 >
-> *Foreword by Pinkie Pie*
+> ### *Foreword by Pinkie Pie*
 > 
 > Dear Pinkie Pie,
 
@@ -82,7 +82,7 @@ Pinkie Pie's voice was unusually quiet. "I think I wanna know what she wrote."
 
 Twilight nodded. 
 
-> *Mirror Pool Malpractice*
+> ## Mirror Pool Malpractice
 >
 > Pinkie Pie frowned as she read her Canterlot court summons. It didn't say what she did, but she did have a few things she thought it could be.
 > 
@@ -239,3 +239,33 @@ Even Rarity joined in. "Fun!"
 Everypony giggled.
 
 Twilight noticed something., "Oh, wait, there's another page."
+
+She flipped the page and read the last little bit aloud…
+
+> ### *Afterwards by Pinkie Pie*
+>
+> Dear Pinkie,
+>
+> While writing this story I realized that I could use some help.
+>
+> I think you may be the only pony who can help me.
+>
+> If you decide you want to help, meet me at *you know where*.
+>
+> Love,
+>
+> Myself
+
+Twilight asked, "Where is she talking about Pinkie?"
+
+Fluttershy asked, "Are you going to help her?"
+
+Pinkie simply nodded and left without a word.
+
+***
+
+Pinkie stood silent in front of the mirror pool. She stared at her reflection until a second one appeared beside her.
+
+She turned to herself, and before she could say anything, she found a pair of familiar hooves wrapped around her in a hug.
+
+She hugged back.
