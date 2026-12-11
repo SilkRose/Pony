@@ -1,75 +1,120 @@
 # Clone Court
 
-Pinkie bounced over to Twilight carrying a book. "Twilight! I wrote a book but I don't remember writing it!"
+Pinkie Pie bounced over to Twilight Sparkle carrying a book in her mouth. She spat it onto the table. "Twilight, look at this one! It's by me!"
 
-Twilight took the book and read the title and author aloud, "Clone Court by Pinkie Pie."
+"Really? When did you write it?"
+
+"I have no idea!"
+
+Twilight raised a quizzical eyebrow. "You wrote a book, but you don't remember writing it?"
+
+"Exactly!"
+
+"Not at all?"
+
+"Nope!" Pinkie grinned. "Isn't that crazy?"
+
+A purple aura lifted the book up to Twilight's face. She read the cover. "Clone Court by Pinkie Pie."
 
 "How do you think I wrote something I don't remember?"
 
-"I don't think you wrote it…"
+"Good question." Twilight thought for a moment. "I don't think you wrote this."
 
-"But it has my name on it?"
+"But Twilight, it has my name on it!"
 
-"Why don't we give it a read to find out?"
+"Anypony can write your name on a book, Pinkie."
 
-Pinkie nodded and sat beside Twilight.
+"But why? Who would want to write a book and pretend it's by me?" Pinkie scratched her chin.
 
-The rest of their friends also gathered around to listen to the tale.
+Twilight smiled. "Why don't we give it a read to find out?"
 
-Twilight read it aloud…
+Pinkie nodded and sat beside her.
+
+The rest of their friends gathered around to listen as Twilight read the tale aloud…
 
 > Clone Court
 >
 > By Pinkie Pie
 >
-> *A Foreword for Pinkie Pie*
+> *Foreword by Pinkie Pie*
+> 
+> Dear Pinkie Pie,
 
-Pinkie commented, "Hey, that's me!"
+"Hey, that's me!"
 
 > You're probably wondering why you can't remember writing this story.
+
+"Boy, am I!"
+
+Twilight chuckled. "Pinkie, please. I'm trying to read!"
+
+> That's because you didn't. I did. I'm a clone of you
+
+Everypony gasped.
+
+> that escaped capture from your friends.
 >
-> That's because you didn't. I did. I'm a clone of you, one that escaped capture from your friends.
+> I really hope you don't read this story as a criticism of what you and your friends did to us.
+> 
+> I'm just somepony who shouldn't exist, working through her complicated feelings.
 >
-> Please don't take this story as criticism of you or the actions of your friends.
->
-> This is just somepony who shouldn't exist working through her complicated feelings.
->
-> Also, please don't come after me...
+> Please don't look for me.
 >
 > Love,  
+> 
 > Yourself
 
-Twilight said, "That's interesting, I never considered one of the clones getting away…"
+A moment passed in silence.
 
-Pinkie said in a worried tone, "I wanna know what she wrote about."
+"That's…" Twilight hesitated. "…interesting."
 
-"Me too."
+"I never thought that one of them might get away," said Rarity.
+
+"Me neither." Applejack frowned. "What do y'all think she's been up to all this time?"
+
+"Do you think she's been pretending she's the real Pinkie?" asked Rainbow Dash.
+
+"Do you think she's okay?" asked Fluttershy.
+
+"Pinkie?" Twilight gently rubbed her shoulder. "What do you think?"
+
+Pinkie Pie's voice was unusually quiet. "I think I wanna know what she wrote."
+
+Twilight nodded. 
 
 > *Mirror Pool Malpractice*
 >
-> Pinkie Pie had been summoned to court in Canterlot. The papers didn't say what she did, but she did have a few things she thought it could be.
+> Pinkie Pie frowned as she read her Canterlot court summons. It didn't say what she did, but she did have a few things she thought it could be.
+> 
+> Was it for the time she ate an entire cake and told Mrs. Cake that she only ate half?
 >
-> She did eat an entire cake and told Ms. Cake she only ate half.
+> Was it for the time she forgot to pay for a pack of bubble gum when she visited Manhattan for the first time as a filly?
 >
-> She forgot to pay for a pack of bubble gum when she was a filly visiting Manhattan for the first time.
->
-> She booped the statue of Discord thirty-seven days before he escaped his stone prison.
+> Was it for the time she booped the statue of Discord, thirty-seven days before he escaped his stone prison?
 
-Twilight said, "Those are some oddly specific things she thought of."
+Twilight giggled. "Those are some oddly specific things she thought of!"
 
-Pinkie frowned. "It's because they're all true…"
+Pinkie didn't laugh. "It's because they're all true…"
 
-> Pinkie was currently pacing outside the courtroom. She was waiting to be let in for her trial.
+> Pinkie paced outside the courtroom, waiting for somepony to let her in.
 >
-> Finally somepony came out of the courtroom. It was Twilight, who led Pinkie into the courtroom.
->
-> She was not prepared for what was waiting for her in that courtroom.
+> Finally, the courtroom door opened.
+> 
+> "Twilight?"
+> 
+> "Come in, Pinkie," said Twilight.
+> 
+> "What's going on? What are you doing here? What am *I* doing here? What's this for? Is somepony mad at me? Am I in trouble? Is this because I lied to Mrs. Cake about only eating half—"
+> 
+> Twilight interrupted her by raising a hoof. "It's best if you see for yourself. Just follow me, okay? You're going to be fine."
+> 
+> Nothing could have prepared Pinkie Pie for what she saw waiting for her in that courtroom.
 >
 > Everypony was her.
 >
-> The judge, jury, lawyers, and even the spectators were all clones of herself. Everypony except Twilight.
+> The judge was her. The lawyers were her. The entire jury was her. Even the spectators were all clones of herself. Everypony was her but Twilight.
 
-Rarity said, "Well, that was unexpected."
+"Well!" said Rarity. "That was unexpected."
 
 Twilight nodded in agreement.
 
@@ -117,9 +162,9 @@ Twilight nodded in agreement.
 >
 > She sat back down. "I believe I've made my point clear. I rest my case, your honor."
 
-Twilight said, "I don't think your clone knows how court cases work."
+"I don't think your clone knows how court cases work," said Twilight.
 
-Pinkie admitted, "I don't think I know how they work…"
+Pinkie shrugged. "I don't think *I* know how they work!" 
 
 > Twilight looked at Pinkie with a smile. "Pinkie, this is great! They have no idea what they're doing. We're sure to win this!"
 >
@@ -152,3 +197,4 @@ Pinkie admitted, "I don't think I know how they work…"
 > "Fun! Fun! Fun! Fun! Fun!" shouted all the Pinkies.
 >
 > So Pinkie Pie was set free.  She promised all the Pinkies that from now on, everyponk would be allowed to have fun.
+
