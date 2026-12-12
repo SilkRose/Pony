@@ -208,7 +208,133 @@ Twilight replied in kind, "I love you too, Pinkie."
 
 ## Questions and Kisses
 
+Pinkie popped out of a book in Twilight house. "Hi, Twilight!"
 
+Twilight stepped back in shock before composing herself. "Hello, Pinkie."
+
+Pinkie hugged Twilight. "I thought of this fun new game and wanted to play it with you!"
+
+Twilight hugged back. "What's it called?"
+
+"Question and Kisses!"
+
+Twilight started to blush. "Oh, how does it work?"
+
+"We take turns asking each other questions, and if you get the question wrong you have to kiss the other pony."
+
+"Oh, okay. What's the first question?"
+
+"How many items are in a bakers dozen?"
+
+"Thirteen."
+
+Pinkie frowned for a second. "Correct. Now you get to ask a question."
+
+"What is two plus two?"
+
+Pinkie excitedly said, "Five!"
+
+Twilight tilted her head at Pinkie's answer. "Wrong."
+
+Pinkie smiled as she leaned forward and kissed Twilight on the cheek.
+
+After the kiss, Pinkie said, "What's the name of my pet alligator?"
+
+Twilight answered, "Gummy."
+
+"Twilight, I think we should modify the rules for this game… To make it more fun!"
+
+"Oh, what do you want to change?"
+
+Pinkie blushed. "Why don't we ask each other questions, and you have to kiss the other pony no matter if you get the question right or wrong."
+
+Twilight blushed more. "I think I see what's going on here."
+
+"I'm just trying to have fun with my best friend!"
+
+Twilight smiled. "What's ten plus two?"
+
+Pinkie excitedly exclaimed, "Twelve!"
+
+Twilight nodded and Pinkie leaned in and kissed Twilight other cheek.
+
+Pinkie asked, "Have you ever had a crush on somepony?"
+
+Twilight giggled. "Oh, I don't know…" She lifted Pinkie's hoof and kissed it.
+
+She asked, "Have you ever kissed your crush on the cheek after asking her to play a silly game as an excuse to kiss her over and over?"
+
+Pinkie giggled. "You're getting good at this."
+
+Pinkie kissed Twilight's hoof then asked, "Have you ever had elaborate daydreams where you and your crush kiss and then you spend the rest of your lives together and have all sorts of fun adventures together?"
+
+Twilight giggled again. "Maybe not that elaborate."
+
+Twilight kissed Pinkie's cheek. "Assuming you currently have a crush on *somepony*, how long did it take you to realize you had that crush?"
+
+"A few days," Pinkie said as her blush grew. She kissed Twilight's forehead. "Assuming you also have a crush on *somepony*, how long did it take you to notice that they liked you back?"
+
+"A little over a week… I can be surprisingly unobservant sometimes." Twilight kissed her other cheek. "Can I have a hug from my favorite pony in all of Equestria?"
+
+Pinkie pretended to look around. "I don't see Princess Celestia here anywhere."
+
+Both mares giggled at her joke before Pinkie hugged Twilight and kissed her neck.
+
+Pinkie asked, "Who is my favorite pony in all of Equestria?"
+
+Twilight sounded a little unsure when she said, "Is it me?"
+
+Pinkie nodded. Twilight smiled and kissed Pinkie's other hoof.
+
+Twilight asked, "Can I hold your hoof?"
+
+Pinkie nodded and offered her hoof to Twilight.
+
+Twilight took her hoof. Pinkie kissed Twilight's hoof she was holding her's in.
+
+Pinkie blushed again. "This is nice."
+
+"It sure is." Twilight kissed her forehead.
+
+Pinkie giggled. "That wasn't a question, silly."
+
+Twilight giggled too. "Oh, oops."
+
+"It's okay, you can go now, cutie."
+
+Twilight blushed again. "How many more questions are left in the game?"
+
+Pinkie shrugged and kissed Twilight's cheek. "How many more questions do you want there to be?"
+
+Twilight answered, "A lot." She kissed Pinkie's chin. "How many do you want?"
+
+Pinkie thought for a moment. "I want a very specific amount." She kissed Twilight's chin.
+
+Pinkie blushed. "Do you like kissing me?"
+
+Twilight nodded before kissing Pinkie's ear. "Do you like kissing me?"
+
+Pinkie nodded enthusiastically before she kissed Twilight's ear. "We both hypothetically have crushes on somepony, right?"
+
+Twilight said, "Yes." She kissed Pinkie's nose.
+
+Twilight asked, "Is the pony you hypothetically have a crush on and your favorite pony the same pony?"
+
+"Yes!" Pinkie kissed Twilight's cheek again. "Are they the same for you two?"
+
+"Yes!" Twilight kissed Pinkie's cheek again. "Your crush is real and not hypothetical, right?"
+
+Pinkie nodded before kissing Twilight's hoof one last time. "Twilight, will you go out with me?"
+
+Twilight blushed again before kissing Pinkie on the lips. "Yes!"
+
+Pinkie hugged Twilight tight. "Yay."
+
+After the hug, they shared another kiss, this one more passionate and loving.
+
+Twilight said, "I love you, Pinkie."
+
+Pinkie replied, "I love you, Twilight."
 
 ***
 
