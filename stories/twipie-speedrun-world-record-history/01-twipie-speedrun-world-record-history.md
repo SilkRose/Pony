@@ -206,6 +206,12 @@ Twilight replied in kind, "I love you too, Pinkie."
 
 ***
 
+## Questions and Kisses
+
+
+
+***
+
 ## Mathematical Match
 
 Twilight had just finished explaining to Pinkie the mathematical model she made to predict if two ponies would be a good match for each other.

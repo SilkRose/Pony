@@ -28,6 +28,15 @@ Written in collaboration with [Night Shine Lives](https://www.fimfiction.net/use
 - Should we try and make an acronym out of a ship name? Like name the working group Cadence leads T.W.I.P.I.E. or something.
 - 
 
+### Questions and Kisses
+- Pinkie asks Twilight questions in this new game she just invented.
+- If you get the answer wrong you have to kiss the other pony.
+- Twilight gets them all right. They swap so Pinkie can show her hows it works.
+- Pinkie purposely fails to kiss Twilight.
+- They swap back and Twilight starts to fail.
+- The final question is will you go out with me.
+- She says yes and they kiss.
+
 ## Chapters:
 [TwiPie Speedrun World Record History](01-twipie-speedrun-world-record-history.md)
 - Starts out as 100%, meaning they start as just friends but end up together?
