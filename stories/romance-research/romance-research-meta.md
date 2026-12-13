@@ -24,3 +24,4 @@ Twilight's experiments with Pinkie Pie aren't really about science.
 [Romance Research](romance-research.md)
 
 ## Cover:
+![cover](./romance-research-cover-upscaled.png)
