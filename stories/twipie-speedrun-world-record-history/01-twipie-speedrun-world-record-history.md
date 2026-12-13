@@ -56,7 +56,7 @@ Pinkie pulled Twilight's hoof to her chest and held it. "I think you're really c
 
 Twilight smiled and wrote something in her notes after the hoof-holding was over.
 
-After twilight finished her notes, Pinkie hugged Twilight.
+After Twilight finished her notes, Pinkie hugged Twilight.
 
 Twilight hugged back. "Oh, we should try and hug romantically."
 
@@ -424,69 +424,83 @@ The two leaned forward and their lips met. They held it for a while, and when it
 
 ## Filing Feelings (Needs a better name?)
 
-"Pinkie?" Twilight Sparkle's voice echoed off of the walls.
-
-Her eyes flicked around Pinkie's Party Planning Cave, wincing at the bright lights.[TODO: is it actually bright?] "Where are you?"
-
-She looked again at the crumpled Post-It Note in her hoof:
-
-> Hiya Twilight! I hid something for you in my party planning cave. If you find it then I'll give you a super-duper fantabulasterrific ~~kis~~ surprise!
+> "Pinkie?" Twilight Sparkle's voice echoed off of the walls.
+> 
+> Her eyes flicked around Pinkie's Party Planning Cave, wincing at the bright lights.[TODO: is it actually bright?] "Where are you?"
+> 
+> She looked again at the crumpled Post-It Note in her hoof:
+> 
+>> Hiya Twilight! I hid something for you in my party planning cave. If you find it then I'll give you a super-duper fantabulasterrific ~~kis~~ surprise!
+>>
+>> Pinkie
+> 
+> Twilight didn't know what the surprise was, but she did know what she hoped that crossed-out word was!
+> 
+> Twilight trotted deeper into the cave. She looked at the the table to her left and did a double take. Had she seen that $PARTYOBJECT before?
+> 
+> As Twilight's search drew her deeper into the cave, moments with Pinkie from the past few weeks filled her wandering mind. Her heart rate quickened as she remembered the little nuzzle Pinkie gave her yesterday. So many feelings and questions bubbled up in her mind. [TODO her and Pinkie getting closer: Twilight and Pinkie had been getting closer over the last few weeks. Their relationship was about to start in earnest, Twilight just had to find Pinkie and get over her anxiety and ask her out.]
+> 
+> As Twilight looked around at all the filing cabinets, she realized her mistake.
+> 
+> *I've been trying to find the clue as if I organized everything here.*
+> 
+> *I need to search like Pinkie!*
+> 
+> Twilight looked up at the multicolored slide. She pictured Pinkie [TODO: synonym for "sliding down the slide"] and bouncing into the cave.
+> 
+> Pinkie bounced seven times before stopping in front of a random filing cabinet. She opened a drawer, looked, and then slammed it shut. Then she bounced two more times to another cabinet, this one in a secluded corner.
+> 
+> Twilight made her way to that cabinet and continued her imagination.
+> 
+>Pinkie opened the filing cabinet and pulled out a folder. She slipped something inside, but replaced it before Twilight could read the label.
+> 
+> "Hi, Twilight!"
+> 
+> Twilight smiled. She replied to her own imagination, "Hi, imaginary Pinkie."
+> 
+> Imaginary Pinkie said, "You're cute!"
+> 
+> Twilight blushed and shook her head before opening the same folder and finding the clue.
+> 
+>> Twilight, I agree with your imaginary version of me. You're so cute!
+>>
+>> Let's meet up!
 >
-> Pinkie
-
-Twilight didn't know what the surprise was, but she did know what she hoped that crossed-out word was!
-
-Twilight trotted deeper into the cave. She looked at the the table to her left and did a double take. Had she seen that $PARTYOBJECT before?
-
-As Twilight's search drew her deeper into the cave, moments with Pinkie from the past few weeks filled her wandering mind. Her heart rate quickened as she remembered the little nuzzle Pinkie gave her yesterday. So many feelings and questions bubbled up in her mind. [TODO her and Pinkie getting closer: Twilight and Pinkie had been getting closer over the last few weeks. Their relationship was about to start in earnest, Twilight just had to find Pinkie and get over her anxiety and ask her out.]
-
-As Twilight looked around at all the filing cabinets, she realized her mistake.
-
-*I've been trying to find the clue as if I organized everything here.*
-
-*I need to search like Pinkie!*
-
-Twilight looked up at the multicolored slide. She pictured Pinkie [TODO: synonym for "sliding down the slide"] and bouncing into the cave.
-
-Pinkie bounced seven times before stopping in front of a random filing cabinet. She opened a drawer, looked, and then slammed it shut. Then she bounced two more times to another cabinet, this one in a secluded corner.
-
-Twilight made her way to that cabinet and continued her imagination.
-
-Pinkie opened the filing cabinet and pulled out a folder. She slipped something inside, but replaced it before Twilight could read the label.
-
-"Hi, Twilight!"
-
-Twilight smiled. She replied to her own imagination, "Hi, imaginary Pinkie."
-
-Imaginary Pinkie said, "You're cute!"
-
-Twilight blushed and shook her head before opening the same folder and finding the clue.
-
-> Twilight, I agree with your imaginary version of me. You're so cute!
+> Twilight turned to imaginary Pinkie. "Want to meet at my house?"
+> 
+> Imaginary Pinkie smiles. "Look on the back, silly!"
 >
-> I'm at your house. Come see me!
->
-> Pinkie
+>> As a matter of fact, I'm there right now. Come see me! 
+>>
+>> Pinkie
+> 
+> Twilight teleported home.
+> 
+> Soon after she found herself wrapped in a hug from Pinkie. "Twilight!"
+> 
+> Twilight hugged back. "Pinkie!"
+> 
+> Pinkie released her. "Can I give you your surprise now?" Red tinged Pinkie's cheeks.
+> 
+> Twilight answered, "If it's what I think it is, then yes."
+> 
+> Pinkie slowly leaned in, waiting for Twilight to do the same before committing.
+> 
+> Twilight leaned in and we kissed.
+> 
+> After the kiss, Pinkie asked, "Will you go out with me?"
+> 
+> Twilight hugged Pinkie. "Yes!"
 
-Twilight continued to blush as she teleported home.
+Among the few extant bona fide writings of Pinkie Pie, fewer still are publicly available. Evaluating the verisimilitude of the imposter's style is therefore impossible at worst and at best indirect. However, one may imagine that had the pink party pony herself submitted an entry, it may look something like *Filing Feelings* — given certain popular assumptions about the nature of her relationship to Her Highness Princess Sparkle.
 
-Soon after she found herself wrapped in a hug from Pinkie. "Twilight!"
+Some scholars see the silly story's stylistic similarity to Pinkie Pie's speaking style as suggesting satirical intent, calling it "a Pinkie Pie parody." $FAKE_CITATION Parodic intent would also explain the attribution to Pinkie; perhaps the story was submitted *as if* written by Pinkie Pie. 
 
-Twilight hugged back. "Pinkie!"
+*Filing Feelings* was not the only entry submitted under the name Pinkie Pie. Yet to date, no known author has come forward and claimed credit for the submissions attributed to her. Tangentially, one may wonder why a Twink would attribute their story to Pinkie but not to Princess Sparkle. Several plausible explanations suggest themselves. Perhaps her title intimidates authors who fear the ramifications of falsely claiming to write in a Princess's name. Perhaps few feel bold enough to attribute their imperfect writing to anypony so famously well-read. 
 
-Pinkie released her. "Can I give you your surprise now?" Red tinged Pinkie's cheeks.
+Why is the story, although written from Her Highness Princess Twilight Sparkle's perspective, attributed to Pinkie Pie? I would posit that the author, like so many of us, identifies strongly with our favorite party pony and imagines themself in her place. As a Princess, Twilight Sparkle naturally carries an authority that lends weight to her judgments. To be recognized and valued by royalty is a common motif in wish-fulfillment fantasies, undoing an author's insecurities by placing their disproof into the mouth of a perceived higher authority. In this cause, the author is insecure about their lack of control, represented as the messy cave. By projecting themself into Pinkie Pie, known for a temperament nearly as chaotic as Discord's, the author can receive the gratifying approval of somepony as rigidly organized as Princess Twilight Sparkle. The Princess in the story at first judges the cave as messy and confusing, but comes to accept it as organized in a valid way that she may not understand. This may reflect a yearning by the author to be understood, "mess" and all, without judgment.
 
-Twilight answered, "If it's what I think it is yes."
-
-Pinkie slowly leaned in waiting for Twilight to do the same before committing.
-
-Twilight leaned in and they kissed.
-
-After the kiss, Pinkie asked, "Will you go out with me?"
-
-Twilight hugged Pinkie. "Yes!"
-
-***
+And I will of course acknowledge the remote possibility that the entries were penned by the genuine article — that Pinkie Pie knows of our competition and actively contributes her own writing — only as a joke. Obviously, neither mare will read these words, busy as they are saving and/or running Equestria.
 
 ## (Needs a name?)
 
@@ -554,7 +568,7 @@ Not everypony entering TwiPie Quarterly's competition did so under their own nam
 > 
 > Their enemies had won. Nothing remained for Twilight and her friends to save.
 > 
-> The world, and perhaps the entire universe,  was all but destroyed already.
+> The world, and perhaps the entire universe, was all but destroyed already.
 > 
 > Alas, nothing could stop the future…
 > 
@@ -588,15 +602,11 @@ Not everypony entering TwiPie Quarterly's competition did so under their own nam
 > 
 > The world exploded from the sheer amount of cuteness, oh my gosh!!!!!1
 
-Among the few extant bona fide writings of Pinkie Pie, fewer still are publicly available. Evaluating the verisimilitude of the imposter's style is therefore impossible at worst and at best indirect. However, one may imagine that had the pink party pony herself submitted an entry, it may look something like *Apocalypse Averted* — given certain popular assumptions about the nature of her relationship to Her Highness Princess Sparkle, and perhaps written at a younger age.
+The self-fulfilling prophecy is a staple of tragedy. Like the Thebean king of yore [TODO: Ponify Oedipus town name?], the ponies' attempt to subvert a catastrophe begat its very transpiration. The reader is left uncertain whether the world's destruction was inevitable regardless of the characters' actions, or whether they truly sealed its fate. 
 
-Some scholars see the silly story's stylistic similarity to Pinkie Pie's speaking style as suggesting satirical intent, calling it "a Pinkie Pie parody." $FAKE_CITATION Parodic intent would also explain the attribution to Pinkie; perhaps the story was submitted *as if* written by Pinkie Pie — hopefully in a loving spirit, not to poke fun at our favorite party pony.
+Is this the double-bind of synfillyous romance, to be treated as a spectacle by those who look on, yet to allegedly threaten the very fabric of civilization if permitted? Does *Apocalypse Averted* satirize the double-standard against synfillycity? In its unassuming levity, *Apocalypse Averted* deconstructs the trivialization of sapphic relationships and the magnification of their eschatological implications.
 
-*Apocalypse Averted* was not the only entry submitted under the name Pinkie Pie. Yet to date, no known author has come forward and claimed credit for the submissions attributed to her. Tangentially, one may wonder why a Twink would attribute their story to Pinkie but not to Princess Sparkle. Several plausible explanations suggest themselves. Perhaps her title intimidates authors who fear the ramifications of falsely claiming to write in a Princess's name. Perhaps few feel bold enough to attribute their imperfect writing to anypony so famously well-read. 
-
-And I will of course acknowledge the remote possibility that the entries were penned by the genuine article — that Pinkie Pie knows of our competition and actively contributes her own writing — only as a joke. Obviously, neither mare will read these words, busy as they are saving and/or running Equestria.
-
-*TwiPie Quarterly* accepted submissions from all ages and ability levels, evidenced by *The Princess of Parties.* I present the story exactly as it was published, and presumably exactly as it was submitted:
+*TwiPie Quarterly* graciously accepts submissions from all ages and ability levels, as evidenced by *The Princess of Parties.* I present the story exactly as it was published, and presumably exactly as it was submitted:
 
 ## The Princess of Parties
 
@@ -628,9 +638,13 @@ And I will of course acknowledge the remote possibility that the entries were pe
 > 
 > Oh, and they kissed! hehe
 
-Clearly the editors believed that imposing quality control or altering the entries in any fashion would violate the spirit of the competition.
+The bespoke neologism "princess-ness" suggests a burgeoning flirtation with linguistic innovation, daring to flout the established conventions of grammar in the pursuit of authentic art. While the avant-garde impulse is commendable, the author would do well to nurture their budding interests within the bounds of convention before attempting such bold flourishes.
 
-Yet perhaps I judge *The Princess of Parties* too harshly. Without a public statement or any other publication record, there is no way of determining the author's age. Seeing as I'd rather not put anything berating a child on my publication record, I will clarify that the standard my comments apply only holds for well-read adult ponies. 
+An uncharitable reader may be tempted to dismiss *The Princess of Parties* as the product of a novice writer whose vocabulary is not the most expansive kingdom on the map, one whose room for improvement could fill a mansion. Such a reader may react by wondering whether the editors believed that imposing quality control or altering the entries in any fashion would violate the spirit of the competition. Yet the flame of creative writing cannot grow into a colossal conflagration unless first carefully cultivated from small sparks. I am an optimist, after all.
+
+Such a reader would judge *The Princess of Parties* too harshly. After all, without a public statement or any other publication record, there is no way of determining the author's age. Commentators largely (and rightly) aim to omit child beration from their publication records. Not all works ought to be held to the same standard; some only hold for the best-read adult ponies. 
+
+The next entry, submitted $DATE by $AUTHOR6 in $ISSUE of $JOURNAL, also bears some of the classic hallmarks of 
 
 […]
 
@@ -638,101 +652,103 @@ Yet perhaps I judge *The Princess of Parties* too harshly. Without a public stat
 
 ## Slumber Party Cuddles
 
-Twilight was staying the night with Pinkie at a sleepover.
+> Twilight was staying the night with Pinkie at a sleepover.
+> 
+> They had all kinds of fun together, but now it was time to go to bed.
+> 
+> Pinkie offered to share her bed with Twilight.
+> 
+> Twilight hesitated but agreed to sleep in the bed with Pinkie.
+> 
+> Twilight had a crush on Pinkie and was worried about sharing a bed with her crush.
+> 
+> They both managed to fall asleep, but when Pinkie woke up, she felt Twilight holding her in her sleep.
+> 
+> She cuddled up to Twilight and kissed her chest.
+> 
+> "I love you, Twilight."
 
-They had all kinds of fun together, but now it was time to go to bed.
-
-Pinkie offered to share her bed with Twilight.
-
-Twilight hesitated but agreed to sleep in the bed with Pinkie.
-
-Twilight had a crush on Pinkie and was worried about sharing a bed with her crush.
-
-They both managed to fall asleep, but when Pinkie woke up, she felt Twilight holding her in her sleep.
-
-She cuddled up to Twilight and kissed her chest.
-
-"I love you, Twilight."
+$AUTHOR7's straightforward deployment of familiar tropes leaves little on which to remark. [TODO]
 
 ***
 
 ## Vanilla TwiPie
 
-Pinkie pronked all the way to Twilight's tree house. she found Twilight reading a book.
-
-"Hi, Twilight!"
-
-Twilight said spooked, "Ah!"
-
-"I'm sorry for startling you," Pinkie said before hugging her friend.
-
-Twilight hugged back. "It's okay."
-
-Pinkie blushed after the hug was over. "I had something I wanted to ask you…"
-
-"Okay, what is it?"
-
-"Will you go out with me?"
-
-Twilight blushed. "Yes."
-
-Pinkie cheered and hugged Twilight again. "Yay!"
+> Pinkie pronked all the way to Twilight's tree house. she found Twilight reading a book.
+> 
+> "Hi, Twilight!"
+> 
+> Twilight said spooked, "Ah!"
+> 
+> "I'm sorry for startling you," Pinkie said before hugging her friend.
+> 
+> Twilight hugged back. "It's okay."
+> 
+> Pinkie blushed after the hug was over. "I had something I wanted to ask you…"
+> 
+> "Okay, what is it?"
+> 
+> "Will you go out with me?"
+> 
+> Twilight blushed. "Yes."
+> 
+> Pinkie cheered and hugged Twilight again. "Yay!"
 
 ***
 
 ## Predicate Pinkie
 
-Twilight Sparkle befriended Pinkie Pie.
-
-Twilight Sparkle developed feelings for Pinkie Pie.
-
-Twilight Sparkle asked out Pinkie Pie.
-
-Twilight Sparkle cheered when Pinkie Pie said yes.
-
-Twilight Sparkle was surprised when Pinkie Pie kissed her.
-
-Twilight Sparkle married Pinkie Pie.
-
-Twilight Sparkle lived happily ever after with Pinkie Pie.
+> Twilight Sparkle befriended Pinkie Pie.
+> 
+> Twilight Sparkle developed feelings for Pinkie Pie.
+> 
+> Twilight Sparkle asked out Pinkie Pie.
+> 
+> Twilight Sparkle cheered when Pinkie Pie said yes.
+> 
+> Twilight Sparkle was surprised when Pinkie Pie kissed her.
+> 
+> Twilight Sparkle married Pinkie Pie.
+> 
+> Twilight Sparkle lived happily ever after with Pinkie Pie.
 
 ***
 
 ## Predicate Pinkie Partial
 
-Twilight befriended Pinkie.
-
-Twilight developed feelings for Pinkie.
-
-Twilight asked out Pinkie.
-
-Twilight cheered when Pinkie said yes.
-
-Twilight was surprised when Pinkie kissed her.
-
-Twilight married Pinkie.
-
-Twilight lived happily ever after with Pinkie.
+> Twilight befriended Pinkie.
+> 
+> Twilight developed feelings for Pinkie.
+> 
+> Twilight asked out Pinkie.
+> 
+> Twilight cheered when Pinkie said yes.
+> 
+> Twilight was surprised when Pinkie kissed her.
+> 
+> Twilight married Pinkie.
+> 
+> Twilight lived happily ever after with Pinkie.
 
 ***
 
 ## Three-piece TwiPie
 
-Twilight Sparkle had a crush on Pinkie Pie.
-
-Twilight asked Pinkie out.
-
-Twilight kissed Pinkie after she said yes.
+> Twilight Sparkle had a crush on Pinkie Pie.
+> 
+> Twilight asked Pinkie out.
+> 
+> Twilight kissed Pinkie after she said yes.
 
 ***
 
 ## TwiPie Ten
 
-Pinkie loved Twilight.
-
-Twilight loved Pinkie.
-
-The pair kissed passionately.
+> Pinkie loved Twilight.
+> 
+> Twilight loved Pinkie.
+> 
+> The pair kissed passionately.
 
 ***
 
@@ -758,8 +774,6 @@ Word leaked on $DATE that several *TwiPie Quarterly* editors threw out many of t
 The ensuing uproar consumed the community's attention. A common joke sprung up among devout Twinks to mock the decision: replying to any description by saying, "Does it really deserve to be called that, *per se*?" Dictionaries sold out across Equestria in the month after the statement's publication, fueled by the vain hopes of many a Twink to finally settle the debate by appealing to a higher linguistic authority. 
 
 For proof, check out a dictionary in your local library. You're more likely than not to find a dog-eared page in the "S" section. Flip to it and you may even find the definition of "story" circled or underlined in messy ink or hastily-erased graphite.
-
-[TODO A skeptical Twi asks RD to check their dictionary; RD says "no way" & confirms it]
 
 Yet as $MONTH's events revealed, the apparent unanimity of the editorial decision belied a growing schism. On $DATE, half of the editorial board resigned in protest. They immediately launched their own competing journal, *TwiPie Monthly*. As the name suggested, it offered competitors a quicker turnaround between submission and publication. Its founding issue began with a fateful promise: the editors unanimously pledged to accept and consider all entries for the shortest TwiPie story competition. The pledge would return to haunt them.
 
@@ -805,5 +819,5 @@ Everytwink thought the tremendous tempest thoroughly through. Finished. Drama th
 
 Yet on one fateful morning, hundreds of Twinks opened their freshly delivered copies of *TwiPie Monthly* 's $MONTH $YEAR edition and felt a sudden, spine-chilling sense of deja vu. Sometwink finally surpassed $AUTHOR1's record of sheer gall. Hundreds stared stupefied at three simple symbols who promised to tear apart the scarred wounds of bygone semantic wars and wreak unimaginable havoc among the Twinks.
 
-Centered on the front cover, in bold and underlined font, under the provocative headline "Silk Rose: the next $AUTHOR1?,"  a harbinger of resurrected shouting matches and endless redefinitions, sat five symbols that would look far more innocent carved into a tree than where they were.[TODO: rephrase from "that would" on] The cover prominently displayed Silk Rose's new contender for shortest TwiPie story of all time: "TS♥️PP."
+Centered on the front cover, in bold and underlined font, under the provocative headline "Silk Rose: the next $AUTHOR1?," a harbinger of resurrected shouting matches and endless redefinitions, sat five symbols that would look far more innocent carved into a tree than where they were.[TODO: rephrase from "that would" on] The cover prominently displayed Silk Rose's new contender for shortest TwiPie story of all time: "TS♥️PP."
 
