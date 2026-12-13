@@ -36,7 +36,7 @@ Taking it, Twilight tried by sheer force of will to dampen the electrifying warm
 
 Both stood static for a moment. Judging by the color of Pinkie's cheeks, their hoof contact proved a powerful conductor (with negligible resistance) of the blush response.
 
-The mares' gazes connected for a nanosecond before averting their eyes.
+The mares' gazes connected for a nanosecond before they both averted their eyes.
 
 "So… how does that measure?" asked Pinkie.
 
@@ -46,7 +46,7 @@ The mares' gazes connected for a nanosecond before averting their eyes.
 
 Twilight forced a laugh. "Right! Silly me." She cleared her throat and wrote something in her notes. "Unfortunately, the results were inconclusive. We need to run more tests."
 
-"Sure thing! After all, I have at least seventy paragraphs before I have to leave."
+"Sure thing! After all, I have at least sixty paragraphs before I have to leave."
 
 "Huh?" Twilight cocked her head, then shrugged. "The next test examines equine thermoregulation and heat transfer. Pinkie, can you please step closer?"
 
@@ -70,9 +70,9 @@ Twilight gulped. "It's easier to show you." She stood on her hind legs and stret
 
 "I told you, I forgot where I put my instruments!"
 
-"You're telling me that Twilight 'Celebrates Reshelving Day' Sparkle forgot where she put her sciencey gizmos in her own home?"
+"You're telling me that Twilight 'Celebrates Reshelving Day' Sparkle forgot where she put her science-y gizmos in her own home?"
 
-Twilight grumbled, distracted by the heat from Pinkie's body. Has Pinkie always felt this warm? Her cheeks burned.
+Twilight grumbled, distracted by the heat from Pinkie's body. Had Pinkie always felt this warm? Her cheeks burned.
 
 Pinkie released Twilight, who promptly collapsed. Scrambling to her hooves, Twilight said, "Pinkie, I wasn't ready! I didn't have time to write any notes!"
 
@@ -114,9 +114,9 @@ A contented sigh bubbled out of Twilight. "No notes."
 
 Twilight had never properly appreciated the vibrant blue of Pinkie's eyes. After all, she had never seen them from such a short distance. Then they closed. So did Twilight's.
 
-No matter how many times she would later replay this moment in her mind, Twilight could never confidently determine which of them initiated their first kiss. Sometimes she thought that she only moved her lips after feeling Pinkie's move first. Other times, she remembered hearing her heart pound in her ears as she made a conscious choice. The moment felt like a blur: her face was beside Pinkie's and a second later they were kissing.
+No matter how many times she later replayed this moment in her mind, Twilight could never confidently determine which of them initiated their first kiss. Sometimes she thought that she only moved her lips after feeling Pinkie's move first. Other times, she remembered hearing her heart pound in her ears as she made a conscious choice. The moment felt like a blur: her face was beside Pinkie's and a second later they were kissing.
 
-Twilight pulled back. "Pinkie, I'm so sorry, I--"
+Twilight pulled back. "Pinkie, I'm so sorry, I—"
 
 "It's okay, Twilight. I know."
 
@@ -124,13 +124,13 @@ Twilight pulled back. "Pinkie, I'm so sorry, I--"
 
 "How you feel. I feel the same way."
 
-"But I…" Twilight's felt her head spinning. She leaned into Pinkie, this time for balance.
+"But I…" Twilight felt her head spinning. She leaned into Pinkie, this time for balance.
 
 Pinkie waited for a long moment before breaking the silence. "What do you want to do now?" 
 
-"I… I didn't think ahead this far. I wasn't planning… I never thought I could--"
+"I… I didn't think ahead this far. I wasn't planning… I never thought I could—"
 
-"--kiss me?"
+"—kiss me?"
 
 "Yeah. I…" After extricating herself from Pinkie's hooves, but still holding one, Twilight took a deep breath. "I have a very important question to ask you." 
 
@@ -164,7 +164,7 @@ Twilight's mouth was dry. "I love you too."
 
 After another instance of physical interaction between them, Pinkie said, "So what was up with the whole science experiment thing?"
 
-Twilight's blush returned with a vengeance. "I swear, that's exactly what it was supposed to be at first! I really did want to measure the skin conductance of--"
+Twilight's blush returned with a vengeance. "I swear, that's exactly what it was supposed to be at first! I really did want to measure the skin conductance of—"
 
 "Really? Then I suppose your notes are all very *objective observations*, huh?"
 
