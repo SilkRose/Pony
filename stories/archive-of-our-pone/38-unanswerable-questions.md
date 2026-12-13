@@ -40,7 +40,7 @@ P.S. Furthermore, I shall not be inquiring into this “discus-vee-dee” your f
 
 “I don’t—wait. It’s coming back to me. We sent out questions to ponies.”
 
-From across the room, Rarity said, “Oh no. Who’s turn is it?”
+From across the room, Rarity said, “Oh no. Whose turn is it?”
 
 Twilight said, “And I think we looked at the results?”
 
