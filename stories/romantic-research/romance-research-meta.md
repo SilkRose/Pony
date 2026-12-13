@@ -1,4 +1,4 @@
-# Romantic Research
+# Romance Research
 
 ## Synopsis:
 Twilight asks Pinkie for help researching romance.
@@ -13,6 +13,6 @@ Twilight asks Pinkie for help researching romance.
 
 
 ## Story:
-[Romantic Research](./romantic-research.md)
+[Romance Research](romance-research.md)
 
 ## Cover:

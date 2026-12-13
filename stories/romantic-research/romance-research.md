@@ -1,4 +1,4 @@
-# Romantic Research
+# Romance Research
 
 Twilight was pacing in front of Pinkie. She was thinking of what to say to broach the subject her friend was there to help her with in the first place.
 
