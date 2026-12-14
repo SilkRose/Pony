@@ -12,3 +12,43 @@ Shoving all her crap off the bed, Chrysalis got into the bed and laid down. It w
 
 ***
 
+Chrysalis stepped out of the inn and started trotting towards Sugarcube Corner. As much as she detested Starlight and her friends, they would be useful in her master plan. The annoying pink one would be the perfect introduction for Sail Lite.
+
+Sail was her disguise. She was a light green colored unicorn with a pink mane and blue eyes. Her cutie mark was a kite, the perfect object to get Starlight's attention. Chrysalis had created the perfectest backstory for Sail to appeal to Starlight's sensibilities and desires. They were going to be best friends by the time she was done.
+
+Sail didn't make it over halfway to her destination for the pony she was going to see found her. Pinkie Pie bounded in front of her and exclaimed, "Hey! You're new to Ponyville!"
+
+Sail replied, "That I am. Names Sail Lite. You?"
+
+"Pinkie Pie!"
+
+"I was just looking around town. I'm trying to find other ponies with my same interest. Would you be able to help?"
+
+"Of course I can! What do you like? Books, parties, dresses, animals, apples, flying?"
+
+"I like to fly kites. My cutie mark is even a kite."
+
+Pinkie thought for a moment. "Oh, Starlight likes to fly kites."
+
+"Do you know where I might find this Starlight at this time?"
+
+"She's probably at the School of Friendship. She's the school counselor."
+
+"Can you point me in the right direction?"
+
+Pinkie smiled. "I can do better! I can take you there. I forget I have a job there sometimes. I'm supposed to be teaching today."
+
+Sail nodded. "Okay, lead the way."
+
+Chrysalis endured the trek to the school with the pink menace beside her. That pony never shut up, and her welcome song could drive a herd of sheep off a cliff. She resisted every urge to tell her to shut up by thinking about how satisfying it would be when her plan was complete.
+
+The pink menace was an idiot, but she was a useful idiot. Her heart brimmed with passion; she'd be the changeling's meal ticket, at least in the short run. Befriending her would be trivial. The pony seemed to suffer from a pathological urge to befriend everypony she met.
+
+Once they reached the school, Pinkie showed her to the counselors room and left for her classroom. Finally alone and this close to Starlight, Chrysalis took a moment to compose herself and prepare for their first meeting - at least, Sail Lite's first meeting.
+
+*Introduce yourself and get her interested enough for a second meeting.*
+
+
+
+*Just like we practiced, don't shoot her in the face with a laser beam.*
+
