@@ -134,3 +134,11 @@ She started back towards the inn she was staying at. There was a lot she needed 
 
 ***
 
+Chrysalis spent the next several hours reading about kites. She learned more about kites than anypony should ever have to know. She even memorized *fun* facts about them to bring up in their conversation tomorrow. But she did it for the plan. She did it to get revenge.
+
+Getting up from the chair she was reading in, she paced around the room. She had to think about something other than kites or she was going to explode. She decided to think about her plan.
+
+The first two steps were already done: get to Ponyville, and secure a base of operations. This room at the inn was nothing special, but it was inconspicuous. All those bits she stole on the way would pay for her to stay here the whole semester.
+
+The next three steps were actively in progress: secure a source
+
