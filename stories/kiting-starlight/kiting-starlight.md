@@ -2,7 +2,11 @@
 
 As soon as she closed and locked the door behind her, Chrysalis transformed back into her normal self. She was staying at the Mane-stay Inn in Ponyville. She was on a mission to destroy Starlight Glimmer, and renting this room was the very first step.
 
-She dumped her luggage on the bed along with the bag of bits she stole on the way here. Looking around the room she saw a painting of swirls that had matching colors to Starlight's. She destroyed it. She enjoyed every moment as her magic ripped and teared it apart.
+She dumped her meager luggage onto the bed, along with her bag of stolen bits. Rent, for the next few months. Taking stock of her room, she saw a modest reading chair, a nook that one might charitably call a kitchenette, a coffee maker, and-
+
+Her eyes locked onto an innocuous piece of art, hanging on the wall. It was an abstract painting, maybe of wind, or flowing mana; its background color was a light purple, with swirls of darker purple and teal. Starlight Glimmer's colors.  
+
+The changeling tore the painting down with a flare of her horn, shredding the offending thing with relish, savoring every moment until there was nothing left.
 
 She laughed at the painting. "Take that, Starlight Glimmer!"
 
