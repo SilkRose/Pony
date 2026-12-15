@@ -24,7 +24,9 @@ Starlight smiled and braced herself for what was to come.
 
 "I don't even wear clothes! This essay sucks butt."
 
-Starlight grimaced. It did suck. Her efforts to make the writing legible had done little for its actual contents, though it was unfortunately enough to get the message across. She was split between agreeing with Dash and defending Trixie's… 'masterpiece of literature'. "What's up, Rainbow? Hi, Starlight."
+Starlight grimaced. It did suck. Her efforts to make the writing legible had done little for its actual contents, though it was unfortunately enough to get the message across. She was split between agreeing with Dash and defending Trixie's… 'masterpiece of literature'.
+
+Twilight said, "What's up, Rainbow? Hi, Starlight."
 
 "Look at this." The essay was roughly shoved into the alicorn's face by a blue hoof. It was probably a wise decision to take a few steps back. "Trixie wrote this about me! I need revenge!" Knowing the contents of the ending only made her feel more anxious. Twilight scanned the entire document from beginning to end, reading it aloud just barely audible enough for the both of them to hear.
 
