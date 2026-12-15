@@ -48,7 +48,43 @@ Once they reached the school, Pinkie showed her to the counselors room and left 
 
 *Introduce yourself and get her interested enough for a second meeting.*
 
-
+She took a deep breath and knocked on the door.
 
 *Just like we practiced, don't shoot her in the face with a laser beam.*
+
+The door opened and Sail poked her head in. "Hello, can I come in?"
+
+"Yes," Starlight said.
+
+Sail entered the room and stood in front of Starlight's desk. "Hello, my name is Sail Lite and I'm new in town. I was looking around town when a teacher at this school found me, Pinkie Pie I believe. I was looking to find ponies with similar interests. She brought me here when I mentioned kites."
+
+Her efforts at practice had paid off. She make it past the first sentence without violence.
+
+"My name is Starlight Glimmer, and yes I do love to fly kites!"
+
+"Oh, how wonderful."
+
+"What'cha been flying lately? I mostly just fly my little ole diamond kite."
+
+"I brought a diamond kite with me, but I was planning to construct a box kite once I got setup."
+
+*Ugh, kites…*
+
+"that sounds—"
+
+A knock on the door interrupted Starlight. She apologized to Sail and opened it. "Sorry, one second. Who is it?"
+
+Gallus entered the room. "Hi, counselor. I had something I wanted to talk about."
+
+Starlight nodded before turning to Sail. "Why don't we do lunch tomorrow to continue this conversation?"
+
+"Sounds good, when and where should we go?"
+
+"My lunch break at at noon, and we can go to the Hayburger. It's not too far from the school."
+
+Sail nodded. "See you tomorrow."
+
+Starlight replied with a smile, "See you tomorrow!"
+
+With that Sail left the room and headed out of the school. First contact went well, but now there was more to do.
 
