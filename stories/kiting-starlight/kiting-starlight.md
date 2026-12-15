@@ -140,5 +140,15 @@ Getting up from the chair she was reading in, she paced around the room. She had
 
 The first two steps were already done: get to Ponyville, and secure a base of operations. This room at the inn was nothing special, but it was inconspicuous. All those bits she stole on the way would pay for her to stay here the whole semester.
 
-The next three steps were actively in progress: secure a source
+The next three steps were actively in progress: secure a source of food, befriend Starlight Glimmer, and integrate into the town. The pink menace would work for food for now, but she didn't want to have to listen to her yap all the time. Starlight wants to continue talking to her. She just had to make sure not to mess it up. While not very many, she has made friends with at least two other ponies here.
+
+The next two steps were vital to the plan: learn as much as possible about Starlight, and get as close to Starlight as she could. She needed to know as much info about who Starlight is and what she likes for this plan to even remotely work. And she needed to be close to Starlight to learn it.
+
+The final two steps wouldn't be for a long time, but they were her favorites: capturing Starlight, and replacing her. The capturing shouldn't be hard, as long as she stays close with Starlight until the end. Becoming her would be the fun part. She'd take over Starlight's live for ruining hers!
+
+Chrysalis liked her plan, especially the part where Starlight suffered greatly at her hooves.
+
+All this research and thinking made her hungry though, she needed to eat. She left her room as Sail to try and find the pink menace for another feeding.
+
+***
 
