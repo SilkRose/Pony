@@ -90,5 +90,29 @@ Sail nodded. "See you tomorrow."
 
 Starlight replied with a smile, "See you tomorrow!"
 
-With that Sail left the room and headed out of the school. First contact went well, but now there was more to do.
+With that Sail left the room. First contact went well, but now there was more to do. She needed to find the library at this pathetic school. Luckily for Sail, a student found her.
+
+"Hello," Ocellus said.
+
+"Hi, do you know where the library is?"
+
+Ocellus smiled. "I sure do. What's your name? You a new student here?"
+
+_Of course you'd know the way, Ocellus. You always were an eager little bookbug._
+
+Sail answered as she followed Ocellus. "My name is Sail Lite. I'm trying to find some books about kites. And yes, I just transferred today."
+
+"My name's Ocellus, by the way."
+
+"It's nice to meet you. You're a changeling, right?"
+
+"Yes."
+
+"I don't think I've ever met a changeling. I thought they weren't so colorful."
+
+"You're thinking of what we used to be… We reformed and with it came a new look."
+
+Chrysalis knew the story all too well, but she couldn't think about it now or her seething rage would get out of control and blow her cover. She had to remain in control. She had to destroy Starlight.
+
+they made it to the library where Ocellus said, "I know where the books about kites are. I spend a lot of time in the library…"
 
