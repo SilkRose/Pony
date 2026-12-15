@@ -114,5 +114,23 @@ Sail answered as she followed Ocellus. "My name is Sail Lite. I'm trying to find
 
 Chrysalis knew the story all too well, but she couldn't think about it now or her seething rage would get out of control and blow her cover. She had to remain in control. She had to destroy Starlight.
 
-they made it to the library where Ocellus said, "I know where the books about kites are. I spend a lot of time in the library…"
+They made it to the library where Ocellus said, "I know where the books about kites are. I spend a lot of time in the library…"
+
+"Quite the little bookbug I see."
+
+Ocellus nodded before leading Sail to the kite section. "Here they are."
+
+Sail began looking through the books. "Thank you."
+
+"I guess I'll see you around."
+
+"See you later."
+
+With that Ocellus left while Sail made a pile of books. There was a book on the different types of kites, a book on how to build a kite, and a book on the history of kites. She figured this would be good for now.
+
+She levitated the books beside her as she looked around the library for a pair of saddlebags. There were free ones for patrons at the checkout desk. Taking one, she placed the books in it and left.
+
+She started back towards the inn she was staying at. There was a lot she needed to learn about kites, and she needed to know it for tomorrow to fool Starlight Glimmer.
+
+***
 
