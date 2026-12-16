@@ -1,4 +1,4 @@
-# A Professionally Researched Thesis on Why Rainbow Dash Actually Isn't Really That 'Cool' (Or At Least Less Cool Than Me)
+# Trixie's Thesis
 
 "Huh. What'you think this one is all about?" Rainbow Dash dug through the pile of papers, drawing Starlight's attention as she produced an awfully familiar scroll. She unfolded it in full and scanned the title.
 
