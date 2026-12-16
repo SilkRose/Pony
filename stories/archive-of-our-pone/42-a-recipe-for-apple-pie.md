@@ -1,28 +1,47 @@
-# A Recipe for Apple Pie
+# The Perfect Recipe for Apple Pie
 
-Pinkie Pie's clone walked up to Pinkie while blushing. "Hey, is it normal for your friends to kiss you out of nowhere? And, on a completely related note: your purple friend is super-duper cute!"
+"Hey, is it normal for your friends to kiss you out of nowhere?"
 
-Pinkie giggled. "It's normal for that one, she's my marefriend."
+Hearing her own voice, Pinkie Pie turned around. The speaker looked exactly like her, with one exception: bright red cheeks.
+
+"On a completely related note, your purple friend is super-duper cute!" said the clone of Pinkie Pie.
+
+"She is!" Pinkie giggled. "And it's normal for that one. She's my marefriend!"
 
 "Oh."
 
-"We should probably figure out a way to tell us apart. Unless you two also—"
+"You know, we should probably figure out a way to tell the two of us apart. Unless you two *also—*"
 
-"Pinkie," Applejack interrupted her as she entered the room. "I found a book about us. you wanna read it with me?" She looked between the two. "Which one of you is which?"
+"Hey Pinkie!" interrupted Applejack's voice. "I found a book about us. D'you wanna read it with me?"
 
-Pinkie turned to her clone. "Do you want to go by Diane? It's a part of your name and nopony calls me that."
+Applejack trotted into the room and did a double take. She blinked, then looked back and forth between the two. "Uh… which one of you is Pinkie Pie?"
 
-Diane nodded. "Sounds good."
+"I am!" said both.
 
-Applejack asked, "Did Pinkie here explain how this whole library came to be and why all the stories are about us?"
+"I mean, y'know, the *real* Pinkie Pie?"
 
-Diane nodded. "It sounds super fun to read stories about myself, or well herself." She pointed to herself then to Pinkie.
+"I am!" said both, again.
+
+Applejack's hoof met her face. "I mean…"
+
+"I know what you mean, silly," said Pinkie Pie. "I'm the original." She turned to her clone. "Do you want to go by Diane? It's already a part of our name, and nopony calls me that."
+
+"Sure!" said Diane.
+
+Applejack frowned. "Say, Pinkie, what exactly *is* a Diane?" 
+
+"I have no idea!" Pinkie Pie happily replied.
+
+"Anyway, uh, *Diane*, did Pinkie here explain this whole library thing? How it got here, and why all the stories are about us?"
+
+"Yupperoonie! It sounds super fun to read stories about myself." She paused. "Or, well, herself. Ourself? Ourselves? Myherself?"
+
 
 The trio went into the other room and sat together on some cushions.
 
 Applejack started reading the book aloud…
 
-> A Recipe for Apple Pie
+> The Perfect Recipe for Apple Pie
 >
 > By Big Mac
 
@@ -34,17 +53,25 @@ Applejack started reading the book aloud…
 >
 > While she could make a mean pie of almost any kind, her apple pies weren't as good as the Apple family's. It is true they didn't have to be the best, but she did want to better her craft, like anypony would.
 
-"This is a nice story," Applejack said with a bit of pride for her brother.
+"Off to a swell start. Not bad, brother."
 
-"It's cute!" Pinkie said.
+"It's cute!" said one of the Pinkies.
 
-> So, she decided to ask her friend Applejack for help. Only problem was she had a big ole crush on her friend Applejack.
+> So, she decided to ask her friend Applejack for help. Only problem was she had a—
 
-"Not you too Big Mac," Applejack said, embarrassed.
+Applejack saw the next word and instantly groaned. "Not you too, Big Mac!"
+
+"What is it?" asked a Pinkie.
+
+With a sigh, Applejack continued.
+
+> Only problem was she had a big ole crush on her friend Applejack.
 
 "I like romance stories," said Diane.
 
-"Me too," said Pinkie.
+"Me too!" said Pinkie. "Who'da thunk we'd have so much in common?"
+
+They both giggled.
 
 > For a while now whenever Pinkie got near her friend she felt all funny like. She got them butterflies in her stomach and whatnot. She wanted to ask her out, but was scared. She didn't know if her friend had feelings back, but she sure wanted her to have them.
 
