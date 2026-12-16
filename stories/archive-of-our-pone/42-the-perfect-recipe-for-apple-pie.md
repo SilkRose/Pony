@@ -120,4 +120,4 @@ As she left, Diane turned to Pinkie. "Do your other friends read stories to you?
 
 "I like romance stories," Diane repeated. "Which one is Shutterfly again?"
 
-Pinkie giggled. "I'll take you to Fluttershy's."
+Pinkie giggled. "Come with me. I'll introduce you to Fluttershy."
