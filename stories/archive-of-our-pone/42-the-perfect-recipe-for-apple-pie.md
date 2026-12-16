@@ -28,7 +28,7 @@ Applejack's hoof met her face. "I mean…"
 
 "Sure!" said Diane.
 
-Applejack frowned. "Say, Pinkie, what exactly *is* a Diane?" 
+Applejack raised an eyebrow. "Say, Pinkie, what exactly *is* a Diane?" 
 
 "I have no idea!" Pinkie Pie happily replied.
 
@@ -36,10 +36,9 @@ Applejack frowned. "Say, Pinkie, what exactly *is* a Diane?"
 
 "Yupperoonie! It sounds super fun to read stories about myself." She paused. "Or, well, herself. Ourself? Ourselves? Myherself?"
 
+"Let's get cozy!" said Pinkie Pie, diving into a pile of cushions. Her clone followed suit.
 
-The trio went into the other room and sat together on some cushions.
-
-Applejack started reading the book aloud…
+Applejack picked a plump pillow to plop her posterior on as a pair of Pinkie Pies popped out of the pillow pile on either side of her. Clearing her throat, Applejack began to read…
 
 > The Perfect Recipe for Apple Pie
 >
@@ -47,16 +46,12 @@ Applejack started reading the book aloud…
 
 "I love apple pie!" Pinkie said.
 
-"Wow, another one of my family wrote about us. Better not be another darned romance…" Applejack said.
+"Shucks, another one from my family? Better not be another darned romance."
 
-> Pinkie Pie had always been an amazing baker, especially sweets and treats. I mean her last name is *Pie*. But all this talent and skill didn't extend to every different kind of delicacy.
+> Pinkie Pie had always been an amazing baker, especially sweets and treats. I mean, her last name is *Pie*. But all this talent and skill didn't extend to every different kind of delicacy.
 >
-> While she could make a mean pie of almost any kind, her apple pies weren't as good as the Apple family's. It is true they didn't have to be the best, but she did want to better her craft, like anypony would.
-
-"Off to a swell start. Not bad, brother."
-
-"It's cute!" said one of the Pinkies.
-
+> While she could make a mean pie of almost any kind, her apple pies weren't as good as the Apple family's. It is true that they didn't have to be the best, but she did want to better her craft, like anypony would.
+>
 > So, she decided to ask her friend Applejack for help. Only problem was she had a—
 
 Applejack saw the next word and instantly groaned. "Not you too, Big Mac!"
@@ -67,23 +62,23 @@ With a sigh, Applejack continued.
 
 > Only problem was she had a big ole crush on her friend Applejack.
 
-"I like romance stories," said Diane.
+Diane smiled. "Yay, I like romance stories!"
 
 "Me too!" said Pinkie. "Who'da thunk we'd have so much in common?"
 
-They both giggled.
+They both giggled. Applejack rolled her eyes.
 
-> For a while now whenever Pinkie got near her friend she felt all funny like. She got them butterflies in her stomach and whatnot. She wanted to ask her out, but was scared. She didn't know if her friend had feelings back, but she sure wanted her to have them.
+> For a while now, whenever Pinkie got near her friend, she felt all funny like. She got them butterflies in her stomach and whatnot. She wanted to ask her out, but was scared. She didn't know if her friend had feelings back, but she sure wanted her to have them.
 
-"Pinkie, you sure you want to continue with this?" Applejack asked.
+Applejack hesitated. "Pinkie, you sure you wanna keep goin'?"
 
-Pinkie nodded with a smile.
+"Of course!"
 
 > She tried to ignore her feelings and go ask her friend for help making apple pie. Applejack was happy to teach her the apple family recipe.
 >
-> They worked together and make many pies, each one turning out better than the last as Pinkie learned the apple family way. But the whole time it felt like Pinkie was a little distracted.
+> They worked together and made many pies, each one turning out better than the last as Pinkie learned the Apple family way. But the whole time, it felt like Pinkie was a little distracted.
 >
-> And to be honest, Applejack felt a little distracted to, but she wouldn't admit it.
+> And to be honest, Applejack felt a little distracted too, but she wouldn't admit it.
 >
 > Applejack did have a crush on her friend back. And she was scared like Pinkie to ask her out. But as they was making all these pies together, she realized Pinkie was acting the same way as her.
 >
@@ -93,28 +88,39 @@ Pinkie nodded with a smile.
 >
 > Pinkie nodded.
 >
-> Applejack leaned forward and kissed Pinkie square on the lips. Pinkie kissed back in kind.
+> Applejack leaned forward and kissed Pinkie square on the lips.
+
+"'Scuse me for just a minute," said Applejack. She trotted out of the room with a pillow in her mouth.
+
+Both Pinkies heard Applejack's muffled scream.
+
+She returned with a smile. "Much better. Now, where were we?"
+
+> Pinkie kissed back in kind.
 >
 > After the kiss was over, Applejack said with a blush, "That's how…"
 
-"Why is it always romance," Applejack pondered.
+"And that's all." Applejack shook her head. "Why does it always have to be romance?"
 
 "I thought it was super cute!" Pinkie said.
 
 "Me too!" Diane said with a hint of a blush.
 
-"Well, thanks for reading it with me."
+"Swell." Applejack sighed. "Well, y'all have fun. I'm off to have a word or two with Big Macintosh."
 
-Both Pinkies node before Diane turned to Pinkie.
+As she left, Diane turned to Pinkie. "Do your other friends read stories to you? That sounds way more funner than reading them myself!"
 
-"Do your other friends read stories to you? that's way funner than reading them myself."
+"Mhm. Sometimes I read to them! I bet they'll read something with you too if you ask nicely."
 
-"They will if you ask them, yes."
+"Who should I ask?"
 
-"Oh, who should I go ask?"
+"Hmmmmmmmmmmmmmmm…" Pinkie Pie scratched her chin.
 
-"Rainbow mostly reads action stories. Fluttershy romance. Rarity drama. Applejack apples. And Twilight reads cute things to me."
+"Why are you scratching my chin?" asked Diane.
 
-"Oh, I like romance, which one is Shutterfly again?"
+"Why not? Anyway, who you ask depends on what you want to read!" said Pinkie.
+"Rainbow mostly reads action stories. Fluttershy likes romance, Rarity likes drama, Applejack likes apples, and Twilight reads me cute things!"
 
-Pinkie giggled. "Fluttershy," she said before leading Diane to her destination.
+"I like romance stories," Diane repeated. "Which one is Shutterfly again?"
+
+Pinkie giggled. "I'll take you to Fluttershy's," she said before leading Diane out.
