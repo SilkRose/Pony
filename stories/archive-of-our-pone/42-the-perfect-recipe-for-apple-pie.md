@@ -116,8 +116,7 @@ As she left, Diane turned to Pinkie. "Do your other friends read stories to you?
 
 "Why are you scratching my chin?" asked Diane.
 
-"Why not? Anyway, who you ask depends on what you want to read!" said Pinkie.
-"Rainbow mostly reads action stories. Fluttershy likes romance, Rarity likes drama, Applejack likes apples, and Twilight reads me cute things!"
+"Why not? Anyway, who you ask depends on what you want to read!" said Pinkie. "Rainbow mostly reads action stories. Fluttershy likes romance, Rarity likes drama, Applejack likes apples, and Twilight reads me cute things!"
 
 "I like romance stories," Diane repeated. "Which one is Shutterfly again?"
 
