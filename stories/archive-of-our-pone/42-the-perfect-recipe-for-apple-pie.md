@@ -38,7 +38,7 @@ Applejack raised an eyebrow. "Say, Pinkie, what exactly *is* a Diane?"
 
 "Let's get cozy!" said Pinkie Pie, diving into a pile of cushions. Her clone followed suit.
 
-Applejack picked a plump pillow to plop her posterior on as a pair of Pinkie Pies popped out of the pillow pile on either side of her. Clearing her throat, Applejack began to read…
+Applejack picked a plump pillow to plop her posterior on as a pair of Pinkie Pies popped out of the pillow pile beside her. Clearing her throat, Applejack began to read…
 
 > The Perfect Recipe for Apple Pie
 >
@@ -102,9 +102,7 @@ She returned with a smile. "Much better. Now, where were we?"
 
 "And that's all." Applejack shook her head. "Why does it always have to be romance?"
 
-"I thought it was super cute!" Pinkie said.
-
-"Me too!" Diane said with a hint of a blush.
+"I thought it was super cute!" Pinkie said. Her clone nodded vigorously.
 
 "Swell." Applejack sighed. "Well, y'all have fun. I'm off to have a word or two with Big Macintosh."
 
