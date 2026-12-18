@@ -158,25 +158,49 @@ Pinkie replied, "I love you, Twilight."
 
 ## Mathematical Match
 
-Twilight had just finished explaining to Pinkie the mathematical model she made to predict if two ponies would be a good match for each other.
-
-"Any questions?"
-
-"What happens when you put us in it?"
-
-Twilight's eye twitched. "That's a good question, I've actually been working on that…" She started scribbling numbers on the blackboard, filling out boxes and blank spaces.
-
-Pinkie watched in amazement as the mare she had a crush on tried in vain to justify her own feelings for Pinkie. It was cute, she thought, correctly.
-
-After Twilight had finished, she answered, "It says we have a fifty percent chance of being a good match, but that's wrong…"
-
-She started frantically adjusting the numbers and redoing the calculations.
-
-Pinkie's cuteness level was adjusted from nine out of ten to a ten.
-
-Twilight's cuteness also increased from a six to a seven. Which Pinkie disagreed with. Clearly it should be higher.
-
-Pinkie's cuddle-ability was increased from a flat ten to ten point thirty seven.
+> "So it tells you anypony's perfect match?"
+> 
+> "Well, no model is *perfectly* accurate. Ponies are complicated, their relationships even more so. I fine-tuned this model as much as I could, but there are theoretical upper limits on…" Twilight trailed off as she noticed Pinkie's eyes starting to glaze over. "Anyway! Any questions?"
+> 
+> "What happens when you put *us* in it?"
+> 
+> Twilight's eye twitched. "That's a good question, I've actually been working on that…" Cacophonous clacks filled the room as she frantically filled new numbers into boxes and blank spaces with numbers.[TODO: REPHRASE!!]
+> 
+> Pinkie giggled.
+> 
+> Without warning, the [TODO: adjective starting with t -- tinny?] scratching stopped. Twilight bit her lip. "That can't be right."
+> 
+> "What can't be right?" Pinkie cocked her head.
+> 
+> "It says we only have a fifty percent chance of being a good match! That must be wrong." Twilight muttered to herself as chalk pieces and erasers darted from point to point on the board in clouds of violet energy.
+> 
+> Pinke frowned. "I'm only a seven and a half?!"
+> 
+> "You're right. Your cuteness is at *least* a seven-point-eight."
+> 
+> Pinkie put her hooves on her hips. "Ex*cuse* me?"
+> 
+> "What? I only have two significant figures to work with--"
+> 
+> "Oh? And who's your other *significant figure?* Is it Rarity? I knew she--"
+> 
+> "No, no, it's a math term! I just meant…" Twilight stopped, noticed Pinkie's expression, and upped the cuteness score to a nine-point-three.
+> 
+> Pinkie nodded. "Better. How about yours? Six is waaaay too low."
+> 
+> "Well... how would you score my cuteness?" A slight pink colored Twilight's cheeks.
+> 
+> "Eleven!" Pinkie stuck out her tongue.
+> 
+> Twilight sighed. “Pinkie, please be serious! Using a number outside the range of valid inputs completely violates the model’s axioms!”
+> 
+> Pinkie blinked.
+> 
+> “Eleven out of ten breaks the math.”
+> 
+> “I know *that*, silly!”
+> 
+> Pinkie's cuddlability was increased from a flat ten to ten point thirty seven.
 
 Twilight shyness level was decreased from a six out of ten to a two out of ten.
 
@@ -486,7 +510,7 @@ The next entry, submitted $DATE by $AUTHOR6 in $ISSUE of $JOURNAL, also bears so
 > 
 > "I love you, Twilight."
 
-$AUTHOR7's straightforward deployment of familiar tropes leaves little on which to remark. [TODO]
+$AUTHOR7's straightforward deployment of familiar tropes leaves little on which to remark.  [TODO]
 
 ***
 
@@ -584,6 +608,10 @@ Short TwiPie stories to use:
 - TwiPie.
 
 ***
+
+[...]
+
+$NAME, who did not appear to depend on writing for basic living expenses,
 
 […]
 
