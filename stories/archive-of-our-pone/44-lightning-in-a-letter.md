@@ -54,7 +54,7 @@ After watching Pinkie bounce off the walls for a while, Twilight looked back to 
 
 Twilight beamed back. “Don’t underestimate yourself. I bet you’re doing a great job.”
 
-Fluttershy blushed at the complement
+Fluttershy blushed at the complement.
 
 “Hey, can we see the letter?!” Pinkie bounced over and dropped perfectly back into her spot at Fluttershy’s side.
 
@@ -74,7 +74,7 @@ So, I’m just wondering, if, like, maybe you’d be my marefriend? It’s total
 
 My dad really likes you too. Said you’re the perfect friend for me. And I know my sisters were teasing you when you came to dinner that one time, but afterwards they told me how much they liked you. They said it was nice to have someone quiet and demure at the table for once. Said I’m too loud and obnoxious all the time. Can you believe that?
 
-It reminds me of how they reacted when my flight camp teacher told them. My sisters and I were always really close, you know. We’d fight and stuff, but we’d always make up. And we were always together. But they couldn’t come with me to flight camp in Cloudsdale. They’re, you know, Unicorns, just like Dad. I felt lost without them. And things weren’t good. When the teacher told them I didn’t talk, like, at all at school, my Dad and my sisters were shocked. They couldn’t believe it, because I was just a little chatterbox at home. It was always so easy to talk at home But I couldn’t talk up there in the clouds. I just couldn’t. It wasn’t a choice. I know you get it, Marble. You went through the same thing.
+It reminds me of how they reacted when my flight camp teacher told them. My sisters and I were always really close, you know. We’d fight and stuff, but we’d always make up. And we were always together. But they couldn’t come with me to flight camp in Cloudsdale. They’re, you know, unicorns, just like Dad. I felt lost without them. And things weren’t good. When the teacher told them I didn’t talk, like, at all at school, my dad and my sisters were shocked. They couldn’t believe it, because I was just a little chatterbox at home. It was always so easy to talk at home But I couldn’t talk up there in the clouds. I just couldn’t. It wasn’t a choice. I know you get it, Marble. You went through the same thing.
 
 We’re going to keep working on that together. I’ll help you. You don’t need to keep asking if you’re a burden or bothering me, because you’re not. I *want* to help you, okay? Because I really really love you, Marble. I’m hoping you feel the same. I think you do. I mean, we’ve been together so long, so I know you really well, and I feel like you feel the same. But I was like just scared of making things awkward between us. But, like, I really wanted you to know how much I care about you and how special you are to me.
 
