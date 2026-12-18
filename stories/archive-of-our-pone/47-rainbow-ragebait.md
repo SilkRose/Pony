@@ -6,104 +6,32 @@ Rainbow's face immediately turned to panic before softening up. "Let's read it�
 
 Pinkie started to read aloud…
 
-> The Only Pie for Me
+> The Only Pie for You
 >
 > By Spitfire
 >
-> Rainbow Dash: hero of Equestria, Wonderbolt, fastest flier in all the land, pony afraid of pies?
->
-> Yes, dear reader, the one and only Rainbow Dash is terrified of a baked good.
+> Rainbow Dash was on top of the world. She had saved the world on multiple occasions. She was a Wonderbolt. She was one of the fastest ponies in all Equestria. She had performed multiple sonic rainbooms. She was awesome. But, she was also single…
 
-"What? That's not true!" Rainbow protested.
+Rainbow commented, "Why do so many ponies care about my dating life…"
+
+> You would think being single wouldn't be that big a deal. Rainbow didn't seem to mind. She was busy being a hero and a Wonderbolt. So, why would she start dating anypony?
+>
+> Because she has a crush on her best friend… and somepony had to do something about it.
+
+"It's you, isn't it?"
 
 Pinkie shrugged.
 
-> I heard about it third-hoof from some colleagues, but I can confirm, she avoids any and all pies like they have cooties. Well, every pie but one…
+> Spitfire had ordered Rainbow Dash into her office.
+
+"Of course she'd write herself into her own story!"
+
+> Rainbow saluted after entering. "Yes, ma'am, what did you need me for?"
 >
-> Her best friend is a pink earth pony named Pinkie Pie. She spends a lot of time hanging out with her and saving Equestria together.
+> "Rainbow, I believe I've discovered a bit of a secret of yours…"
 >
-> I know the real reason she hates pies.
+> Rainbow's face turned grim. "What are you talking about… ma'am?"
 >
-> She has a crush on Pinkie Pie.
+> "I know you hate pie."
 >
-> Think about it. How could anypony hate ALL pie. And be best friends with somepony with Pie in their name who makes you all kinds of delicious pies. It's a conspiracy, I say!
->
-> Rainbow Dash make a secret vow that the only pie her lips would touch was her friend.
-
-Rainbow Dash was scowling.
-
-> Pies are one of the most delicious things ever created. It is actually impossible for a pony to hate all pies when she eats other sweets made from the exact same ingredients.
-
-Pinkie Pie commented, "Makes more sense that you literally hating *all* pies."
-
-> You might be asking, why hasn't Rainbow just asked her friend out?
->
-> Well, it's obvious: she's a chicken.
->
-> Rainbow Dash is too chicken to ask her friend out and kiss her on the lips.
-
-Rainbow was fuming. "I am not a chicken!"
-
-"Well, you haven't asked me out yet…"
-
-"Not helping!"
-
-> "Bok-bok, bok, bok." ~ *Rainbow Dash, moments ago*.
-
-"I can't ask you out; you're dating Twilight."
-
-> While Rainbow Dash is certainly a chicken, you might be asking what if Pinkie is aready dating somepony?
->
-> Well, worse she go is reject you, Dash.
-
-"Why is she writing this to me!"
-
-> Have you asked her out yet?
-
-"You have to say no, okay?"
-
-Pinkie nodded.
-
-"Seriously, Rarity will kill me if you say yes."
-
-Pinkie giggled. "I'll reject you, for you."
-
-"Pinkie, will you go out with me?"
-
-"No."
-
-Rainbow sighed. "Phew."
-
-> Okay, now that she rejected you, kiss her.
-
-"This doesn't make any sense! Do you want to kiss me or something?"
-
-"Not particularly."
-
-> I know you haven't done it Dash.
-
-"How? This is a pre-written book!"
-
-> You're that predicable.
-
-"Are you and Twilight fine with me kissing you?"
-
-Pinkie nodded.
-
-> Both Twilight and Pinkie have given their approval.
->
-> I dare you to kiss her.
-
-Rainbow smirked. "Okay, I'll do it."
-
-Pinkie started to lean in for a kiss when Rainbow trotted right past her. She followed Rainbow to find Diane. Rainbow kissed Pinkie's clone, who reciprocated and blushed.
-
-After the kiss Rainbow said, "Didn't say which Pinkie."
-
-Diane turned to Pinkie. "Are you sure your friends don't kiss you randomly?"
-
-Pinkie explained, "She got dared to do it."
-
-"She's a good kisser."
-
-Rainbow blushed as she left the room.
+> 
