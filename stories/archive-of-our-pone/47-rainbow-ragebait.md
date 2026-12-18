@@ -1,4 +1,4 @@
-# The Only Pie for Me
+# Rainbow Ragebait
 
 Pinkie Pie bounced over to Rainbow Dash holding a book in her mane. "Look! Spitfire wrote about us!"
 
