@@ -1,8 +1,6 @@
 # Foreshadow
 
-by Crystal Ball
-
-“Foreshadow, huh?” Twilight muttered, picking up the next book from the pile of submissions. It was a foreboding book inscribed with the title and author inscribed in golden lettering on a plain black background. She flipped the book around in her magic. On the backside of the book was the phrase ‘All creatures, both mighty and meek, are bound by the chains of fate.’ There were no other markings or images on the cover. “Quite official-looking. I wonder if the author had access to a bookbinder. Let’s see what we have here.”
+“Foreshadow by Crystal Ball, huh?” Twilight muttered, picking up the next book from the pile of submissions. It was a foreboding book inscribed with the title and author inscribed in golden lettering on a plain black background. She flipped the book around in her magic. On the backside of the book was the phrase ‘All creatures, both mighty and meek, are bound by the chains of fate.’ There were no other markings or images on the cover. “Quite official-looking. I wonder if the author had access to a bookbinder. Let’s see what we have here.”
 
 She reclined back in her crystal chair. She couldn’t wait for the reopening of the Golden Oaks. Sure, it wouldn’t be what it once was, but she still couldn’t get used to the harsh crystal of her castle. Especially in the castle library here. The contrast between this library and her old home was only more apparent and cut deeper.
 
@@ -30,7 +28,7 @@ To be certain, she checked that the wards set up around the palace were in place
 
 “See! Completely absurd. This book cannot *actually* tell the future from what I understand, so what trick did Crystal Ball end up using? This warrants some testing.”
 
-☆☆☆
+<p align="center">☆☆☆</p>
 
 Applejack wiped the sweat from her brow. It had been a long, hard day bucking apples, but she could see the end in sight. While stopping to catch her breath, she heard hoofsteps approaching. A familiar purple alicorn crested the hill.
 
@@ -76,7 +74,7 @@ Twilight smiled. “I hope you’ve already helped me,” she said. “My first 
 
 Twilight scoffed. “I don’t need fun! I need answers. Whatever, I’ll go ask Pinkie Pie after all. Thanks for nothing.”
 
-☆☆☆
+<p align="center">☆☆☆</p>
 
 > Yet, no matter who Twilight asked, everypony seemed compelled to do what Foreshadow predicted of them by some force Twilight could not determine. It was no matter whether she asked friend or stranger, everypony felt a bizarre compulsion to do as Foreshadow predicted of them.
 
