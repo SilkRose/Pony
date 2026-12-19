@@ -16,7 +16,7 @@ Rainbow commented, "Why do so many ponies care about my dating life…"
 
 > You would think being single wouldn't be that big a deal. Rainbow didn't seem to mind. She was busy being a hero and a Wonderbolt. So, why would she start dating anypony?
 >
-> Because she has a crush on her best friend… and somepony had to do something about it.
+> Because she had a crush on her best friend… and somepony had to do something about it.
 
 "It's you, isn't it?"
 
@@ -42,7 +42,7 @@ Pinkie shrugged.
 
 > Rainbow nodded.
 >
-> It doesn't make sense to hate pies, let alone *all* pies. I knew there had to be something more to it. And I finally figured it out.
+> "It doesn't make sense to hate pies, let alone *all* pies. I knew there had to be something more to it. And I finally figured it out."
 >
 > "What is it, ma'am?"
 >
@@ -82,7 +82,7 @@ Rainbow said, "Let's get this over with, keep reading."
 >
 > "Listen, it all makes sense! You developed a crush on your best friend, then you made a secret vow that you would only ever kiss her!"
 >
-> "that literally makes no sense…"
+> "That literally makes no sense…"
 >
 > "Why else would you hate pies? You can't hate every single type of pie! You've literally eaten in front me of other pastries made from the same ingredients as a pie. They taste the same!"
 >
@@ -126,9 +126,9 @@ Fluttershy stayed silent as she hid her blush with her mane.
 >
 > "Oh, wow, couldn't think of anything better to ask me out…"
 >
-> "Now, I'm serious. Will you go out with me."
+> "No, I'm serious. Will you go out with me?"
 >
-> Pinkie's face lite up with excitement. "I would love to!"
+> Pinkie's face lit up with excitement. "I would love to!"
 >
 > "Can we just kiss now…"
 >
@@ -144,7 +144,7 @@ Fluttershy stayed silent as she hid her blush with her mane.
 >
 > And thus, Spitfire was proved right as she always was.
 >
-> Now, Rainbow dash, you know what to do.
+> Now, Rainbow Dash, you know what to do.
 
 "She can't be serious. I can't kiss Pinkie…"
 
@@ -169,6 +169,8 @@ They separated with blushes covering both of their faces.
 Diane smiled. "That was fun!"
 
 Rainbow smiled back. "Actually, I did really like it."
+
+And thus, Spitfire was proved right as she always was.
 
 Pinkie blushed. "Wow, that was so cute!"
 
@@ -208,7 +210,7 @@ Twilight trotted into the room as if on cue. "What's going on in here? I heard m
 
 Pinkie excitedly explained all the cute shenanigans they had gotten up to and asked her if she could kiss her clone.
 
-Twilight blushed. "I'm fine with that, but can I kiss you both first for sciene? i want to compare and see if it's truly the same."
+Twilight blushed. "I'm fine with that, but can I kiss you both first for science? i want to compare and see if it's truly the same."
 
 Both Pinkies nodded.
 
@@ -228,4 +230,4 @@ Diane said, "Not as good as Fluttershy."
 
 Applejack trotted into the room. "Why is everypony blushing? What's going on in here?"
 
-Diane asked, "Hey, Applejack, do you want to kiss me?"
+Diane asked, "Hey, Applejack, come kiss me!"
