@@ -150,3 +150,113 @@ All this research and thinking made her hungry though, she needed to eat. She le
 
 ***
 
+Sail trotted into the Hayburger. Looking around, she spotted Starlight sitting alone at a corner table. Once Starlight saw her, she waived her over. Sail went to the table and sat down.
+
+Starlight said, "Hey, glad you came."
+
+"Been stood up before?"
+
+Starlight nodded.
+
+"I would never."
+
+"Thank you."
+
+Sail noticed Starlight had something leaned against the wall under the table. "What'd you bring?"
+
+"Oh, I brought my kite in case you wanted to go for a quick fly after we eat."
+
+"Sure, that sounds fun, but I didn't bring my kite. It's still packed up."
+
+"That's fine, we can share mine."
+
+Sail smiled at Starlight.
+
+Starlight smiled back.
+
+Pinkie showed up to take their order. "Hello, what can I get you two today?"
+
+Sail questioned, "I thought you worked at the school?"
+
+"Oh, I work at a lot of places. I'm a mare of many hats… You want one?"
+
+Starlight giggled. "I'll have a hayburger."
+
+Sail said, "I'll have the same."
+
+Pinkie left to get their food.
+
+Starlight said, "I've heard you've made quick friends with Pinkie."
+
+"I don't see how you could make friends with her slowly."
+
+Both mares laughed at her joke.
+
+"I got into kites as a young adult. You must have gotten into them earlier since it's your cutie mark. What was it like when you got it?"
+
+"It was fun. I had entered a kite building competition. We had to test our kites is various tasks and who ever's kite did the best won."
+
+"Did you win?"
+
+"I sure did. My kite sailed the lightest while being the most durable. I got my cutie mark while she was in the air."
+
+"That's awesome."
+
+Pinkie interrupted their conversation with the food. "Here's your food, fillies!"
+
+Starlight said, "Thank you."
+
+Sail said, "Thank you."
+
+Pinkie left and they ate in silence. Afterward Starlight paid for their meal.
+
+Starlight asked in excitement, "You wanna go fly?"
+
+Sail nodded then followed Starlight as she led them to her favorite flight location. They talked on the way.
+
+"You like my kite?" Starlight asked as she held it in front of them for Sail to see.
+
+it was four sticks pointed in the cardinal directions with fabric as webbing connecting the sticks. The fabric was colored after Starlight's mane in quadrants.
+
+"It's cute!"
+
+Starlight blushed a little. "Thank you."
+
+"All your kite needs is a symbol or two, and it'd be a proper heraldic banner. It's even the right shape, a lozenge, typical of a noblemare."
+
+"Huh, that's an interesting observation I never thought of."
+
+"Do you know any fun facts about kites?"
+
+"Did you know the Wonderbolts maintain a fleet of thousands of kites? They mostly use them in conjunction with the Weather Factory for meteorology, remote sensing, that sort of thing. Rainbow Dash told me about it, once."
+
+"That's really interesting. I wonder what it's like to fly one…"
+
+"Maybe someday I can ask her to borrow one for us to fly."
+
+"That sounds fun."
+
+They made it to the top of a small hill where Starlight lifted her kite in the air with her magic and let go. The wind caught it and she kept it under control on the string.
+
+"This is where I fly my kites. It's where I can relax and just be myself…"
+
+"It's very serene out here."
+
+Starlight nodded.
+
+After a few minutes of flying her kite in silence, Starlight offered the winder to Sail to fly.
+
+Sail took it in her magic and flew it as best she could. She wasn't controlling it as well as Starlight, but she had an excuse ready.
+
+"Oh, wow. Your kites a lot heavier than I'm used to."
+
+"That makes sense, *Sail Lite*."
+
+Sail giggled.
+
+They spent the rest of Starlight lunch break together flying Starlight's kite.
+
+Chrysalis would have almost been having fun if she wasn't doing this with the one pony she hated more than anypony in Equestria. Almost.
+
+***
+
