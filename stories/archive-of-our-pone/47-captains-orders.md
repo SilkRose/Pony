@@ -1,4 +1,4 @@
-# Rainbow Ragebait
+# Captain's Orders
 
 Pinkie Pie bounced over to Rainbow Dash holding a book in her mane. "Look! Spitfire wrote about us!"
 
@@ -6,7 +6,7 @@ Rainbow's face immediately turned to panic before softening up. "Let's read itâ€
 
 Pinkie started to read aloudâ€¦
 
-> The Only Pie for You
+> Secrets and Pies
 >
 > By Spitfire
 >
