@@ -230,4 +230,4 @@ Diane said, "Not as good as Fluttershy."
 
 Applejack trotted into the room. "Why is everypony blushing? What's going on in here?"
 
-Diane asked, "Hey, Applejack, come kiss me!"
+Diane said, "Hey, Applejack, come kiss me!"
