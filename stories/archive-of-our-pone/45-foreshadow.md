@@ -1,6 +1,6 @@
 # Foreshadow
 
-“Foreshadow by Crystal Ball, huh?” Twilight muttered, picking up the next book from the pile of submissions. It was a foreboding book inscribed with the title and author inscribed in golden lettering on a plain black background. She flipped the book around in her magic. On the backside of the book was the phrase ‘All creatures, both mighty and meek, are bound by the chains of fate.’ There were no other markings or images on the cover. “Quite official-looking. I wonder if the author had access to a bookbinder. Let’s see what we have here.”
+“Foreshadow by Crystal Ball, huh?” Twilight muttered, picking up the next book from the pile of submissions. It was a foreboding book with the title and author inscribed in golden lettering on a plain black background. She flipped the book around in her magic. On the backside of the book was the phrase, ‘All creatures, both mighty and meek, are bound by the chains of fate.’ There were no other markings or images on the cover. “Quite official-looking. I wonder if the author had access to a bookbinder. Let’s see what we have here.”
 
 She reclined back in her crystal chair. She couldn’t wait for the reopening of the Golden Oaks. Sure, it wouldn’t be what it once was, but she still couldn’t get used to the harsh crystal of her castle. Especially in the castle library here. The contrast between this library and her old home was only more apparent and cut deeper.
 
@@ -16,7 +16,7 @@ And yet…
 
 > Twilight opened Foreshadow again, satisfied that there were no enchantments on it. The page continued on as it had before, describing every moment that passed for her.
 
-… the book appeared to be describing what happened at that very moment, as if the author knew exactly what she would be doing while reading it.
+… the book appeared to be describing what was happening at that very moment, as if the author knew exactly what she would be doing while reading it.
 
 She flipped ahead several pages.
 
@@ -38,21 +38,21 @@ Twilight smiled. “I hope you’ve already helped me,” she said. “My first 
 
 “Err, I can’t say I follow. What’s this about a book?”
 
-“This.” Twilight pulled out Foreshadow. “This book appears to tell the future. I’m testing it to see what its limits are. Here.” Twilight pulls out the book and flips to a bookmarked page.
+“This.” Twilight pulled out Foreshadow. “This book appears to tell the future. I’m testing it to see what its limits are. Here.” Twilight pulled out the book and flipped to a bookmarked page.
 
 > Twilight decided it would be best to visit Pinkie Pie to help test the book. Sugarcube Corner was near her castle, after all, so Pinkie would be quickest to visit, as well as the most likely of her friends to be free to help experiment. Not to mention, her unpredictable Pinkie Sense might be able to break the prophetic abilities of Foreshadow. Closing the book with a nod, Twilight started leaving for Sugarcube Corner.
 
-“The entire book is like this. It says everything I’ve done since picking it up, what I was currently doing, and predicts what will happen in the future.”
+“The entire book is like this. It says everything I’ve done since picking it up, what I’m currently doing, and predicts what will happen in the future.”
 
 “Was this a story somepony submitted for the new library? That’s a mighty strange book to submit.”
 
-“I wonder if the pony submitting it has a talent in magic or stage magic,” Twilight thought, idly flipping through the pages. “The more I think about it, the more I feel there has to be some trick to the book I simply don’t understand. It doesn’t react to magical detection, so it’s either not enchanted or enchanted cleverly enough to bypass any detection. Either way requires some impressive sleight-of-hoof.  They can't actually have read the future, so I’m inclined to think there is some subtle enchantment on it.”
+“I wonder if the pony submitting it has a talent in magic or stage magic,” Twilight thought, idly flipping through the pages. “The more I think about it, the more I feel there has to be some trick to the book I simply don’t understand. It doesn’t react to magical detection, so it’s either not enchanted or enchanted cleverly enough to bypass any detection. Either way requires some impressive sleight-of-hoof. They can't actually have read the future, so I’m inclined to think there is some subtle enchantment on it.”
 
 “And why couldn’t they have? Pinkie Sense can predict the future, can’t it?”
 
 “Yes, but Pinkie Sense isn’t scientific. I won’t accept an answer I can’t measure. Now—” Twilight flipped open the book. “Let’s see how it continues.”
 
-> … or so Twilight planned, but she knew she wasn’t really heading to Sugarcube Corner. That would be too easy. She instead headed towards the least likely of her friends, Applejack. She did this, knowing full well that Foreshadow would know she was planning this. It would be too disappointingly easy if something as simple of this threw Foreshadow off, after all.
+> … or so Twilight planned, but she knew she wasn’t really heading to Sugarcube Corner. That would be too easy. She instead headed towards the least likely of her friends, Applejack. She did this, knowing full well that Foreshadow would know she was planning this. It would be too disappointingly easy if something as simple as this threw Foreshadow off, after all.
 
 “And there we have it! Good enough to predict that I’d head somewhere else after reading that it knew I’d head to Sugarcube Corner. Now…” Twilight flipped ahead a few pages.
 
@@ -68,7 +68,7 @@ Twilight smiled. “I hope you’ve already helped me,” she said. “My first 
 
 “Let’s call it leaving it up to fate, Twi.”
 
-“But we could have proven that it was failable! There’s no way it actually controlled what you did.”
+“But we could have proven that it was fallible! There’s no way it actually controlled what you did.”
 
 “No, I reckon it didn’t. I just figured you’d find it more fun this way. Let’cha do a little more diggin’.”
 
@@ -76,7 +76,7 @@ Twilight scoffed. “I don’t need fun! I need answers. Whatever, I’ll go ask
 
 <p align="center">☆☆☆</p>
 
-> Yet, no matter who Twilight asked, everypony seemed compelled to do what Foreshadow predicted of them by some force Twilight could not determine. It was no matter whether she asked friend or stranger, everypony felt a bizarre compulsion to do as Foreshadow predicted of them.
+> Yet, no matter who Twilight asked, everypony seemed compelled to do what Foreshadow predicted of them by some force Twilight could not determine. No matter whether she asked friend or stranger, everypony felt a bizarre compulsion to do as Foreshadow predicted of them.
 
 “It just doesn’t make any sense! The book is NOT ENCHANTED! It cannot tell the future! That. Is. Impossible!” Twilight screamed.
 
@@ -98,7 +98,7 @@ Rainbow Dash looked at the book Twilight was waving around like a madmare. “Re
 
 Twilight closed the book, thoroughly fed-up with reading it. “Please, I haven’t acted that way in years, and even then I was never that bad.” She put the book away on a shelf at the new Golden Oaks Library. 
 
-“I dunno Twi,” Rainbow Dash chimed in, “That felt pretty spot-on to me.”
+“I dunno Twi,” Rainbow Dash chimed in, “that felt pretty spot-on to me.”
 
 “I’m not that neurotic! Besides, reading the future is impossible. The concept of a future-reading book is absurd, which is why Crystal Ball sent us this nonsense instead of actually writing one.”
 
