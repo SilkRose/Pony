@@ -198,7 +198,7 @@ Rarity noticed and asked, "What's wrong darling?"
 
 Pinkie explained, "Well, all my friends have got to kiss me. I can't kiss me and experience all the fun you girls are having…"
 
-Diane commented, "Well, why do you just kiss me?"
+Diane commented, "Well, why don't you just kiss me?"
 
 Pinkie asked, "You'd want to kiss me?"
 
@@ -225,3 +225,7 @@ They both leaned in until their lips met. They held it for a bit, but eventually
 Pinkie said, "Not as good as Twilight."
 
 Diane said, "Not as good as Fluttershy."
+
+Applejack trotted into the room. "Why is everypony blushing? What's going on in here?"
+
+Diane asked, "Hey, Applejack, do you want to kiss me?"
