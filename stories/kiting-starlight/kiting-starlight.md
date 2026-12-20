@@ -272,3 +272,7 @@ The new coffee machine had proven very useful for Sail. The ponies of this town 
 
 Her kite workshop had been instrumental in her plan to ~~befriend~~ destroy Starlight Glimmer. She built her own kite and even made ones for Starlight and her's friends. Of course they all loved them. It was a good feeding day even if she had to endure all those hugs.
 
+Speaking of said workshop, it held a broken kite, Maud's. Last time it had flown it crashed into a tree. Sail lived up to her name and became the local kite mechanic. She needed to fix it today, Maud was supposed to fly with Sail and Starlight after a lecture Sail was helping Maud with. Sail sat down and began working on the kite. She needed to get it done, then get to Maud's lecture.
+
+***
+
