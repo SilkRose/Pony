@@ -36,7 +36,7 @@ But not too many dogs. I remember the time when your pink pack-friend became an 
 
 Speaking of pack-friends, please bring your yellow pack-friend over more often. She always brings extra treats, and she’s the only not-dog I can talk to. Besides you. Uh, not you, pack-mother, you with the scritchy-feather.
 
-Pack-mother, I know you’re busy keeping us all safe, that’s why you’re not at home, so often. But sometimes I can keep you safe, too. Like that one time when the big scary fish spoke to all the ponies, and you all stood in the river, no matter how loud I shouted at you. But rabbit-friend had a plan. I don’t remember ever running so fast in my life; it was like I was the stick, and you were trying to fetch me! And of course, I keep you safe from the loud bright sky. And the dread mailmare.
+Pack-mother, I know you’re busy keeping us all safe, that’s why you’re not at home, so often. But sometimes I can keep you safe, too. Like that one time when the big scary fish spoke to all the ponies, and you all stood in the river, no matter how loud I shouted at you. But rabbit-friend had a plan. I don’t remember ever running so fast in my life; it was like I was the stick, and you were trying to fetch me! And of course, I keep you safe from the loud bright sky. And the dreaded mailmare.
 
 Because we’re a pack. And I’ll follow you for as long as I can. Because I am a good dog, and you are a good pack-mother. Thank you for picking me.
 
