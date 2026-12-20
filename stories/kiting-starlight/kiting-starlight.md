@@ -260,3 +260,15 @@ Chrysalis would have almost been having fun if she wasn't doing this with the on
 
 ***
 
+Sail Lite had integrated into Ponyville life over the three months since she started staying at the Mane-Stay Inn. She was close with Starlight, and a lot of her friends. She was close with the pink menace, who continued to be an efficient source of food when Starlight wasn't available. Starlight had became her main food source after a month and a half.
+
+Chrysalis was pacing around her room as Sail. Her hoof-built kite was hanging on the wall, replacing the Starlight-themed painting that she tore upon getting the room. She'd stolen a much fancier, much faster coffee machine. The kitchenette had been converted into a kite workshop since she had no use for pony food.
+
+Chrysalis had been spending more and more time as Sail. It was practical as getting caught out of disguise would ruin her plan. And, as the time went on she hated it less and less. She even sometimes slept as Sail.
+
+Her kite, lovely hoof-crafted, was made of the finest silk–stolen from the fashion menace's shop–and dyed a shimmering, iridescent green. She'd gone with a swept-wing delta pattern for the sail, the blend of aggressive curves and trim characteristics modeled after her own wings. Perfection, like herself.
+
+The new coffee machine had proven very useful for Sail. The ponies of this town woke up far too early than should be reasonable or required ever. Her favorite part was that she stole it from the teacher's lounge at the school Starlight worked for.
+
+Her kite workshop had been instrumental in her plan to ~~befriend~~ destroy Starlight Glimmer. She built her own kite and even made ones for Starlight and her's friends. Of course they all loved them. It was a good feeding day even if she had to endure all those hugs.
+
