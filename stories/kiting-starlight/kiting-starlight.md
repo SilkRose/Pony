@@ -8,7 +8,7 @@ Her eyes locked onto an innocuous piece of art, hanging on the wall. It was an a
 
 The changeling tore the painting down with a flare of her horn, shredding the offending thing with relish, savoring every moment until there was nothing left. She laughed at the scraps, "Take that, Starlight Glimmer!"
 
-Her plan was months in the making. Everything before had ended in failure, sure, but this time would be different. She was going to do what she did best: befriend her. It was a changeling’s natural element, after all. It was how they fed—how they were supposed to feed—and it would be how Starlight would be destroyed. She would be the power source of her own undoing. It was really quite genius, Chrysalis thought.
+Her plan was months in the making. Everything before had ended in failure, sure, but this time would be different. She was going to do what she did best: befriend her. It was a changeling’s natural element, after all. It was how they fed—how they were supposed to feed—and it’d be how Starlight would be destroyed. She would be the power source of her own undoing. It was really quite genius, Chrysalis thought.
 
 The changeling cleared the bed, then crawled in for the night; she’d spin herself a more fitting cocoon some other time. It was late, and Starlight wouldn't be up until morning. She needed to find her at just the right time to initiate first contact. Tomorrow would be the start of it all. Tomorrow would be the first day of Starlight's downfall.
 
@@ -18,7 +18,7 @@ Chrysalis stepped out of the inn and trotted towards Sugarcube Corner. As much a
 
 Sail was her disguise; she was a light green colored unicorn with a pink mane and blue eyes. Her cutie mark was a kite, the perfect object to get Starlight's attention. Her affect, mild and unassuming. Laid-back, even. Chrysalis had created the perfectest backstory for Sail to appeal to Starlight's sensibilities and desires. They were going to be best friends by the time she was done.
 
-Sail didn't make it halfway to her destination for the pony she was going to see found her. Pinkie Pie bounded in front of her and exclaimed, "Hey! You're new to Ponyville!"
+Sail didn't make it halfway to her destination before the pony she was going to see found her. Pinkie Pie bounded in front of her and exclaimed, "Hey! You're new to Ponyville!"
 
 Sail replied, "That I am. Name’s Sail Lite. You?"
 
@@ -34,7 +34,7 @@ Pinkie thought for a moment. "Oo, Starlight likes to fly kites!"
 
 "Do you know where I might find this Starlight at this time?"
 
-"She's probably at the School of Friendship. She's the school counselor."
+"She's probably at the School of Friendship. She's the guidance counselor."
 
 "Can you point me in the right direction?"
 
@@ -66,7 +66,7 @@ Her efforts at practice had paid off. She made it past the first sentence withou
 
 "What'cha been flying lately? I mostly just fly my little ole diamond kite."
 
-It suddenly dawned on Chrysalis that she knew absolutely nothing about kites. There hadn’t been much room for them, deep within the Hive. Why hadn’t she picked something simple, like geology? *Too late now.* "I brought a diamond kite with me, too,” she bluffed, “but I’m planning on building something bigger once I get set up."
+It suddenly dawned on Chrysalis that she knew absolutely nothing about kites. There hadn’t been much room for them, deep within the Hive. Why hadn’t she picked something simple, like geology, arcane power, or world domination? *Too late now.* "I brought a diamond kite with me, too,” she bluffed, “but I’m planning on building something bigger once I get set up."
 
 "That sounds-"
 
@@ -78,19 +78,19 @@ Starlight nodded before turning to Sail. "Why don't we do lunch tomorrow to cont
 
 "Sounds good, when and where should we go?"
 
-"My lunch break at at noon, and we can go to the Hayburger. It's not too far from the school."
+"My lunch break’s at noon, and we can go to the Hayburger. It's not too far from the school."
 
 Sail nodded. "See you tomorrow."
 
 Starlight replied with a smile, "See you tomorrow!"
 
-With that, Sail left the room. First contact went reasonably well, but now there was more to do. She needed to find the library at this pathetic school. Luckily for Sail, a student found her.
+With that, Sail left the room. First contact went reasonably well, but now there was more to do. She needed to find this pathetic school’s library. Luckily for Sail, a student found her.
 
 "Hello," Ocellus said.
 
 "Hi, do you know where the library is?"
 
-Ocellus smiled. "I sure do. What's your name? Are you a new student here?"
+"I sure do!” Ocellus beamed. “What's your name? Are you a new student here?"
 
 *Of course you'd know the way, Ocellus. You always were an eager little bookbug.*
 
@@ -98,19 +98,21 @@ Sail answered as she followed Ocellus. "My name is Sail Lite. I'm trying to find
 
 "My name's Ocellus, by the way."
 
-"It's nice to meet you. You're a changeling, right?"
+*Right. She didn’t know her. She didn’t know the changeling she’d personally raised, from a hatchling, into the fine young drone before her.* "It's nice to meet you. You're a... changeling, right?"
 
 "Yes."
 
 "I don't think I've ever met a changeling. I thought they weren't so colorful."
 
+*You rebelled.*
+
 "You're thinking of what we used to be… We’ve reformed, and with it came a new look."
 
-*You rebelled.*
+*You stabbed me in the heart, little one.*
 
 Chrysalis knew the story all too well, but she couldn't think about it now or her seething rage would get out of control and blow her cover. She had to remain in control. She had to destroy Starlight.
 
-They made it to the library where Ocellus said, "I know where the books about kites are. I spend a lot of time in the library…"
+They made it to the library, where Ocellus said, "I know where the books about kites are. I spend a lot of time in the library…"
 
 "Quite the little book-” Chrysalis caught herself milliseconds before disaster- “*worm*, I see."
 
@@ -122,11 +124,11 @@ Sail began sifting through the books. "Thank you."
 
 "See you later."
 
-With that Ocellus left, while Sail made a pile of books. There were books on the different types of kites, a book on how to build a kite, and a book on the history of kites. She figured this would be good for now.
+With that, Ocellus left, while Sail made a pile of books. There were books on the different types of kites, a book on how to build a kite, and a book on the history of kites. She figured this would be good for now.
 
 She levitated the books beside her as she looked around the library for a pair of saddlebags. There were free ones for patrons at the checkout desk. Taking one, she placed the books in it and left.
 
-She started back towards the inn. There was a lot she needed to learn, and she needed to know it for tomorrow to fool Starlight Glimmer.
+She started back towards the inn. There was a lot she needed to learn, and she needed to know it all for tomorrow to fool Starlight Glimmer.
 
 ***
 
@@ -176,9 +178,9 @@ Starlight smiled back.
 
 Pinkie showed up to take their order. "Hello, what can I get you two today?"
 
-Sail questioned, "I thought you worked at the school?"
+Sail questioned, "I thought you worked at Sugarcube Corner? And at the school."
 
-"Oh, I work at a lot of places. I'm a mare of many hats… You want one?"
+"Oh, I work at a lot of places. I'm a mare of many hats… What’re you having?"
 
 Starlight giggled. "I'll have a hayburger."
 
@@ -188,35 +190,33 @@ Pinkie left to get their food.
 
 Starlight said, "I've heard you've made quick friends with Pinkie."
 
-"I don't see how you could make friends with her slowly."
+"I don't see how you could make friends with her slowly; she doesn’t do subtle introductions."
 
 Both mares laughed at her joke.
 
 "I got into kites as a young adult. You must have gotten into them earlier since it's your cutie mark. What was it like when you got it?"
 
-"It was fun. I had entered a kite building competition. We had to test our kites is various tasks and who ever's kite did the best won."
+"It was fun. I had entered a kite building competition. We had to test our kites is various tasks and whoever's kite did the best won."
 
 "Did you win?"
 
 "I sure did. My kite sailed the lightest while being the most durable. I got my cutie mark while she was in the air."
 
-"That's awesome."
+"That's awesome!"
 
 Pinkie interrupted their conversation with the food. "Here's your food, fillies!"
 
-Starlight said, "Thank you."
-
-Sail said, "Thank you."
+“Thanks,” they both replied.
 
 Pinkie left and they ate in silence. Afterward Starlight paid for their meal.
 
 Starlight asked in excitement, "You wanna go fly?"
 
-Sail nodded then followed Starlight as she led them to her favorite flight location. They talked on the way.
+Sail nodded, then followed Starlight as she led them to her favorite flight location. They talked on the way.
 
 "You like my kite?" Starlight asked as she held it in front of them for Sail to see.
 
-it was four sticks pointed in the cardinal directions with fabric as webbing connecting the sticks. The fabric was colored after Starlight's mane in quadrants.
+After all her research, Chrysalis was easily able to identify it as a simple diamond kite, with an extra—some might say *superfluous*—pair of reinforcing struts. The fabric was dyed to match Starlight's mane, in quadrants.
 
 "It's cute!"
 
@@ -238,7 +238,7 @@ Starlight blushed a little. "Thank you."
 
 They made it to the top of a small hill where Starlight lifted her kite in the air with her magic and let go. The wind caught it and she kept it under control on the string.
 
-"This is where I fly my kites. It's where I can relax and just be myself…"
+"This is where I fly my kites. Between the town, the Everfree Forest, and the big reservoir behind the dam, there are all sorts of thermals around here, perfect flying weather all year ‘round. It's where I can relax and just be myself…"
 
 "It's very serene out here."
 
@@ -256,43 +256,45 @@ Sail giggled.
 
 They spent the rest of Starlight lunch break together flying Starlight's kite.
 
-Chrysalis would have almost been having fun if she wasn't doing this with the one pony she hated more than anypony in Equestria. Almost.
+It was such a strange feeling, the sensation of the kite tugging and twisting at the line. It reminded Chrysalis of teaching her young drones to fly, tethered to her by silk ropes. Of course, changelings’ wings resembled a delta, not a diamond. When it came time for Sail to build her own kite, that would be the design she’d go with, she decided. 
+
+*But that would mean there’d have to be a next time.* Chrysalis would’ve almost been having fun, if she wasn't doing this with the one pony she hated more than anycreature else in Equestria. Almost.
 
 ***
 
-Sail Lite had integrated into Ponyville life over the three months since she started staying at the Mane-Stay Inn. She was close with Starlight, and a lot of her friends. She was close with the pink menace, who continued to be an efficient source of food when Starlight wasn't available. Starlight had became her main food source after a month and a half.
+Chrysalis had thoroughly integrated into Ponyville life, over the last three months. She was close with Starlight, and a lot of her friends. She was close with the pink menace, who continued to be an efficient source of food when Starlight wasn't available; Starlight had became her main food source after a month and a half. Really, the entire town was her pantry, and eating for one meant no single pony ever noticed the drain.
 
-Chrysalis was pacing around her room as Sail. Her hoof-built kite was hanging on the wall, replacing the Starlight-themed painting that she tore upon getting the room. She'd stolen a much fancier, much faster coffee machine. The kitchenette had been converted into a kite workshop since she had no use for pony food.
+She paced around her room as Sail; her kite hung on the wall, replacing the Starlight-themed painting that she shredded upon getting the room. She'd stolen a much fancier, much faster coffee machine, and she’d converted the kitchenette into her kite workshop, since she had no use for pony food.
 
-Chrysalis had been spending more and more time as Sail. It was practical as getting caught out of disguise would ruin her plan. And, as the time went on she hated it less and less. She even sometimes slept as Sail.
+Chrysalis had been spending more and more time as Sail, even in private. It was *practical*, as getting caught out of disguise would ruin her plan. And, as the time went on, she hated it less and less. She even sometimes slept as Sail, outside of her cocoon.
 
-Her kite, lovely hoof-crafted, was made of the finest silk–stolen from the fashion menace's shop–and dyed a shimmering, iridescent green. She'd gone with a swept-wing delta pattern for the sail, the blend of aggressive curves and trim characteristics modeled after her own wings. Perfection, like herself.
+The new coffee machine had proved itself useful for Sail, and she drained her third cup this morning. The ponies of this town woke up far too early than should be reasonable or required ever. Her favorite part was that she stole it from the teacher's lounge at the school Starlight worked at.
 
-The new coffee machine had proven very useful for Sail. The ponies of this town woke up far too early than should be reasonable or required ever. Her favorite part was that she stole it from the teacher's lounge at the school Starlight worked for.
+Her kite, lovely hoof-crafted, was made of the finest silk—stolen from the fashion menace's shop—and dyed a shimmering, iridescent green. She'd gone with a swept-wing delta pattern for the sail, the blend of aggressive curves and trim characteristics modeled after her own wings. Perfection, like herself. 
 
 Her kite workshop had been instrumental in her plan to ~~befriend~~ destroy Starlight Glimmer. She built her own kite and even made ones for Starlight and her's friends. Of course they all loved them. It was a good feeding day even if she had to endure all those hugs.
 
-Speaking of said workshop, it held a broken kite, Maud's. Last time it had flown it crashed into a tree. Sail lived up to her name and became the local kite mechanic. She needed to fix it today, Maud was supposed to fly with Sail and Starlight after a lecture Sail was helping Maud with. Sail sat down and began working on the kite. She needed to get it done, then get to Maud's lecture.
+Speaking of said workshop, it held a broken kite, Maud's. Last time it had flown, it crashed into a tree. Sail lived up to her name and became the local kite mechanic. She’d fixed the frame and sewn together a fresh sail; the fabric had spent the whole night drying, from its dye job, and she just needed to put it all back together. 
+
+Maud was supposed to fly with Sail and Starlight today, after a lecture Sail was also helping Maud with. Sail sat down to begin the final assembly. She needed to get it done, then get to Maud's lecture. She downed her third cup of coffee, and got to work.
 
 ***
 
-Sail stood off to the side of the lecture hall. She was helping Maud with a demonstration. Her part was to levitate trays containing rock samples so everypony in the audience could see them. She had completed her part and was just waiting for Maud to finish.
+Sail stood off to the side of the lecture hall. She was helping Maud with a demonstration; her part was to levitate trays containing rock samples so everycreature in the audience could see them. She had completed her part and was just waiting for Maud to finish.
 
-Maud finished the last section of her lecture.
+"Limestone is full of imperfections, inclusions, and myriad flaws, which are what turn the naturally blank slab of white calcite into an infinite array of unique formations."
 
-"Limestone is full of imperfections, inclusions, and myriad flaws, which are what turn the naturally black slab of white calcite into an infinite array of unique formations."
+Once the lecture was over, it took the audience a minute to break free from the trance Maud's monotone voice left them in.
 
-Once the lecture was over it took the audience a minute to break free from the trance Maud's monotone voice had them in.
+"Does anycreature have have questions?"
 
-"Does anypony have have questions?"
-
-Nopony raised their hoof.
+Nocreature raised their hoof.
 
 Maud trotted off stage to Sail. "How'd I do?"
 
 "Wonderful."
 
-They trotted together in silence to Starlight's office. Of all of Starlight's friends, Maud was Sail's favorite: she didn't talk much, she liked rocks, and best of all, she didn't ask questions. Sunburst was too much of a wimp for Sail's liking. And Trixie? Trixie's love for herself could've fed half the hive, but setting up would be a full-time project by itself. It was best to leave her be, for now.
+They trotted together in silence to Starlight's office. Of all of Starlight's friends, Maud was Sail's favorite: she didn't talk much, she liked rocks, and best of all, she didn't ask questions. Sunburst was too much of a wimp for Sail's liking. And Trixie? Trixie's love for herself could've fed half the hive, but setting that up would be a full-time project by itself. It was best to leave her be, for now.
 
 Starlight's office door was ajar so the pair stepped inside.
 
@@ -308,7 +310,7 @@ Starlight's office door was ajar so the pair stepped inside.
 
 Sail nodded.
 
-Starlight levitated out their kites which she was storing in her office. Sail carried her's and Maud and the trio left for their usual flying spot.
+Starlight levitated out their kites which she was storing in her office. Sail carried hers and Maud’s, and the trio left for their usual flying spot.
 
 "How'd the lecture go?"
 
@@ -330,7 +332,7 @@ Maud nodded in agreement.
 
 "Indeed."
 
-Sail really took to flying kites. She loved the peace and quiet time with friends. Chrysalis loved the meal. they each gained while ignoring what the other got from the activity.
+Sail really took to flying kites. She loved the peaceful and quiet time with friends. Chrysalis loved the meal. They each gained what they wanted, while ignoring what the other got from the activity.
 
 It'd been years since the last time she truly submerged herself in a role like this. Maybe... maybe this time she wouldn't resurface?
 
@@ -338,19 +340,13 @@ No. What was she thinking, she still had vengeance to met out.
 
 Chrysalis shook Sail's head to clear her thoughts.
 
-Starlight asked, "Sail, how'd your morning go? First time I've seen you all day."
+Starlight asked, "Sail, how'd your morning go?”
 
-"It went well. I got up and drank some coffee before fixing Maud's kite. It took some time, but she should be flying better than ever. When I got to the school you weren't in your office so I left our kites next to yours and left to help with Maud's lecture."
+"It went well. I got up and drank a little coffee before fixing Maud's kite. It took some time, but she should be flying better than ever. Then I helped Maud with her lecture and… now I’m here. How’d your go?"
 
-"glad to hear it."
+"It went well too. Twilight finally replaced the coffee machine. I still don't understand who would’ve stolen it in the first place, but it's nice to finally have coffee again in the morning,"
 
-"How did yours go?"
-
-"It went well too. Twilight finally replaced the coffee pot at the school. I don't understand who would steel a coffee machine, but it's nice to finally have coffee again in the morning,"
-
-Sail felt a ping of guilt for stealing from her friend, but Chrysalis did her best to squash it. Sail reasoned with herself that it was actually Twilight she stole from.
-
-"That's good. I hate getting up without coffee."
+Sail felt a ping of guilt for stealing from her friend, but Chrysalis did her best to squash it. She reasoned with herself that it was actually Twilight she’d stolen from. "That's good. I hate getting up without coffee."
 
 "Maud, how was your morning?"
 
@@ -360,5 +356,5 @@ Sail felt a ping of guilt for stealing from her friend, but Chrysalis did her be
 
 Maud nodded.
 
-Before their conversation could continue, they reached their destination. Each of them got their kites ready and started to fly them one after another. Starlight went first, then Maud, then Sail last.
+Eventually, they reached their destination. Each of them got their kites ready and started to fly them one after another. Starlight went first, then Maud, then Sail last.
 
