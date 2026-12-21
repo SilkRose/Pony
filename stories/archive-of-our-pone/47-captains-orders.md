@@ -2,13 +2,13 @@
 
 Pinkie Pie bounced over to Rainbow Dash holding a book in her mane. "Hey Dashie, look what Spitfire wrote about us!"
 
-Fleeting fear appeared on Rainbow's face. "What?"
+Fleeting fear flashed across Rainbow's face. "What?"
 
 "Yeah, this one says 'Spitfire' on it!"
 
-"Let's read it."
+Rainbow snatched the book and examined the cover. "No way, it does! What did she write?"
 
-Pinkie started to read aloud…
+"Let's find out!" Pinkie Pie plucked the book back from Dash's hooves and started to read aloud…
 
 > Secrets and Pies
 >
@@ -24,7 +24,7 @@ Rainbow groaned. "Why do so many ponies care about my dating life?"
 
 Rainbow sighed. "It's you, isn't it?"
 
-Pinkie shrugged, but grinned.
+Pinkie shrugged, but smiled.
 
 > "Hey Rainbow Dash, got a sec?" said Spitfire.
 >
@@ -66,25 +66,15 @@ Pinkie's clone Diane bounced into the room, Fluttershy closed behind.
 
 "Pinkie, why does everypony get shipped with you?"
 
-"Is it because she's so cute and pretty?" asked Diane, entering with Fluttershy.
+"Is it because she's so cute and pretty?" asked Diane, bouncing into the room. Fluttershy followed close behind.
 
-Diane raised her hoof. "Ooh! Ooh! I know this one!"
-
-"Yes, Diane?"
-
-"Because she's so cute and pretty!"
-
-Pinkie shrugged. "Because I'm cute and pretty?"
-
-Diane agreed with Pinkie. "You sure are!"
+"You bet!" Pinkie winked.
 
 Fluttershy blushed. "We heard you were reading romance…"
 
-Rainbow said, "Let's get this over with, keep reading."
+Rainbow said, "Let's get this over with. Keep reading."
 
-[TODO reconcile the order of events above]
-
-> "Sorry ma'am, but that's a ridiculous claim."
+> "Sorry, ma'am, but that's a ridiculous claim."
 
 "You tell her, me!"
 
@@ -106,47 +96,39 @@ Rainbow said, "Let's get this over with, keep reading."
 >
 > "Listen, it all makes sense! You developed a crush on your best friend, then you made a secret vow that you would only ever kiss her!"
 >
-> "That literally makes no sense…"
+> "That literally makes no sense!"
 >
 > "Why else would you hate pies? You can't hate every single type of pie! You've literally eaten in front me of other pastries made from the same ingredients as a pie. They taste the same!"
 >
-> "Have you ever considered it's something else about pies I don't like?"
+> "Have you ever considered that there's something else about pies I don't like?"
 >
-> "I know I'm right. Now that we've settled that matter, I have an assignment for you…"
+> "I know I'm right. Now that we've settled that matter, I have an assignment for you."
 >
-> "Debatable, but what is it?"
+> "Settled. Sure." She sighed. "What's the assignment?"
 >
 > "I am ordering you to go ask out Pinkie Pie, and kiss her."
 >
-> "Really?"
+> "What?! Really?"
 >
 > "Yes. You will do this or be kicked out of the Wonderbolts."
 >
-> "What about Pinkie? What if she says no and doesn't want to kiss?"
+> Rainbow Dash gawked. "B-but, what about Pinkie? What if she says no and doesn't want to kiss?"
 >
-> "Oh, she'll want to, I know it."
+> "Oh, she'll want to. I know she will."
 >
-> "Whatever, bye…"
->
-> Rainbow left to go find Pinkie and complete her assignment.
+> After trying and failing to form a reply, Rainbow opened the door and ran away.
 
-[…]
-
-"There's no way that Spitfire actually wrote this about me," said Rainbow. "She'd never do something like that!"
-
-[…]
-
-Rainbow asked, "She's not expected me to do this in real life is she?"
+"Hey, I don't run away!" said Rainbow Dash. "There's no way that Spitfire actually wrote this about me. She'd never do something like that! She wouldn't expect me to do this in real life, would she?"
 
 Pinkie shrugged. "I'd have to ask Twilight if it's okay if we kiss."
 
-"Rarity would kill me…"
+"Yeah, that's not happening. Rarity would kill me."
 
 Diane said, "Oh, you can kiss me! I've already kissed two of Pinkie's friends."
 
-Fluttershy stayed silent as she hid her blush with her mane.
+Fluttershy hid behind her mane.
 
-"Keep reading, there's no way she's expecting me to do this in real life."
+"Keep reading, Pinkie. There's no way that Spitfire actually expects me to do this in real life."
 
 > Rainbow flew to Sugarcube Corner, where she knew Pinkie would likely be.
 >
@@ -154,37 +136,108 @@ Fluttershy stayed silent as she hid her blush with her mane.
 >
 > "Pinkie, I know this is going to sound weird, but Spitfire ordered me to ask you out and kiss you."
 >
-> "Oh, wow, couldn't think of anything better to ask me out…"
+> "Couldn't think of a better way to ask me out?" Pinkie stuck out her tongue.
 >
 > "No, I'm serious. Will you go out with me?"
 >
 > Pinkie's face lit up with excitement. "I would love to!"
 >
-> "Can we just kiss now…"
+> "Can we kiss now?"
 >
+> The pair leaned forward until
+
+They heard a knock at the door.
+
+"I'll get it," said Pinkie. "Hi Derpy! What are you doing here?"
+
+"Special delivery for Rainbow Dash!"
+
+Pinkie took an envelope.
+
+"Have a great day!" said Derpy.
+
+"You too!" Pinkie shut the door and flipped the envelope over in her hooves. "It says it's from Spitfire."
+
+Rainbow's face reached the wall at a velocity that nine out of ten doctors recommend against. "Not another one!"
+
+"Here, I'll let you read it."
+
+After another sigh and another groan, Rainbow started reading to herself.
+
+"Well?" asked Rarity.
+
+Rainbow looked up. "Well what?"
+
+"Aren't you gonna tell us what it says?" 
+
+"Not if it has some super secret orders!" said Pinkie.
+
+"It doesn't. In fact, I think it explains a lot. I'll read it for you right now."
+
+> Department of the Equestrian Forces
+> Wonderbolts Personnel Command
+> 
+> From: Cpt. Spitfire
+> To: All Wonderbolts Personnel
+> 
+> Subj: Inappropriate Forged Documents
+> 
+> Please be aware of a recent forgery attempt. Somepony has illicitly distributed a document bearing my name containing highly inappropriate contents of a personal nature regarding certain members of our team. The contents are in no way reflective of an appropriate professional relationship. 
+> 
+> If you have any knowledge about the ponies responsible for distributing this document, please immediately report any information directly to Cpt. Spitfire. If you find the document, please return it to Cpt. Spitfire ASAP.
+> 
+> CPT. SPITFIRE
+> By direction
+
+"See?" said Rainbow Dash, smug. "I *told* you it was fake."
+
+"The lady doth protest too much, methinks." Rarity grinned mischievously. 
+
+Rainbow raised an eyebrow. "What's that supposed to mean?" 
+
+"Think about it, darling. How exactly did she know about the contents of this so-called forged document's contents? And what exactly did she mean by asking you to *return* it?"
+
+"Huh? What are you--" Rainbow froze. "Oh no. No way. You can't seriously be trying to say that--"
+
+"But I am!" Rarity punctuated her proclamation with a flourish. "I believe that our dastardly suspect's crime was not forgery, but theft!"
+
+"What, do you think someone stole this from Spitfire's diary and just randomly decided to give it to us?" Rainbow scoffed. "Come on. That's obviously not true."
+
+"I'm just saying, darling. Look at the paper it's written on. Don't those frayed edges look like they were ripped from a diary?"
+
+"We are not debating this! It's fake. End of story."
+
+"Whatever you say, love." Rarity took a long sip of her tea. "Pinkie, dear? I don't believe you finished reading the obviously forged and very definitely not real story."
+
+Rainbow Dash sighed as Pinkie Pie picked up where she had left off.
+
 > The pair leaned forward until their lips met. Pinkie wrapped her hooves around Dash and squeezed tight. Rainbow kissed harder as she realized how much she liked it.
 >
 > This was it, the first pie Rainbow liked, no… loved.
->
-> They separated with blushes covering both of their faces.
+
+Rainbow rolled her eyes.
+
+> They separated, blushes covering both of their faces.
 >
 > Pinkie smiled. "That was fun!"
 >
 > Rainbow smiled back. "Actually, I did really like it."
 >
 > And thus, Spitfire was proven right as she always was.
->
-> Now, Rainbow Dash, you know what to do.
 
-"She can't be serious. I can't kiss Pinkie!"
+The hoofwriting changed for the final line:
 
-Rarity sped over to the conversation in a blur. "Did somepony say kissing?"
+> Now, Rainbow Dash, you know what to do!
+
+"She can't be serious. I am *not* kissing Pinkie Pie!"
+
+A white blur brought Rarity into the conversation. "Did somepony say kissing?"
 
 Rainbow rubbed her face with both hooves. "I think Spitfire is trying to get me to kiss Pinkie. I'd obviously never do that to you, Rarity."
 
 "Ooh. I don't know, darling." A grin crept up Rarity's face. "I might not mind watching that."
 
-"What?! Come on!"
+"You what?! Come on!"
 
 Rarity's grin grew.
 
@@ -192,71 +245,77 @@ Rarity's grin grew.
 
 Rarity's grin grew even more.
 
-"You know, I've always wondered what it looks like when somepony kisses me."
+Pinkie put a hoof to her chin. "You know, I've always wondered what it looks like when somepony kisses me."
 
 "Not you too, Pinkie!"
 
-Diane stood up and walked towards Dash.
+Diane approached Dash.
 
 "You, uh..." Rainbow looked at Rarity. "You sure you're okay with this?"
 
 Rarity's grin rivaled Pinkie's as she nodded.
 
-"I can't believe I'm about to do this…" Rainbow sighed, defeated. "Okay, let's just get this over with-- mmmPH!"
+"I can't believe I'm about to do this…" Rainbow sighed, defeated. "Okay, let's just get this over with."
 
-Diane grabbed Rainbow's face and [TODO]
+Diane leaned forward until their lips met. She wrapped her hooves around Dash and squeezed tight. Rainbow kissed harder as she realized how much she liked it.
 
-The pair leaned forward until their lips met. Diane wrapped her hooves around Dash and squeezed tight. Rainbow kissed harder as she realized how much she liked it.
+Rarity watched hungrily.
 
-This was it, the first pie Rainbow liked, no… loved.
+Ten seconds later, the two separated, gasping for breath. Blushes covered both of their faces.
 
-They separated with blushes covering both of their faces.
+"Sooooo?" asked Pinkie Pie. "Did you liiiike it?"
 
-Diane smiled. "That was fun!"
+Diane smiled. "Yuh-huh! That was fun!"
 
-Rainbow smiled back. "Actually, I did really like it."
+Dazed, Rainbow Dash gave a weak nod. "Yea--" Suddenly, her eyes shot wide open and she frantically shook her head. "I mean, of course not! It definitely didn't feel really good!"
 
-And thus, Spitfire was proven right as she always was.
+"I don't think you're convincing anyone with that performance, darling. Not even yourself."
 
-Pinkie blushed. "Wow, that was so cute!"
+Rainbow grumbled something.
 
-Rarity blushed slightly, "Well, now I want to try…"
+"And thus, Spitfire was proven right as she always was," said Rarity. "Dashie, now you've gone and made me curious. Mind if I have a taste?"
 
-Rainbow smirked. "I'd watch that."
+"A taste of-- You mean-- You and Diane are gonna-- *what?*"
 
-Diane nodded in agreement and Rarity stepped forward.
+"It's only fair, love."
 
-Rarity leaned in and kissed Diane, who kissed back as the blushes on their faces grew.
+"Ugh! Fine, I guess. But I don't have to look." Rainbow covered her eyes with her wings.
 
-After the kiss, Rarity said, "That was really good. Twilight is a lucky mare."
+Rarity sauntered up to Diane. "Mind giving me the same treat you gave my marefriend?"
 
-Fluttershy interrupted, "If everypony is kissing Diane, I guess I should too."
+She obliged.
 
-Diane smiled. "Oh, that's a good idea." She went and sat down next to Fluttershy and leaned in.
+Audibly contented, Rarity closed her eyes. Rainbow Dash didn't, her eyes easily visible through a gap between her feathers.
 
-The pair kissed more passionately than any of the others. They held it for the longest as well.
+After twelve seconds, Rarity broke for air. "Delectable! Twilight is one lucky mare." She gave Rainbow Dash a sidelong glance. "I take it that you didn't so much as peek?"
 
-"You go Fluttershy!" Pinkie cheered her friend on.
+"O-of course not." No trace of blue remained on Rainbow Dash's face.
 
-"I think that's the cutest thing I've ever seen," Rarity said.
+"Well, um, if everypony is kissing Diane, then I guess I should too," said Fluttershy.
 
-After the kiss was over, Pinkie made a realization that made her frown.
+"Good idea, Flutters!" Diane hopped over to Fluttershy and leaned in.
 
-Rarity noticed and asked, "What's wrong darling?"
+When they finally separated, a stopwatch beeped. "Woohoo, fifteen seconds! New record!" said Pinkie. "You go, Fluttershy!" 
 
-Pinkie explained, "Well, all my friends have got to kiss me. I can't kiss me and experience all the fun you girls are having…"
+Fluttershy mumbled something incoherent.
 
-Diane commented, "Well, why don't you just kiss me?"
+Rarity noticed Pinkie frown. "What's wrong, darling?"
 
-Pinkie asked, "You'd want to kiss me?"
+"Well, all my friends got to kiss me. But how am I supposed to kiss me and experience all the fun you girls are having?"
 
-Diane nodded. "You should probably ask Twilight first to make sure she's okay with it."
+"You know you have a clone, right?" Rainbow Dash said. A second later, she slapped a hoof over her mouth.
 
-Twilight trotted into the room as if on cue. "What's going on in here? I heard my name."
+"Great idea, Dashie! Diane, how about it?"
 
-Pinkie excitedly explained all the cute shenanigans they had gotten up to and asked her if she could kiss her clone.
+"I'd love to! But you should probably ask Twilight first, to make sure she's okay with it."
 
-Twilight blushed. "I'm fine with that, but can I kiss you both first for science? i want to compare and see if it's truly the same."
+On cue, Twilight trotted into the room. "What's going on in here? I heard my name."
+
+As Pinkie explained the events of the past five minutes, Twilight's cheeks reddened and her eyes gradually expanded to the size of dinner plates. "Wait, really? You all actually…"
+
+They all nodded, with the notable exception of Rainbow Dash whose head was buried under several pillows.
+
+Twilight shifted on her hooves. "I'm fine with that, but can I kiss you both first?" She paused. "For science, obviously. I want to compare and see if it's truly the same."
 
 Both Pinkies nodded.
 
@@ -277,69 +336,3 @@ Diane said, "Not as good as Fluttershy."
 Applejack trotted into the room. "Why is everypony blushing? What's going on in here?"
 
 Diane said, "Hey, Applejack, come kiss me!"
-
-
-[…]
-
-They heard a knock at the door.
-
-[char1] walked over and opened it.[TODO rephrase?] "Oh, hi Derpy. What are you doing here?"
-
-"Special delivery for Rainbow Dash!"
-
-As Twilight took an envelope, Derpy said, "Have a great day!"
-
-"You too!" Twilight flipped the envelope over in her hooves. "It says it's from Spitfire."
-
-Rainbow's face met the wall. "Not another one!"
-
-"I'll let you read it."
-
-The letter landed on Rainbow's mane. After another sigh and another groan, she started reading to herself.
-
-"Well?" asked Rarity.
-
-Rainbow looked up. "Well what?"
-
-"Aren't you gonna tell us what it says?" 
-
-"Not if it has some super secret orders!" said Pinkie.
-
-"It doesn't. I'll read it for you."
-
-> Department of [something]
-> Wonderbolts Personnel Command
-> 
-> From: Cpt. Spitfire
-> To: All Wonderbolts Personnel
-> 
-> Subj: Inappropriate Forged Documents
-> 
-> Please be aware that there have been multiple forgery attempts recently. Somepony has illicitly distributed documents bearing my name containing highly inappropriate contents of a personal nature regarding certain members of our team. The contents are in no way reflective of an appropriate professional relationship. If you receive any of these documents, please return them to Cpt. Spitfire ASAP.
-> 
-> CPT. SPITFIRE
-> By direction
-
-Scrawled in messy hoofwriting at the bottom is:[TODO rephrase]
-
-> If you have any knowledge about the ponies responsible for distributing these documents, please immediately report any information directly to Cpt. Spitfire.
-
-"Aha! See?" Rainbow smiled. "I *told* you it was fake."
-
-"The lady doth protest too much, methinks." Rarity grinned mischievously. 
-
-"What's that supposed to mean?" Rainbow folded her hooves.
-
-"Think about it, darling. What exactly did she mean by asking you to *return* these so-called forged documents?"
-
-"Huh? What are you--" Rainbow froze. "Oh no. No way. You can't seriously be trying to say that--"
-
-"I believe that our dastardly suspect's crime was not forgery, but theft!"
-
-"What, do you think someone stole this from Spitfire's diary and just randomly decided to give it to us?" Rainbow scoffed. "Come on. That's obviously not true."
-
-"I'm just saying, darling. Look at the paper it's written on. Don't those frayed edges look like they were ripped from a diary?"
-
-"We are not debating this! It's fake. End of story."
-
-"Whatever you say, dear." Rarity took a long sip of her tea.
