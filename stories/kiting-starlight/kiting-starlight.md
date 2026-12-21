@@ -276,3 +276,89 @@ Speaking of said workshop, it held a broken kite, Maud's. Last time it had flown
 
 ***
 
+Sail stood off to the side of the lecture hall. She was helping Maud with a demonstration. Her part was to levitate trays containing rock samples so everypony in the audience could see them. She had completed her part and was just waiting for Maud to finish.
+
+Maud finished the last section of her lecture.
+
+"Limestone is full of imperfections, inclusions, and myriad flaws, which are what turn the naturally black slab of white calcite into an infinite array of unique formations."
+
+Once the lecture was over it took the audience a minute to break free from the trance Maud's monotone voice had them in.
+
+"Does anypony have have questions?"
+
+Nopony raised their hoof.
+
+Maud trotted off stage to Sail. "How'd I do?"
+
+"Wonderful."
+
+They trotted together in silence to Starlight's office. Of all of Starlight's friends, Maud was Sail's favorite: she didn't talk much, she liked rocks, and best of all, she didn't ask questions. Sunburst was too much of a wimp for Sail's liking. And Trixie? Trixie's love for herself could've fed half the hive, but setting up would be a full-time project by itself. It was best to leave her be, for now.
+
+Starlight's office door was ajar so the pair stepped inside.
+
+"Hello, girls," Starlight said.
+
+"Hi," Maud greeted.
+
+"Hey," Sail said.
+
+"You two ready to go fly kites?"
+
+"Yes."
+
+Sail nodded.
+
+Starlight levitated out their kites which she was storing in her office. Sail carried her's and Maud and the trio left for their usual flying spot.
+
+"How'd the lecture go?"
+
+"Sail said it was wonderful."
+
+"And none of the students fell asleep this time!"
+
+"That's great."
+
+This trek would be a lot more talkative, but Chrysalis didn't mind that much. She'd become accustomed to being Sail at this point. Sail found herself enjoying her talks with Starlight. The two were growing closer and closer each day.
+
+"Thank you for fixing my kite, Sail."
+
+"You're welcome!"
+
+"I'm excited. It's been so long since we were all able to fly at the same time!"
+
+Maud nodded in agreement.
+
+"Indeed."
+
+Sail really took to flying kites. She loved the peace and quiet time with friends. Chrysalis loved the meal. they each gained while ignoring what the other got from the activity.
+
+It'd been years since the last time she truly submerged herself in a role like this. Maybe... maybe this time she wouldn't resurface?
+
+No. What was she thinking, she still had vengeance to met out.
+
+Chrysalis shook Sail's head to clear her thoughts.
+
+Starlight asked, "Sail, how'd your morning go? First time I've seen you all day."
+
+"It went well. I got up and drank some coffee before fixing Maud's kite. It took some time, but she should be flying better than ever. When I got to the school you weren't in your office so I left our kites next to yours and left to help with Maud's lecture."
+
+"glad to hear it."
+
+"How did yours go?"
+
+"It went well too. Twilight finally replaced the coffee pot at the school. I don't understand who would steel a coffee machine, but it's nice to finally have coffee again in the morning,"
+
+Sail felt a ping of guilt for stealing from her friend, but Chrysalis did her best to squash it. Sail reasoned with herself that it was actually Twilight she stole from.
+
+"That's good. I hate getting up without coffee."
+
+"Maud, how was your morning?"
+
+"Good. Pinkie Pie surprised me with a party for my eighty-fourth day living in Ponyville."
+
+"Pinkie sure does love to throw parties for very specific occasions."
+
+Maud nodded.
+
+Before their conversation could continue, they reached their destination. Each of them got their kites ready and started to fly them one after another. Starlight went first, then Maud, then Sail last.
+
