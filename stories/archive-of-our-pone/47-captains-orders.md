@@ -191,7 +191,7 @@ Rainbow looked up. "Well what?"
 
 Rainbow raised an eyebrow. "And what's that supposed to mean, Rarity?" 
 
-"Think about it, darling. How exactly does she know about the contents of this so-called forged document's contents? And what exactly did she mean by asking you to *return* it?"
+"Think about it, darling. How exactly does she know about the contents of this so-called forged document? And what exactly did she mean by asking you to *return* it?"
 
 "Huh? What are you—" Rainbow froze. "Oh no. No way. You can't seriously be trying to say that—"
 
