@@ -160,7 +160,7 @@ Rainbow's face reached the wall at a velocity that nine out of ten doctors recom
 
 After another sigh and another groan, Rainbow started reading to herself.
 
-"Well?" asked Rarity.
+"Well?" asked Diane.
 
 Rainbow looked up. "Well what?"
 
@@ -168,7 +168,7 @@ Rainbow looked up. "Well what?"
 
 "Not if it has some super secret orders!" said Pinkie.
 
-"It doesn't. In fact, I think it explains a lot. I'll read it for you right now."
+"It doesn't. Actually, it explains a lot. I'll read it for you right now."
 
 > Department of the Equestrian Forces  
 > Wonderbolts Personnel Command
@@ -187,13 +187,13 @@ Rainbow looked up. "Well what?"
 
 "See?" said Rainbow Dash, smug. "I *told* you it was fake."
 
-"The lady doth protest too much, methinks." Rarity grinned mischievously. 
+"The lady doth protest too much, methinks," announced a pony entering the room. 
 
-Rainbow raised an eyebrow. "What's that supposed to mean?" 
+Rainbow raised an eyebrow. "And what's that supposed to mean, Rarity?" 
 
-"Think about it, darling. How exactly did she know about the contents of this so-called forged document's contents? And what exactly did she mean by asking you to *return* it?"
+"Think about it, darling. How exactly does she know about the contents of this so-called forged document's contents? And what exactly did she mean by asking you to *return* it?"
 
-"Huh? What are you--" Rainbow froze. "Oh no. No way. You can't seriously be trying to say that--"
+"Huh? What are you—" Rainbow froze. "Oh no. No way. You can't seriously be trying to say that—"
 
 "But I am!" Rarity punctuated her proclamation with a flourish. "I believe that our dastardly suspect's crime was not forgery, but theft!"
 
@@ -203,7 +203,7 @@ Rainbow raised an eyebrow. "What's that supposed to mean?"
 
 "We are not debating this! It's fake. End of story."
 
-"Whatever you say, love." Rarity took a long sip of her tea. "Pinkie, dear? I don't believe you finished reading the obviously forged and very definitely not real story."
+"Whatever you say, love." Rarity took a long sip of her tea. "Pinkie, dear? I don't believe you finished reading that obviously forged and very definitely not real story."
 
 Rainbow Dash sighed as Pinkie Pie picked up where she had left off.
 
@@ -225,13 +225,9 @@ The hoofwriting changed for the final line:
 
 > Now, Rainbow Dash, you know what to do!
 
-"She can't be serious. I am *not* kissing Pinkie Pie!"
+"She can't be serious." Rainbow rubbed her face with both hooves. "I am *not* kissing any Pinkie Pie! I'd obviously never do that to you, Rarity."
 
-A white blur brought Rarity into the conversation. "Did somepony say kissing?"
-
-Rainbow rubbed her face with both hooves. "I think Spitfire is trying to get me to kiss Pinkie. I'd obviously never do that to you, Rarity."
-
-"Ooh. I don't know, darling." A grin crept up Rarity's face. "I might not mind watching that."
+"Ooh. I don't know, darling." A grin crept up Rarity's face. "In fact, I might not mind watching."
 
 "You what?! Come on!"
 
@@ -263,15 +259,15 @@ Ten seconds later, the two separated, gasping for breath. Blushes covered both o
 
 Diane smiled. "Yuh-huh! That was fun!"
 
-Dazed, Rainbow Dash gave a weak nod. "Yea--" Suddenly, her eyes shot wide open and she frantically shook her head. "I mean, of course not! It definitely didn't feel really good!"
+Dazed, Rainbow Dash gave a weak nod. "Yea—" Suddenly, her eyes shot wide open and she frantically shook her head. "I mean, of course not! It definitely didn't feel really good!"
 
 "I don't think you're convincing anyone with that performance, darling. Not even yourself."
 
 Rainbow grumbled something.
 
-"And thus, Spitfire was proven right as she always was," said Rarity. "Dashie, now you've gone and made me curious. Mind if I have a taste?"
+"Dashie, now you've gone and made me curious," said Rarity with a sly smile. "Mind if I have a taste?"
 
-"A taste of-- You mean-- You and Diane are gonna-- *what?*"
+"A taste of— You mean— You and Diane are gonna— *what?*"
 
 "It's only fair, love."
 
@@ -281,7 +277,7 @@ Rarity sauntered up to Diane. "Mind giving me the same treat you gave my marefri
 
 She obliged.
 
-Audibly contented, Rarity closed her eyes. Rainbow Dash didn't, her eyes easily visible through a gap between her feathers.
+Rarity closed her eyes, audibly contented. Rainbow Dash didn't, her eyes easily visible through a gap between her feathers.
 
 After twelve seconds, Rarity broke for air. "Delectable! Twilight is one lucky mare." She gave Rainbow Dash a sidelong glance. "I take it that you didn't so much as peek?"
 
@@ -295,7 +291,7 @@ When they finally separated, a stopwatch beeped. "Woohoo, fifteen seconds! New r
 
 Fluttershy mumbled something incoherent.
 
-Rarity noticed Pinkie frown. "What's wrong, darling?"
+Rarity noticed Pinkie frown. "Pinkie, dear? What's wrong?"
 
 "Well, all my friends got to kiss me. But how am I supposed to kiss me and experience all the fun you girls are having?"
 
@@ -309,13 +305,13 @@ On cue, Twilight trotted into the room. "What's going on in here? I heard my nam
 
 As Pinkie explained the events of the past five minutes, Twilight's cheeks reddened and her eyes gradually expanded to the size of dinner plates. "Wait, really? You all actually…"
 
-They all nodded, with the notable exception of Rainbow Dash whose head was buried under several pillows.
+They all nodded, with one notable exception. Rainbow Dash had buried her head under several pillows.
 
-Twilight shifted on her hooves. "I'm fine with that, but can I kiss you both first?" She paused. "For science, obviously. I want to compare and see if it's truly the same."
+"I'm fine with that, but can I kiss you both first?" Twilight paused. "Er. For science, of course. I want to compare and see if it's truly the same."
 
 Both Pinkies nodded.
 
-Twilight got out her notes and started going back and forth kissing each Pinkie one at a time. She wrote detailed notes about each. "Okay, from my extensive research, I can conclude their kisses are nearly identical."
+Twilight kissed one Pinkie at a time. Her quill scratched furiously on a desk. "Alright. My initial observations have found no difference between their kisses."
 
 Everypony cheered.
 
@@ -329,6 +325,6 @@ Pinkie said, "Not as good as Twilight."
 
 Diane said, "Not as good as Fluttershy."
 
-Applejack trotted into the room. "Why is everypony blushing? What's going on in here?"
+Applejack trotted into the room. "Why in the hay is everypony blushing? What's goin' on in here?"
 
 Diane said, "Hey, Applejack, come kiss me!"
