@@ -175,12 +175,16 @@ Rainbow looked up. "Well what?"
 "It doesn't. In fact, I think it explains a lot. I'll read it for you right now."
 
 > Department of the Equestrian Forces
+> 
 > Wonderbolts Personnel Command
 > 
+> 
 > From: Cpt. Spitfire
+> 
 > To: All Wonderbolts Personnel
 > 
 > Subj: Inappropriate Forged Documents
+> 
 > 
 > Please be aware of a recent forgery attempt. Somepony has illicitly distributed a document bearing my name containing highly inappropriate contents of a personal nature regarding certain members of our team. The contents are in no way reflective of an appropriate professional relationship. 
 > 
