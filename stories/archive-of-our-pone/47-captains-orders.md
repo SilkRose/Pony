@@ -182,7 +182,7 @@ Rainbow looked up. "Well what?"
 > 
 > If you have any knowledge about the ponies responsible for distributing this document, please immediately report any information directly to Cpt. Spitfire. If you find the document, please return it to Cpt. Spitfire ASAP.
 > 
-> CPT. SPITFIRE
+> CPT. SPITFIRE  
 > By direction
 
 "See?" said Rainbow Dash, smug. "I *told* you it was fake."
