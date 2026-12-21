@@ -342,7 +342,7 @@ Chrysalis shook Sail's head to clear her thoughts.
 
 Starlight asked, "Sail, how'd your morning go?”
 
-"It went well. I got up and drank a little coffee before fixing Maud's kite. It took some time, but she should be flying better than ever. Then I helped Maud with her lecture and… now I’m here. How’d your go?"
+"It went well. I got up and drank a little coffee before fixing Maud's kite. It took some time, but she should be flying better than ever. Then I helped Maud with her lecture and… now I’m here. How’d yours go?"
 
 "It went well too. Twilight finally replaced the coffee machine. I still don't understand who would’ve stolen it in the first place, but it's nice to finally have coffee again in the morning,"
 
@@ -357,4 +357,14 @@ Sail felt a ping of guilt for stealing from her friend, but Chrysalis did her be
 Maud nodded.
 
 Eventually, they reached their destination. Each of them got their kites ready and started to fly them one after another. Starlight went first, then Maud, then Sail last.
+
+Starlight puts her kite in the air and holds on to the string. Her kite is the same simple diamond kite that she had when Sail met her. It had had a few parts replaced by Sail from a couple of the times Starlight let Sail fly it in inclement weather. However, Starlight flew it like it was her special talent. They'd even joked on several occasions that Starlight's cutie mark was actually just a kite.
+
+Maud lifted her kite into the air like a crane. It raised up slow and steady. Her kite even had a name, the Fool's Gold. It was a box kite, and Sail had rebuilt it to resemble the the cubic crystal structure of pyrite. The lustrous golden dye—again, stolen from the fashion menace's shop—glittered in the sun as the kite danced in the wind. She flew it like a brick, and Sail figured she wouldn't have it any other way.
+
+Sail raised her kite and let go. It flew in the wind as a representation of the wings she didn't have anymore. As the kite got farther and farther away, she felt as though herself and Chrysalis were falling apart. Two halves being pulled a part. One dead set on the destruction and ruination of a life, while the other embracing newfound friendship and connections.
+
+She'd done her best to hide the rift forming inside her, but somepony did notice. Starlight wordlessly put her hoof around Sail and held her as they flew kites together. Sail managed to recover and smiled at Starlight, who smiled back.
+
+After spending the entire afternoon flying their kites, the trio decide to break for dinner. Maud has a prior engagement with Mudbriar, leaving just Sail and Starlight.
 
