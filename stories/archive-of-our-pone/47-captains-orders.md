@@ -154,7 +154,7 @@ Pinkie took an envelope.
 
 "You too!" Pinkie shut the door and flipped the envelope over in her hooves. "It says it's from Spitfire."
 
-Rainbow's face reached the wall at a velocity that nine out of ten doctors recommend against. "Not another one!"
+"Not another one!" Rainbow's face reached the wall at a velocity that nine out of ten doctors recommend against.
 
 "Here, I'll let you read it."
 
