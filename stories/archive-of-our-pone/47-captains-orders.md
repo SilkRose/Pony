@@ -94,7 +94,7 @@ Rainbow said, "Let's get this over with. Keep reading."
 >
 > "That literally makes no sense!"
 >
-> "Why else would you hate pies? You can't hate every single type of pie! You've literally eaten in front me of other pastries made from the same ingredients as a pie. They taste the same!"
+> "Why else would you hate pies? You can't hate every single type of pie! You've literally eaten other pastries made from the same ingredients as a pie. Right in front of me! They taste the same!"
 >
 > "Have you ever considered that there's something else about pies I don't like?"
 >
