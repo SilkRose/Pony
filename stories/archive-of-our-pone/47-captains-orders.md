@@ -60,8 +60,6 @@ Pinkie shrugged, but smiled.
 >
 > "You have a secret crush on your friend Pinkie Pie!"
 
-Pinkie's clone Diane bounced into the room, Fluttershy closed behind.
-
 "Pinkie, why does everypony get shipped with you?"
 
 "Is it because she's so cute and pretty?" asked Diane, bouncing into the room. Fluttershy followed close behind.
