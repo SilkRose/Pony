@@ -60,7 +60,7 @@ Pinkie shrugged, but smiled.
 >
 > "You have a secret crush on your friend Pinkie Pie!"
 
-"Pinkie, why does everypony get shipped with you?"
+"Pinkie, why does everypony write stories where we're in love with you?"
 
 "Is it because she's so cute and pretty?" asked Diane, bouncing into the room. Fluttershy followed close behind.
 
@@ -243,7 +243,7 @@ Pinkie put a hoof to her chin. "You know, I've always wondered what it looks lik
 
 Diane approached Dash.
 
-"You, uh..." Rainbow looked at Rarity. "You sure you're okay with this?"
+"You, uh…" Rainbow looked at Rarity. "You sure you're okay with this?"
 
 Rarity's grin rivaled Pinkie's as she nodded.
 
