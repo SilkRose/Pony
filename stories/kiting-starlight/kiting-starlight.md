@@ -558,3 +558,73 @@ As tears escaped her eyes, Sail left the castle heading for the Everfree Forest.
 
 ***
 
+Starlight woke up alone. She looked around the room trying to find Sail. Nopony was there, but she did notice Sail's kite and a note laying on it. She lifted the note with her magic and read it.
+
+> Dear Starlight,
+> 
+> I'm sorry but we can't be together. I'm not who you think I am. I love you more than anything in this world, but I can't put you through the heartache of finding out who I am.
+> 
+> Love,  
+> Sail Lite
+
+Starlight bolted to Sail's room where she found it empty. Next she went outside and saw hoofprints in the snow. She followed them before the falling snow covered them up.
+
+She runs as fast as she can through the snow. Heart pounded as they lead her to the Everfree Forest. Without hesitation, she entered. The tracks become harder to follow with the forest treetop roof.
+
+Catching a glimpse of Sail, she pushed herself harder. A manticore swiped at her, but she blasted it with magic without breaking stride. Going down a short hill, the ground gets softer. She galloped across a cragodile as she catches another sight of Sail.
+
+"Chrysalis! Get back here!"
+
+Starlight had known. She'd known for months, but she didn't care. She loved Sail, and wanted to give Chrysalis another chance, like she was given.
+
+She makes it to a clearing where Sail is huddled up next to one of six destroyed tree stumps.
+
+"Chrysalis, I just want to talk!"
+
+Sail transformed into a deer and bolted into the thicket. Starlight teleported in front of her and tried to grab her but failed. With Chrysalis about to get away, Starlight spawns a portal in front of her. Chrysalis ran right into it and it brought her right in front of Starlight.
+
+"Chrysalis! Please!"
+
+Chrysalis transformed into a falcon and took to the air. She flew fast trying to put distance between them. Starlight levitated herself and keeps up with her effortlessly.
+
+"Chrysalis! I love you!"
+
+Finally she got through to her as Chrysalis flew down into a gully, the one where the Tree of Harmony lived. She landed in front of the tree and transformed back into her natural self.
+
+Starlight landed behind her and stepped forward. "Chrysalis…"
+
+Chrysalis turned to face Starlight. "Starlight…"
+
+"I'm sorry."
+
+"Why would you be the one apologizing?"
+
+"Because I failed you."
+
+"No… I'm the failure here. I wanted to ruin your life and replace you forever… Instead I fell in love with you."
+
+"I know it was you for a few months now… I was hoping you would come around to friendship and love. I should have said something sooner. I should have offered my hoof to *you* and not just Sail."
+
+"Why does it even matter now… You fell in love with Sail, not me!"
+
+"Yes, I did fall in love with Sail, but that doesn't mean I wouldn't want you to be you."
+
+"How do I know your not just saying this so I'll come back and pretend to be your marefriend again?"
+
+"I'm willing to give this a shot. You can be you. If you were able to make me fall in love with Sail, why would I be able to fall in love with you?"
+
+"How can you say that? You don't know the real me. Sail was just a pony I made up to fool you."
+
+"I can't promise it will work out, but I can promise we can try. You don't have to be Sail, but can you really say you didn't like everything you did as her?"
+
+"I… did really like flying kites with you. And repairing kites had become a nice little hobby."
+
+"See."
+
+Chrysalis started to cry. Starlight stepped forward and hugged her. She hugged back.
+
+After the hug was over they stared into each other's eyes. Slowly they leaned in until their lips met. Chrysalis cried more as a blush captured her face. Starlight blushed too as she squeezed her.
+
+After the kiss was over, Starlight said, "I love you."
+
+Chrysalis wiped her tears away. "I love you too."
