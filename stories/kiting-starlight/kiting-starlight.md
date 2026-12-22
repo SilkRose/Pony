@@ -336,7 +336,7 @@ Sail really took to flying kites. She loved the peaceful and quiet time with fri
 
 It'd been years since the last time she truly submerged herself in a role like this. Maybe... maybe this time she wouldn't resurface?
 
-No. What was she thinking, she still had vengeance to met out.
+No. What was she thinking, she still had vengeance to deliver.
 
 Chrysalis shook Sail's head to clear her thoughts.
 
