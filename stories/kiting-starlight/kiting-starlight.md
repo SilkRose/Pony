@@ -438,3 +438,55 @@ They ate the rest of dinner smiling like school-fillies at each other.
 
 ***
 
+Sail and Starlight were flying kites together on the first day of winter break. They'd spent the last few months getting closing. They were practically dating, but neither had made the first move yet.
+
+The chilly wind blew as they were dressed in their winter clothes. Their kite flying sessions had dwindled in the cold, but they kept going at least once a week to spend time together.
+
+About halfway through their session, Starlight said, "I had something I wanted to ask you."
+
+Sail looked at Starlight. "what's up?"
+
+"I want you to move into the castle. I already talked with Twilight and she's fine with it. There's so many empty rooms."
+
+Sail blushed. "Are you sure you want me to move in?"
+
+Starlight nodded with a blush of her own.
+
+Sail smiled. "I'd love to."
+
+Starlight practically tackled Sail with a hug. "Yay!"
+
+Sail hugged back. "You're too cute."
+
+After the hug Starlight went back to flying her kite. "Thank you."
+
+Sail had become self sufficient from charging the townsponies for fixing their kites. She didn't need to move into the castle, but she wanted to to be closer to Starlight.
+
+Starlight asked, "Do you need any help moving?"
+
+"No, I don't have much to move, really. I'll get ready to move in a few days. Thank you."
+
+"You're welcome."
+
+After a few more minutes of flying kites, Starlight couldn't contain her excitement.
+
+"I'm so thrilled you're moving in! It's going to be so nice having another pony there. Especially one I'm so close with…"
+
+"I'm glad you're happy. It'll be a lot of fun being able to see my special somepony whenever I want."
+
+Sail found herself wrapped in another tight hug from Starlight. She hugged back.
+
+***
+
+Sail was pacing around her new room in Twilight's castle. She'd just got moved in a few days ago. She'd brought the coffee machine and all her kite repairing tools. Her new workshop was just a table she took from another room. The bed here was a lot more comfortable than the one at the inn. Chrysalis couldn't exactly build a cocoon here, so she slept as Sail in the bed.
+
+Starlight and Sail hadn't kissed yet, but they both knew it was soon. Chrysalis wanted to wait until after their first kiss so she could use the extra love to destroy Starlight, while Sail wanted to wait because she wanted to kiss Starlight.
+
+Chrysalis was so close to finishing her master plan. All she had to do was capture Starlight then replace her. Her master plan was coming to fruition. She'd spent so long as Sail she felt conflicted on her plan though. She wanted to destroy Starlight, while Sail wanted to love her.
+
+Chrysalis ignored the conflicts, she was powerful and knew she would win any fight with a week little pony creation of her own mind. Sail felt sorry for Chrysalis, but didn't think about it much to not upset Chrysalis.
+
+Sail's kite hung on the wall. She'd built herself a new kite, this one a lightweight diamond kite. It matched Starlight's well, with the colors taken from Sail's coat and mane. Sail felt less conflicted flying this new kite, while Chrysalis hated it.
+
+***
+
