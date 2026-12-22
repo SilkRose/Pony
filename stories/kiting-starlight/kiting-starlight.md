@@ -412,7 +412,7 @@ Her love for Trixie was again greater than the previous pony mentioned.
 
 Her love for Twilight was the greatest, but more out of a respect and admiration.
 
-Starlight's blush had entirely consumed her face. "Last would you…"
+Starlight's blush had entirely consumed her face. "Last would be you…"
 
 Sail blushed as Starlight stammered through her feelings.
 
@@ -438,7 +438,7 @@ They ate the rest of dinner smiling like school-fillies at each other.
 
 ***
 
-Sail and Starlight were flying kites together on the first day of winter break. They'd spent the last few months getting closing. They were practically dating, but neither had made the first move yet.
+Sail and Starlight were flying kites together on the first day of winter break. They'd spent the last few months getting closer and closer. They were practically dating, but neither had made the first move yet.
 
 The chilly wind blew as they were dressed in their winter clothes. Their kite flying sessions had dwindled in the cold, but they kept going at least once a week to spend time together.
 
@@ -484,9 +484,77 @@ Starlight and Sail hadn't kissed yet, but they both knew it was soon. Chrysalis 
 
 Chrysalis was so close to finishing her master plan. All she had to do was capture Starlight then replace her. Her master plan was coming to fruition. She'd spent so long as Sail she felt conflicted on her plan though. She wanted to destroy Starlight, while Sail wanted to love her.
 
-Chrysalis ignored the conflicts, she was powerful and knew she would win any fight with a week little pony creation of her own mind. Sail felt sorry for Chrysalis, but didn't think about it much to not upset Chrysalis.
+Chrysalis ignored the conflict, she was powerful and knew she would win any fight with a week little pony creation of her own mind. Sail felt sorry for Chrysalis, but didn't think about it much to not upset Chrysalis.
 
 Sail's kite hung on the wall. She'd built herself a new kite, this one a lightweight diamond kite. It matched Starlight's well, with the colors taken from Sail's coat and mane. Sail felt less conflicted flying this new kite, while Chrysalis hated it.
+
+Now living in the castle, Sail hung out with Starlight a lot more, which she loved, while Chrysalis accepted it for the love it provided. She got a lot more familiar with Spike and Twilight. Both becoming a decent source of love, but nothing compared to Starlight.
+
+***
+
+Sail and Starlight were trotting back to the castle after finishing their kite flying session on Hearth's Warming Eve. The holiday spirit was in the air and the pair were definitely feeling it. they walked slow, huddled close together. Blushes covered their face, but neither tried to hide it.
+
+Sail was guiding them home as Starlight couldn't take her eyes off Sail. "Is there something on my face?" Sail joked.
+
+"No, I just can't get over how beautiful you are…"
+
+They stopped under a festive giant candy cane planted in the ground. Starlight looked up before her blush grew. She looked back at Sail before leaning in. their lips met in surprise. Getting over her shock, Sail kissed back as a few years escaped her eyes.
+
+After the kiss was over, they panted as their breath made steam in the air. They composed themselves before hugging tight.
+
+Starlight said it first. "I love you!"
+
+Sail never hesitated. "I love you too!"
+
+After the hug was over, they continued on towards the castle. The rest of the trip was silent. they just took turns blushing and staring at each other.
+
+***
+
+Starlight and Sail were snuggled up in front of the hearth in Twilight's castle. The first warmed their recently cold hooves while their hearts melted from the closeness of the other. they were in love.
+
+Starlight said, "I don't think I've ever felt this close to another pony."
+
+Sail choked back a sob. "Me either." She squeezed Starlight in her hooves.
+
+Starlight giggled. "Do you think our friends already know?"
+
+Sail giggled in response. "Yes, I don't think subtlety is either of our strong suites."
+
+Subtlety was Chrysalis's strong suite.
+
+Starlight lifted a nearby mug of hot cocoa and took a sip. "You want some?"
+
+Sail nodded before Starlight brought it to her lips and let her take a drink.
+
+"You know you're the cutest pony ever."
+
+"No, that's you."
+
+Both mares giggled, Chrysalis wanted to gag.
+
+The two mares stare into the fire together, just enjoying each other's company. After a while Sail notices an abundance of cute little snores coming from the pony in her hooves. She nuzzles Starlight before gently setting her down.
+
+Now was the time for Chrysalis to strike, and she needed to go to her room and think. She made it their and transformed back into Chrysalis as soon as the door was closed. Now is the time to strike! Now she could get her revenge!
+
+She transformed into Said. Now was the time for love! She had the best marefriend in all of Equestria, and she needed protected. Sail wanted to love and cherish Starlight. Chrysalis wanted to capture and destroy Starlight.
+
+She transformed back to Chrysalis. We are doing this! I will not let a creation of my own mind stand in my way.
+
+Sail. We are not doing this! You love her! Just like I do. You can't let you hate blind you to the life you could have.
+
+Chrysalis. She loves you, not me! If she knew who we truly were, do you really expect her to act the same?
+
+Sail. She offered you her hoof in friendship, she'll do it again. Give her the same chance she gave you.
+
+Chrysalis. No, she wouldn't… I can't let you convince me otherwise! I've put too much into this plain to give up now!
+
+Sail. I don't have to convince you if I can stop you.
+
+Chrysalis tried to morph into her natural self, but the love Sail absorbed from Starlight was too powerful and Sail remained in control.
+
+Sail wrote a note and grabbed her kite. She took them both and laid them down next to Starlight. She kissed Starlight on the cheek and whispered, "I love you, Starlight."
+
+As tears escaped her eyes, Sail left the castle heading for the Everfree Forest.
 
 ***
 
