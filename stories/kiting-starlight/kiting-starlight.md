@@ -366,5 +366,27 @@ Sail raised her kite and let go. It flew in the wind as a representation of the 
 
 She'd done her best to hide the rift forming inside her, but somepony did notice. Starlight wordlessly put her hoof around Sail and held her as they flew kites together. Sail managed to recover and smiled at Starlight, who smiled back.
 
-After spending the entire afternoon flying their kites, the trio decide to break for dinner. Maud has a prior engagement with Mudbriar, leaving just Sail and Starlight.
+***
+
+Later that night Sail found herself sitting across the table from Starlight. they were in Twilight's castle. Starlight had invited them both to dinner, but only Sail could accept. Maud had a prior engagement with Mudbriar. Twilight wasn't present either, she had headmare business to attend to.
+
+they had finished about half their food when Starlight interrupted the silence.
+
+"Now that's its been a few months, how are you liking Ponyville?"
+
+"I've loved it here! Everypony is so nice here. It's been amazing integrating into the community. I love all your friends who've become my friends. I'm so glad to see more ponies getting into kites and flying. Its been a dream come true."
+
+Starlight smiled. "That's amazing to hear. I was worried we were going to scare you off…"
+
+"Oh, no. You've been such a lovely friend!"
+
+"That's good to hear. Beside me and my friends, have you made any other friends?"
+
+"I think I met Pinkie before you, so does she count? We've been trotting together everyday going to the school."
+
+"She's a good friend to have."
+
+"I've made friends with the local glider salespony, Glider Glue. I talk with him a lot about repairs and buy a lot of parts from him. There's a lot of crossover with kites and gliders."
+
+"I don't think I've met him. Glad to see there's more ponies in your field."
 
