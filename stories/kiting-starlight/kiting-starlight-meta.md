@@ -4,10 +4,12 @@
 Chrysalis tries to befriend Starlight in order to destroy her.
 
 ## Description:
+Defeated yet undeterred, Chrysalis has a plan to exact revenge on the hated Starlight Glimmer. It involves friendship. And kites!
 
+Thanks to [Serketry](https://www.fimfiction.net/user/440158/Serketry) for editing and proofreading.
 
 ## Short Description:
-
+Defeated yet undeterred, Chrysalis has a plan to exact revenge on the hated Starlight Glimmer. It involves friendship. And kites!
 
 ## Ideas:
 - She goes to Ponyville in disguise.
