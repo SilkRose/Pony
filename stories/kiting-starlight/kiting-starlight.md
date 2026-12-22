@@ -390,3 +390,51 @@ Starlight smiled. "That's amazing to hear. I was worried we were going to scare 
 
 "I don't think I've met him. Glad to see there's more ponies in your field."
 
+"I think I've met all your friends, but I don't think I've met your special somepony."
+
+Starlight blushed a little. "Oh, I don't have a special somepony."
+
+"None of your friends take your fancy?"
+
+"Maud is dating Mudbriar. And as much as I love her, I don't think our personalities would match romantically."
+
+Chrysalis could see into Starlight's heart. Her words were true and the love she had for Maud was great, but only as friends.
+
+"Sunburst is more like family to me. He's like the brother I never had."
+
+Her love for Sunburst was greater than Maud's, but as a family member.
+
+"Trixie is well, Trixie. As much as I love her, we fight way to often to be in a relationship."
+
+Her love for Trixie was again greater than the previous pony mentioned.
+
+"Then there's Twilight. I'm extremely grateful for what she's done for me, but she's more of a mentor to me, and she's dating Pinkie Pie."
+
+Her love for Twilight was the greatest, but more out of a respect and admiration.
+
+Starlight's blush had entirely consumed her face. "Last would you…"
+
+Sail blushed as Starlight stammered through her feelings.
+
+"I do uh… really like you… my feelings are complicated… I uh…"
+
+Her heart brimmed with love. Starlight had a crush on Sail, and a big one at that.
+
+"Do you have a special somepony?"
+
+Sail shook her head. "I do not."
+
+Starlight asked shyly, "Is there somepony you're interested in?"
+
+"Well, there is… but I've been trying to take it slow with y– her. I really like her and I don't want to screw things up between us."
+
+"That's makes sense. I'm great at screwing things up…"
+
+"Don't say that! You're an amazing pony, and my best friend… I really like you Starlight…"
+
+Starlight smiled. "Thank you. I really like you too."
+
+They ate the rest of dinner smiling like school-fillies at each other.
+
+***
+
