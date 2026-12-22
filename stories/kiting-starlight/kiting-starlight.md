@@ -368,13 +368,13 @@ She'd done her best to hide the rift forming inside her, but somepony did notice
 
 ***
 
-Later that night Sail found herself sitting across the table from Starlight. they were in Twilight's castle. Starlight had invited them both to dinner, but only Sail could accept. Maud had a prior engagement with Mudbriar. Twilight wasn't present either, she had headmare business to attend to.
+Later that night Sail found herself sitting across the table from Starlight, within Twilight's castle. Starlight had invited both Sail and Maud to dinner, but only Sail could accept; Maud had a prior engagement with Mudbriar. Twilight wasn't present either, she had princess-y business to attend to.
 
-they had finished about half their food when Starlight interrupted the silence.
+They’d finished about half their food when Starlight interrupted the silence.
 
-"Now that's its been a few months, how are you liking Ponyville?"
+"Now that's its been a few months, how’re you liking Ponyville?"
 
-"I've loved it here! Everypony is so nice here. It's been amazing integrating into the community. I love all your friends who've become my friends. I'm so glad to see more ponies getting into kites and flying. Its been a dream come true."
+"I've loved it here! Everypony is so nice here. It's been amazing integrating into the community. I love all your friends who've become my friends. I'm so glad to see more ponies getting into kites and flying. It’s been a dream come true."
 
 Starlight smiled. "That's amazing to hear. I was worried we were going to scare you off…"
 
@@ -386,7 +386,7 @@ Starlight smiled. "That's amazing to hear. I was worried we were going to scare 
 
 "She's a good friend to have."
 
-"I've made friends with the local glider salespony, Glider Glue. I talk with him a lot about repairs and buy a lot of parts from him. There's a lot of crossover with kites and gliders."
+"I also made friends with the local glider salespony, Glider Glue. I talk with him all the time about repairs, and buy quite a few parts from him. There's a lot of crossover with kites and gliders."
 
 "I don't think I've met him. Glad to see there's more ponies in your field."
 
@@ -398,23 +398,23 @@ Starlight blushed a little. "Oh, I don't have a special somepony."
 
 "Maud is dating Mudbriar. And as much as I love her, I don't think our personalities would match romantically."
 
-Chrysalis could see into Starlight's heart. Her words were true and the love she had for Maud was great, but only as friends.
+Chrysalis could see into Starlight's heart. Her words were true, and the love she had for Maud was great, but only as friends.
 
 "Sunburst is more like family to me. He's like the brother I never had."
 
 Her love for Sunburst was greater than Maud's, but as a family member.
 
-"Trixie is well, Trixie. As much as I love her, we fight way to often to be in a relationship."
+"Trixie is, well, *Trixie*. As much as I love her, we fight way to often to be in a relationship."
 
-Her love for Trixie was again greater than the previous pony mentioned.
+Trixie’s place in Starlight’s heart was a turbulent malestrom of conflicting feelings; just sampling it gave Chrysalis a touch of heartburn.
 
-"Then there's Twilight. I'm extremely grateful for what she's done for me, but she's more of a mentor to me, and she's dating Pinkie Pie."
+"Then there's Twilight. I'm extremely grateful for what she's done for me, but she's more of a mentor to me.” Starlight leaned forward, and whispered conspiratorially, “And, of course, she's already dating Pinkie Pie. But you didn’t hear that from me," she winked.
 
 Her love for Twilight was the greatest, but more out of a respect and admiration.
 
 Starlight's blush had entirely consumed her face. "Last would be you…"
 
-Sail blushed as Starlight stammered through her feelings.
+Sail blushed in return as Starlight stammered through her feelings.
 
 "I do uh… really like you… my feelings are complicated… I uh…"
 
@@ -426,7 +426,7 @@ Sail shook her head. "I do not."
 
 Starlight asked shyly, "Is there somepony you're interested in?"
 
-"Well, there is… but I've been trying to take it slow with y– her. I really like her and I don't want to screw things up between us."
+"Well, there is… but I've been trying to take it slow with y- her. I really like her, and I don't want to screw things up between us."
 
 "That's makes sense. I'm great at screwing things up…"
 
@@ -438,15 +438,15 @@ They ate the rest of dinner smiling like school-fillies at each other.
 
 ***
 
-Sail and Starlight were flying kites together on the first day of winter break. They'd spent the last few months getting closer and closer. They were practically dating, but neither had made the first move yet.
+Sail and Starlight were flying kites together on the first day of winter break. They'd spent the last few months getting closer and closer; now, they were practically dating, but neither had made the first move yet.
 
-The chilly wind blew as they were dressed in their winter clothes. Their kite flying sessions had dwindled in the cold, but they kept going at least once a week to spend time together.
+The chilly wind whipped through their warm winter clothes. Their kite flying sessions had dwindled in the cold, but they kept going at least once a week to spend time together.
 
 About halfway through their session, Starlight said, "I had something I wanted to ask you."
 
-Sail looked at Starlight. "what's up?"
+Sail looked at Starlight. "What's up?"
 
-"I want you to move into the castle. I already talked with Twilight and she's fine with it. There's so many empty rooms."
+"I want you to move into the castle. I already talked with Twilight, and she's fine with it. There's so many empty rooms."
 
 Sail blushed. "Are you sure you want me to move in?"
 
@@ -460,7 +460,7 @@ Sail hugged back. "You're too cute."
 
 After the hug Starlight went back to flying her kite. "Thank you."
 
-Sail had become self sufficient from charging the townsponies for fixing their kites. She didn't need to move into the castle, but she wanted to to be closer to Starlight.
+Sail had become self sufficient from charging the townsponies for fixing their kites. She didn't need to move into the castle, but she wanted to, to be closer to Starlight.
 
 Starlight asked, "Do you need any help moving?"
 
@@ -478,17 +478,17 @@ Sail found herself wrapped in another tight hug from Starlight. She hugged back.
 
 ***
 
-Sail was pacing around her new room in Twilight's castle. She'd just got moved in a few days ago. She'd brought the coffee machine and all her kite repairing tools. Her new workshop was just a table she took from another room. The bed here was a lot more comfortable than the one at the inn. Chrysalis couldn't exactly build a cocoon here, so she slept as Sail in the bed.
+Sail was pacing around her new room in Twilight's castle. She'd just got moved in a few days ago. She'd brought the coffee machine and all her kite repairing tools. Her new workshop was just a table she pilfered from another room. The bed here was far more comfortable than the one at the inn. Chrysalis couldn't exactly build a cocoon here, at least no right away, so she slept as Sail every night.
 
-Starlight and Sail hadn't kissed yet, but they both knew it was soon. Chrysalis wanted to wait until after their first kiss so she could use the extra love to destroy Starlight, while Sail wanted to wait because she wanted to kiss Starlight.
+Starlight and Sail hadn't kissed yet, but they both knew it would be soon. Chrysalis wanted to wait until after their first kiss so she could use the extra love to destroy Starlight, while Sail wanted to wait because she wanted the right moment to kiss Starlight.
 
 Chrysalis was so close to finishing her master plan. All she had to do was capture Starlight then replace her. Her master plan was coming to fruition. She'd spent so long as Sail she felt conflicted on her plan though. She wanted to destroy Starlight, while Sail wanted to love her.
 
-Chrysalis ignored the conflict, she was powerful and knew she would win any fight with a week little pony creation of her own mind. Sail felt sorry for Chrysalis, but didn't think about it much to not upset Chrysalis.
+Chrysalis ignored the conflict, she was powerful and knew she would win any fight with a week little pony creation of her own mind. Sail felt sorry for Chrysalis, but didn't think about it much, to avoid upsetting Chrysalis.
 
-Sail's kite hung on the wall. She'd built herself a new kite, this one a lightweight diamond kite. It matched Starlight's well, with the colors taken from Sail's coat and mane. Sail felt less conflicted flying this new kite, while Chrysalis hated it.
+Both of Sail’s kites hung on the wall. She'd built herself a new one, a lightweight diamond kite, like Starlight's, with the colors matching Sail's coat and mane. Sail felt less conflicted flying this new kite, while Chrysalis *hated* it.
 
-Now living in the castle, Sail hung out with Starlight a lot more, which she loved, while Chrysalis accepted it for the love it provided. She got a lot more familiar with Spike and Twilight. Both becoming a decent source of love, but nothing compared to Starlight.
+Now, living in the castle, Sail hung out with Starlight a lot more, which she loved, while Chrysalis accepted it for the love it provided. She got a lot more familiar with Spike and Twilight. Both became a decent source of love, but nothing compared to Starlight.
 
 ***
 
@@ -498,7 +498,11 @@ Sail was guiding them home as Starlight couldn't take her eyes off Sail. "Is the
 
 "No, I just can't get over how beautiful you are…"
 
-They stopped under a festive giant candy cane planted in the ground. Starlight looked up before her blush grew. She looked back at Sail before leaning in. their lips met in surprise. Getting over her shock, Sail kissed back as a few years escaped her eyes.
+They stopped under a festive giant candy cane planted in the ground; from it, dangled a bough of spiky leaves and red berries. Starlight looked up before her blush grew. “We’re under the mistletoe,” she sang.
+
+Sail grinned, and so did Chrysalis; it was actually holly, but, she’d play along. 
+
+Starlight looked back at Sail, before leaning in. Their lips met in surprise. Getting over her shock, Sail kissed back as a few years escaped her eyes.
 
 After the kiss was over, they panted as their breath made steam in the air. They composed themselves before hugging tight.
 
@@ -510,19 +514,19 @@ After the hug was over, they continued on towards the castle. The rest of the tr
 
 ***
 
-Starlight and Sail were snuggled up in front of the hearth in Twilight's castle. The first warmed their recently cold hooves while their hearts melted from the closeness of the other. they were in love.
+Starlight and Sail were snuggled up in front of the hearth in Twilight's castle. The fire warmed their snow-packed hooves, while their hearts melted from the closeness of the other. There was no denying it now, they were in love.
 
 Starlight said, "I don't think I've ever felt this close to another pony."
 
-Sail choked back a sob. "Me either." She squeezed Starlight in her hooves.
+Sail choked back a sob. "Me neither." She squeezed Starlight in her hooves.
 
 Starlight giggled. "Do you think our friends already know?"
 
-Sail giggled in response. "Yes, I don't think subtlety is either of our strong suites."
+Sail giggled in response. "Probably, I don't think subtlety is either of our strong suites."
 
 Subtlety was Chrysalis's strong suite.
 
-Starlight lifted a nearby mug of hot cocoa and took a sip. "You want some?"
+Starlight lifted a nearby mug of hot cocoa and took a sip. "You want some? Empathy cocoa, it’s good."
 
 Sail nodded before Starlight brought it to her lips and let her take a drink.
 
@@ -530,48 +534,52 @@ Sail nodded before Starlight brought it to her lips and let her take a drink.
 
 "No, that's you."
 
-Both mares giggled, Chrysalis wanted to gag.
+Both mares giggled; Chrysalis wanted to gag. The love took on a sugary, saccharine, too-sweet taste that made her teeth buzz in her jaw. 
 
-The two mares stare into the fire together, just enjoying each other's company. After a while Sail notices an abundance of cute little snores coming from the pony in her hooves. She nuzzles Starlight before gently setting her down.
+The two mares gazed into the fire together, just enjoying each other's company. After a while, Sail notices an abundance of cute little snores coming from the pony in her hooves. She nuzzled Starlight before gently setting her down.
 
-Now was the time for Chrysalis to strike, and she needed to go to her room and think. She made it their and transformed back into Chrysalis as soon as the door was closed. Now is the time to strike! Now she could get her revenge!
+Now was the time for Chrysalis to strike, and she needed to go to her room and think. Once there, she dropped her disguise as soon as the door was closed. Now was the time! Now she could get her revenge!
 
-She transformed into Said. Now was the time for love! She had the best marefriend in all of Equestria, and she needed protected. Sail wanted to love and cherish Starlight. Chrysalis wanted to capture and destroy Starlight.
+She transformed into Sail. Now was the time for love! She had the best marefriend in all of Equestria, and she needed protected. Sail wanted to love and cherish Starlight. 
 
-She transformed back to Chrysalis. We are doing this! I will not let a creation of my own mind stand in my way.
+She transformed back to Chrysalis. *We are doing this! I am doing this! I will not let a creation of my own mind stand in my way.*
 
-Sail. We are not doing this! You love her! Just like I do. You can't let you hate blind you to the life you could have.
+Sail wrestled for control. *We are not doing this! You love her! Just like I do. You can't let you hate blind you to the life you could have.*
 
-Chrysalis. She loves you, not me! If she knew who we truly were, do you really expect her to act the same?
+The changeling stood, ingulfed in green flames, her form flicking between… 
 
-Sail. She offered you her hoof in friendship, she'll do it again. Give her the same chance she gave you.
+Which was her true self, anymore?
 
-Chrysalis. No, she wouldn't… I can't let you convince me otherwise! I've put too much into this plain to give up now!
+*She loves you, not me! If she knew who we truly were, do you really expect her to act the same?*
 
-Sail. I don't have to convince you if I can stop you.
+*She offered you her hoof in friendship, she'll do it again. Give her the same chance she gave you.*
 
-Chrysalis tried to morph into her natural self, but the love Sail absorbed from Starlight was too powerful and Sail remained in control.
+*No, she wouldn't… I can't let you convince me otherwise! I've put too much into this plain to give up now!*
 
-Sail wrote a note and grabbed her kite. She took them both and laid them down next to Starlight. She kissed Starlight on the cheek and whispered, "I love you, Starlight."
+*I don't have to convince you if I can stop you.*
 
-As tears escaped her eyes, Sail left the castle heading for the Everfree Forest.
+Chrysalis tried to morph into her natural self, but the love Sail absorbed from Starlight was too powerful, and Sail emerged from the flames, instead. 
+
+Sail grabbed her kite—her new kite—wrote a note, and tied it to the string. She returned to the fireplace, and laid them down next to Starlight. She kissed Starlight on the cheek and whispered, "I love you, Starlight."
+
+As tears escaped her eyes, Sail left the castle, fleeing into the night. 
 
 ***
 
-Starlight woke up alone. She looked around the room trying to find Sail. Nopony was there, but she did notice Sail's kite and a note laying on it. She lifted the note with her magic and read it.
+Starlight woke up alone. She looked around the room trying to find Sail. Nopony was there, but she did notice Sail's kite, and a note. She lifted the note with her magic and read it.
 
 > Dear Starlight,
 > 
-> I'm sorry but we can't be together. I'm not who you think I am. I love you more than anything in this world, but I can't put you through the heartache of finding out who I am.
+> I'm sorry, but we can't be together. I'm not who you think I am. I love you more than anything in this world, but I can't put you through the heartache of finding out who I am.
 > 
 > Love,  
 > Sail Lite
 
-Starlight bolted to Sail's room where she found it empty. Next she went outside and saw hoofprints in the snow. She followed them before the falling snow covered them up.
+Starlight bolted to Sail's room, but she found it empty. Next she went outside, and saw hoofprints in the snow. She followed them before the falling snow covered them up.
 
-She runs as fast as she can through the snow. Heart pounded as they lead her to the Everfree Forest. Without hesitation, she entered. The tracks become harder to follow with the forest treetop roof.
+She galloped as fast as she can through the snow. Heart pounded as the tracks lead her to the edge of the Everfree Forest. Without hesitation, she entered. The tracks become harder to follow with the forest canopy above, but she wouldn’t give up.
 
-Catching a glimpse of Sail, she pushed herself harder. A manticore swiped at her, but she blasted it with magic without breaking stride. Going down a short hill, the ground gets softer. She galloped across a cragodile as she catches another sight of Sail.
+Catching a glimpse of Sail, she pushed herself harder. A surly manticore swiped at her, but she blasted it with magic without breaking stride. Going down a short hill, the ground got softer; she hopped across a half-frozen stream, stepping on a sleeping cragodile’s back in her pursuit.
 
 "Chrysalis! Get back here!"
 
@@ -581,37 +589,61 @@ She makes it to a clearing where Sail is huddled up next to one of six destroyed
 
 "Chrysalis, I just want to talk!"
 
-Sail transformed into a deer and bolted into the thicket. Starlight teleported in front of her and tried to grab her but failed. With Chrysalis about to get away, Starlight spawns a portal in front of her. Chrysalis ran right into it and it brought her right in front of Starlight.
+Sail transformed into a deer and bolted into the thicket. Starlight teleported in front of her and tried to grab her, but failed. With Chrysalis about to get away, Starlight stood her ground, and teleported the deer back in front of her, each time she tried to run. 
 
 "Chrysalis! Please!"
 
-Chrysalis transformed into a falcon and took to the air. She flew fast trying to put distance between them. Starlight levitated herself and keeps up with her effortlessly.
+Chrysalis transformed into a falcon and took to the air. She flew fast, trying to put distance between them. Starlight levitated herself and kept up with her effortlessly.
 
 "Chrysalis! I love you!"
 
-Finally she got through to her as Chrysalis flew down into a gully, the one where the Tree of Harmony lived. She landed in front of the tree and transformed back into her natural self.
+Finally, she got through to her; Chrysalis glided down into a gully, the same one where the Tree of Harmony lived. She landed in front of the tree, and transformed back into her natural self.
 
-Starlight landed behind her and stepped forward. "Chrysalis…"
+The changeling stood tall, proud, glaring at her down the length of her muzzle. Her breath came out in short, rough snorts, filling the cold air with steam. She waited. 
 
-Chrysalis turned to face Starlight. "Starlight…"
+Starlight ambled towards her, head low. “Chrysalis… I’ve knew it was you. For a while, now.”
 
-"I'm sorry."
+The changeling’s facade shattered. “Wh-what? *How*?”
 
-"Why would you be the one apologizing?"
+“Ocellus suspected you were a changeling from the start. Then, a couple months ago, it looked like you were having some sort of… emotional breakdown, in the park.”
 
-"Because I failed you."
+“That proves nothing-”
 
-"No… I'm the failure here. I wanted to ruin your life and replace you forever… Instead I fell in love with you."
+“Chrysalis, I’m a guidance councilor. I meet with students and help them sift through their feelings on a daily basis. And you were clearly being torn between two mutually-exclusive worlds. Like quite a few of our hippogriff students!”  
 
-"I know it was you for a few months now… I was hoping you would come around to friendship and love. I should have said something sooner. I should have offered my hoof to *you* and not just Sail."
+“So you figured out I was a changeling. But how did you know it was me?”
+
+Starlight’s eyes gleamed, “Your coffee machine. When you moved in, I saw it. It’s the same one that went missing, all those months ago. You stole it, didn’t you? There’re only two creatures I know that’d be petty enough to steal Twilight’s coffee machine.”
+
+A tense silence settled on them both, but, eventually, curiosity won the changeling over. “Alright, who’s the *other* creature?”
+
+Starlight let out a muffled snicker, “Trixie, of course.”
+
+Slowly, the corners of the changeling’s mouth wriggled their way upwards; her head bobbed forward, and she let out a single snort of laughter. Then another. She threw her head back and *laughed*, high and melodic, her whole body moving with the joyous noise. 
+
+After no less than thirty seconds, Chrysalis finally composed herself. “Alright. So you knew about me… and yet… you kissed me. In town. After I’d moved in.”
+
+“I was hoping you would come around to friendship and love. I should have said something sooner. I should have offered my hoof to *you*, and not just Sail."
 
 "Why does it even matter now… You fell in love with Sail, not me!"
 
 "Yes, I did fall in love with Sail, but that doesn't mean I wouldn't want you to be you."
 
+Chrysalis turned to face the Tree. “Do you know why I brought us here, Starlight?”
+
+“No, why?”
+
+The changeling fell silent again, for a moment. “This was my previous plan to destroy you. And seize the Elements of Harmony. And take over Equestria.”
+
+“Did you go through with it?”
+
+“I *failed*.”
+
+Starlight let out a quiet chuckle, “Hey, who hasn’t tried to take over Equestria? You’re in good company, Chrysalis.”
+
 "How do I know your not just saying this so I'll come back and pretend to be your marefriend again?"
 
-"I'm willing to give this a shot. You can be you. If you were able to make me fall in love with Sail, why would I be able to fall in love with you?"
+"I'm willing to give this a shot. You can be you. If you were able to make me fall in love with Sail, why wouldn’t I be able to fall in love with you?"
 
 "How can you say that? You don't know the real me. Sail was just a pony I made up to fool you."
 
@@ -623,7 +655,7 @@ Chrysalis turned to face Starlight. "Starlight…"
 
 Chrysalis started to cry. Starlight stepped forward and hugged her. She hugged back.
 
-After the hug was over they stared into each other's eyes. Slowly they leaned in until their lips met. Chrysalis cried more as a blush captured her face. Starlight blushed too as she squeezed her.
+After the hug was over they stared into each other's eyes. In the soft, crystalline glow of the Tree of Harmony, they leaned in until their lips met. Chrysalis cried more as a blush captured her face. Starlight blushed too as she squeezed her.
 
 After the kiss was over, Starlight said, "I love you."
 
