@@ -1,8 +1,8 @@
 # Alicorn King
 
-Rarity pulls out one of the stories. “This looks like it’s from an anonymous admirer.”
+Rarity pulled out one of the stories. “This looks like it’s from an anonymous admirer.”
 
-Twilight, buried in her own pile, nods. “Let’s hear it.”
+Twilight, buried in her own pile, nodded. “Let’s hear it.”
 
 > This is the story of ALICORN KING. ALICORN KING had everything—wealth, land, mares—but there was one thing he did not have that he desperately wanted: Twilight Sparkle’s heart.
 
@@ -10,7 +10,7 @@ Twilight, buried in her own pile, nods. “Let’s hear it.”
 
 Twilight poked her head up. “I’ve been getting a lot of those.”
 
-> Now ALICORN KING did not know much about how to impress a mare, being naturally impressive by himself, but he had read stories. So he traveled the world looking for flowers and collected a bouquet of the rarest blooms in Equestria and presented it to Twilight. Twilight was not interested in flowers
+> Now ALICORN KING did not know much about how to impress a mare, being naturally impressive by himself, but he had read stories. So he traveled the world looking for flowers and collected a bouquet of the rarest blooms in Equestria and presented it to Twilight. Twilight was not interested in flowers.
 
 “Now that they mention it,” Twilight said, “I could use a snack.”
 
@@ -38,7 +38,7 @@ Rarity hummed. “Well, if you’re interested, our mysterious alicorn king just
 
 “Don’t be so harsh,” Rarity said, “maybe it was the best story he could write.”
 
-Twilight paused. “You might have a point. I think I’d take out our mysterious ALICORN KING for coffee for trying his best.
+Twilight paused. “You might have a point. I think I’d take out our mysterious ALICORN KING for coffee for trying his best."
 
 Rarity nodded. “Sounds like you’re warming up to him.”
 
