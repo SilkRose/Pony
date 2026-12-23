@@ -38,14 +38,14 @@ Rarity hummed. “Well, if you’re interested, our mysterious alicorn king just
 
 “Don’t be so harsh,” Rarity said, “maybe it was the best story he could write.”
 
-Twilight paused. “You might have a point. I think I’d take out our mysterious ALICORN KING for coffee for trying his best."
+“Harsh? He ended his story saying he won. Love isn't some game you win or lose. It's about a deep connection between ponies."
 
-Rarity nodded. “Sounds like you’re warming up to him.”
+“Maybe the author is just a little colt with a childhood crush?”
 
-“I don’t even know who he is,” Twilight said while shaking her head.
+"How many colts do you know who know how to use an em dash?"
 
-“You *could* cast a detection spell to trace the story’s path through time and space.”
+Before Rarity could answer Pinkie burst into the room with a beautiful bouquet of flowers.
 
-“I’m… I’m good with letting some mysteries lie.”
+"Here you go, Twilight. I had a Pinkie Sense that you were hungry."
 
-“Of course you are,” Rarity said with a smirk.
+Twilight took the flowers, blushing. "Thank you, Pinkie."
