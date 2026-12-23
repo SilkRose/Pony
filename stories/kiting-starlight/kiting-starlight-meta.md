@@ -4,9 +4,17 @@
 Chrysalis tries to befriend Starlight in order to destroy her.
 
 ## Description:
-Defeated yet undeterred, Chrysalis has a plan to exact revenge on the hated Starlight Glimmer. It involves friendship. And kites!
+Former Queen Chrysalis is at the end of her rope. She has one last plan to destroy the hated Starlight Glimmer, to claim vengeance for her precious hive. It has to work. She has nothing left.
+
+Luckily for her, it's a simple plan, one that involves friendship. And kites!
+
+Written for [Name] for [Jinglemas](https://www.fimfiction.net/group/213263/jinglemas) 2026.
+
+Cover art done by [Little Tigress](https://www.fimfiction.net/user/228967/Little+Tigress).
 
 Thanks to [Serketry](https://www.fimfiction.net/user/440158/Serketry) for editing and proofreading.
+
+Thanks to [Night Shine Lives](https://www.fimfiction.net/user/183881/Night+Shine+Lives) for editing and proofreading.
 
 ## Short Description:
 Defeated yet undeterred, Chrysalis has a plan to exact revenge on the hated Starlight Glimmer. It involves friendship. And kites!
