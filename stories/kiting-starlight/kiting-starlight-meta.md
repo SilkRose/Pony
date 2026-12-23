@@ -33,3 +33,4 @@ Defeated yet undeterred, Chrysalis has a plan to exact revenge on the hated Star
 [Kiting Starlight](./kiting-starlight.md)
 
 ## Cover:
+![cover](./kiting-starlight-cover.png)
