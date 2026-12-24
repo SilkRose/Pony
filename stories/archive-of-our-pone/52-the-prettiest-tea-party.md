@@ -1,6 +1,6 @@
 # The Prettiest Tea Party
 
-Pinkie's clone Diane trotted over to Fluttershy and hoofed her a book. "I wrote a book about your first tea party I went to."
+Pinkie's clone Diane trotted over to Fluttershy and hoofed her a book. "I wrote this story about your first tea party I went to."
 
 Fluttershy took the book and read the title aloud, "The Prettiest Tea Party."
 
@@ -26,7 +26,7 @@ Diane just nodded again.
 
 "But I always hold my tea parties at four in the afternoon."
 
-"that's just the perfect time!"
+"That's just the perfect time!"
 
 > The world's prettiest tea party took place on the softest picnic blanket in Equestria, but did this make it the prettiest tea party? No.
 
@@ -42,9 +42,9 @@ Diane just nodded again.
 
 > The world's prettiest tea party had the most cutest critters in attendance you've ever seen, but did this make it the prettiest tea party? No.
 
-"Now that's something I can agree with."
+"They are the cutest, I can agree with that."
 
-"So cute!"
+"Absocutely!"
 
 > The world's prettiest tea party had the fanciest tea set anypony ever made, but did this make it the prettiest tea party? No.
 
@@ -100,7 +100,7 @@ Diane nodded.
 
 "I see."
 
-"I see a really cute more."
+"I see a really cute mare."
 
 Fluttershy giggled. "I don't see a mirror in front of you."
 
