@@ -74,7 +74,9 @@ Diane giggled.
 
 "Are you sure it's me? I could have sworn it was you."
 
-"I'm pretty sure."
+"I'm *pretty* sure."
+
+Both mares giggled at her joke.
 
 > The world's prettiest tea party was amazing, everypony had a blast, but the best possible thing happened at the world's prettiest tea party.
 
