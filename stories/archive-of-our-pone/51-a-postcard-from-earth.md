@@ -64,7 +64,7 @@ Twilight nearly jumped out of her skin. Once she recomposed herself, she asked, 
 
 “Me? Oh, no, I haven’t been over.”
 
-“Oh thank goodness-” Twilight started to sigh.”
+“Oh thank goodness-” Twilight started to sigh.
 
 “But the other me loves visiting Equestria! I’m surprised you haven’t seen her.”
 
