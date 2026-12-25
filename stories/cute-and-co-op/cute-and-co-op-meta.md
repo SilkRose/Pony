@@ -20,4 +20,6 @@ Sunset doesn't seem to like the gift Pinkie got her so Pinkie goes over to help 
 - First draft version written by [Serketry](https://www.fimfiction.net/user/440158/Serketry).
 - Playtime and Parallels (Story title?)
 - Ready Player Two (chapter title?)
+
 ## Cover:
+![cover](./cute-and-co-op-cover-upscaled.png)
