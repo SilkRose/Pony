@@ -34,7 +34,7 @@ Eventually, Pinkie received a message.
 
 ***
 
-Twas the night before Hearth’s Warming, and Pinkie Pie paced, perplexed and perturbed, pondering and puzzling why Sunset wasn’t enjoying her gift. It was obvious didn’t like it; the soft pink glow of her phone was marred by a single reply.
+Twas the night before Hearth’s Warming, and Pinkie Pie paced, perplexed and perturbed, pondering and puzzling why Sunset wasn’t enjoying her gift. It was obvious she didn’t like it; the soft pink glow of her phone was marred by a single reply.
 
 > on lvl 1
 
