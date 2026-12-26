@@ -48,7 +48,7 @@ Sail replied, "That I am. Name’s Sail Lite. You?"
 
 "Of course I can! What do you like? Books, parties, dresses, parties, animals, parties, apples, parties, or flying?"
 
-Sail’s ears perked up at the last one, "I like flying kites. My cutie mark is even a kite."
+Sail’s ears perked up at the last one. "I like flying kites. My cutie mark is even a kite."
 
 Pinkie thought for a moment. "Oo, Starlight likes to fly kites!"
 
@@ -152,7 +152,7 @@ Sail avoided looking her drone in the eye. "Thank you, Ocellus."
 
 "No problem! I guess I'll see you around?"
 
-Chrysalis swallowed the burning lump in her throat and managed a "See you later."
+Chrysalis swallowed the burning lump in her throat and managed to say, "See you later."
 
 Sail tossed any helpful-looking books into a haphazard pile: books on the different types of kites, a book on how to build a kite, and a book on the history of kites. 
 
@@ -188,7 +188,7 @@ The good news was, Starlight wanted to continue talking to her. She just had to 
 
 The following two steps were vital to the plan: learn as much as possible about Starlight—more than the broad strokes she’d figured out already—and get as close to Starlight as she could. 
 
-The final two steps wouldn't be for a long time, but they were her favorites: capturing Starlight, and replacing her. The capturing shouldn't be hard, as long as she stayed close with Starlight until the end. Becoming her would be the fun part. She'd steal Starlight's live for ruining hers!
+The final two steps wouldn't be for a long time, but they were her favorites: capturing Starlight, and replacing her. The capturing shouldn't be hard, as long as she stayed close with Starlight until the end. Becoming her would be the fun part. She'd steal Starlight's life for ruining hers!
 
 Chrysalis liked her plan.
 
@@ -304,7 +304,9 @@ They spent the rest of Starlight's lunch break flying Starlight's kite together.
 
 It was such a strange feeling, the sensation of the kite tugging and twisting at the line. It reminded Chrysalis of teaching her young drones to fly, tethered to her by silk ropes. Of course, changelings’ wings resembled a delta, not a diamond. When it came time for Sail to build her own kite, that would be the design she’d go with, she decided. 
 
-*But that would mean there’d have to be a next time.* Chrysalis would’ve almost been having fun, if she wasn't doing this with the one pony she hated more than anycreature else in Equestria. Almost.
+*But that would mean there’d have to be a next time.*
+
+Chrysalis would’ve almost been having fun, if she wasn't doing this with the one pony she hated more than anycreature else in Equestria. Almost.
 
 ***
 
@@ -332,7 +334,9 @@ Maud was supposed to fly with Sail and Starlight later today. Sail sat down to b
 
 *An hour and a half until that lecture Maud needs me for.*
 
-She glanced back at her coffee machine. *One more cup won't kill me.*
+She glanced back at her coffee machine.
+
+*One more cup won't kill me.*
 
 ***
 
@@ -374,7 +378,7 @@ Starlight's office door was ajar, so the pair stepped inside.
 
 Sail nodded.
 
-Starlight levitated out their kites which she was storing in her office. The trio set out for their usual flying spot, Sail carried hers and Maud’s, and the trio left for their usual flying spot.
+Starlight levitated out their kites which she was storing in her office. Sail carried hers and Maud’s, and the trio left for their usual flying spot.
 
 "How'd the lecture go?"
 
@@ -538,7 +542,7 @@ Sail hugged back. "You're too cute." Chrysalis blinked. *Wait, did I mean to say
 
 "You're welcome."
 
-Starlight danced on the tips of her hooves. "I'm so thrilled you're moving in! It's going to be so nice having another pony there. Especially one I'm so… yknow. Close with."
+Starlight danced on the tips of her hooves. "I'm so thrilled you're moving in! It's going to be so nice having another pony there. Especially one I'm so… y'know. Close with."
 
 "I'm glad you're happy. It'll be a lot of fun being able to see my special somepony whenever I want."
 
@@ -546,7 +550,7 @@ Sail found herself wrapped in another tight hug from Starlight. She hugged back.
 
 ***
 
-Sail paced around her new room in Twilight's castle. She'd just got moved in a few days ago. She'd brought the coffee machine and all her kite repairing tools. Her new workshop was just a table she pilfered from another room. The bed here was far more comfortable than the one at the inn. Chrysalis couldn't exactly build a cocoon here, at least no right away, so she slept as Sail every night.
+Sail paced around her new room in Twilight's castle. She'd just got moved in a few days ago. She'd brought the coffee machine and all her kite repairing tools. Her new workshop was just a table she pilfered from another room. The bed here was far more comfortable than the one at the inn. Chrysalis couldn't exactly build a cocoon here, at least not right away, so she slept as Sail every night.
 
 Starlight and Sail hadn't kissed yet, but they both knew it would be soon. Chrysalis wanted to wait until after their first kiss so she could use the extra love to destroy Starlight, while Sail wanted to wait because she wanted the right moment to kiss Starlight.
 
@@ -654,7 +658,7 @@ Starlight woke up alone.
 
 She looked around the room for Sail. Nopony was there.
 
-Sail's kite had a note. She lifted it with her magic. A frown grew on her face as she read.
+Sail's kite was laying beside her, and it had a note. She lifted it with her magic. A frown grew on her face as she read.
 
 > Dear Starlight,
 > 
@@ -679,7 +683,7 @@ She trotted into a clearing and slowed down, seeing Sail huddled up next to one 
 
 Sail's eyes shot wide open. She transformed into a deer and bolted into the thicket.
 
-Starlight teleported in front of her and tried to grab her, but Sail slipped past. A  failed. With Chrysalis about to get away, Starlight stood her ground, and teleported the deer back in front of her, each time she tried to run.
+Starlight teleported in front of her and tried to grab her, but Sail slipped past. With Chrysalis about to get away, Starlight stood her ground, and teleported the deer back in front of her, each time she tried to run.
 
 "Chrysalis! Please!"
 
