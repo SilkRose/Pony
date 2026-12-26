@@ -1,111 +1,117 @@
 # The Prettiest Tea Party
 
-Pinkie's clone Diane trotted over to Fluttershy and hoofed her a book. "I wrote this story about your first tea party I went to."
+Diane trotted over to Fluttershy and hoofed her a book. "Hey Flutters, wanna read this story I wrote about your first tea party I went to?"
 
-Fluttershy took the book and read the title aloud, "The Prettiest Tea Party."
+"Of course. 'The Prettiest Tea Party'? Oh, that sounds lovely."
 
-Diane blushed.
+Diane smiled. She sat down next to Fluttershy, who started to read the book aloud…
 
-Fluttershy commented, "Sounds lovely."
-
-Diane sat down next to Fluttershy as she started to read the book aloud…
-
-> I'll tell you all about the world's prettiest tea party, because I was there.
+> I'll tell you all about the world's prettiest tea party, because I was there!
 >
-> The world's prettiest tea party was set in the most beautiful picturesque setting in all of Equestria, but did this make it the prettiest tea party? No.
+> The world's prettiest tea party was set in the most beautiful picturesque setting in all of Equestria. But is that what made it the prettiest tea party? No.
 
-Fluttershy asked, "Are you talking about my backyard?"
+Fluttershy raised an eyebrow. "Are you talking about my backyard?"
 
-Diane nodded.
+Diane nodded. "Yuh-huh!"
 
-"I like my home, but the most picturesque in all of Equestria?"
+"I like my home, but… is it really the most picturesque in all of Equestria?"
 
-Diane just nodded again.
+Diane nodded again, grinning.
 
-> The world's prettiest tea party happened at the perfect time of day, but did this make it the prettiest tea party? No.
+> The world's prettiest tea party happened at the perfect time of day. But is that what made it the prettiest tea party? No.
 
-"But I always hold my tea parties at four in the afternoon."
+"I always hold my tea parties at four in the afternoon, though."
 
-"That's just the perfect time!"
+"And it's the perfect time!"
 
-> The world's prettiest tea party took place on the softest picnic blanket in Equestria, but did this make it the prettiest tea party? No.
+> The world's prettiest tea party took place on the softest picnic blanket in Equestria. But is that what made it the prettiest tea party? No.
 
 "Rarity made me that blanket."
 
-"Such a wonderful seamstress!"
+"And she's an amazing seamstress!"
 
-> The world's prettiest tea party had most elegant feather sandwiches, but did this make it the prettiest tea party? No.
+> The world's prettiest tea party had the most elegant feather sandwiches in Equestria. But is that what made it the prettiest tea party? No.
 
 "Pinkie made those for us."
 
-"Such an amazing sandwich-er."
+"And she's an amazing sandwichress!"
 
-> The world's prettiest tea party had the most cutest critters in attendance you've ever seen, but did this make it the prettiest tea party? No.
+Fluttershy giggled.
 
-"They are the cutest, I can agree with that."
+> The world's prettiest tea party had the cutest critters in attendance you've ever seen! But is that what made it the prettiest tea party? No.
+
+"They *are* the cutest. I can agree with that."
 
 "Absocutely!"
 
-> The world's prettiest tea party had the fanciest tea set anypony ever made, but did this make it the prettiest tea party? No.
+> The world's prettiest tea party had the fanciest tea set anypony ever made. But is that what made it the prettiest tea party? No.
 
-Fluttershy blushed. "My tea set was just a gift from Discord."
+"My tea set was just a gift from Discord."
 
-"An excellent gift."
+"A *fantabulous* gift."
 
-> The world's prettiest tea party had the most beautiful aroma, but did this make it the prettiest tea party? No.
+> The world's prettiest tea party had the loveliest aroma in Equestria. But is that what made it the prettiest tea party? No.
 
 "It was light and floral."
 
 "Like you!"
 
-> The world's prettiest tea party had the best tasting tea, but did this make it the prettiest tea party? No.
+Fluttershy's cheeks turned pink.
 
-"I remember that tea, it was jasmine with hints of mint and chamomile."
+> The world's prettiest tea party had the best-tasting tea in Equestria. But is that what made it the prettiest tea party? No.
 
-"It was so good!"
+"I remember that tea. Jasmine, with hints of mint and chamomile."
 
-> The world's prettiest tea party had the most wonderful company, but did this make it the prettiest tea party? Close! All of Fluttershy's friends were there, but what really made it special…
+"It was sooo good!"
 
-Fluttershy blushed harder. "I think I know where this is going…"
+> The world's prettiest tea party had the most wonderful company in Equestria. But is that what made it the prettiest tea party?
+> 
+> Close! All of Fluttershy's friends were there. But what really made it special…
 
-Diane giggled.
+"I think I know where this is going…"
 
-> The world's prettiest tea party was hosted by the prettiest mare there ever was, but did this make it the prettiest tea party? Yes, yes it did. For this tea party was hosted by Fluttershy.
+Diane grinned.
 
-"Are you sure it's me? I could have sworn it was you."
+> The world's prettiest tea party was hosted by the prettiest mare there ever was! But is that what made it the prettiest tea party? Yes! Yes, it was! For this tea party was hosted by none other than my marefriend Fluttershy.
 
-"I'm *pretty* sure."
+"Aww, Diane! You're too sweet. But, but… How can, um…" Fluttershy's blush grew. "How can I be the prettiest pony when I could have sworn it was you?"
 
-Both mares giggled at her joke.
+"Nahhhh, I'm pretty sure *you're* the prettiest."
 
-> The world's prettiest tea party was amazing, everypony had a blast, but the best possible thing happened at the world's prettiest tea party.
+Both mares giggled.
 
-"Oh, I wonder…"
+> The world's prettiest tea party was amazing! Everypony had a blast. And the best possible thing happened at the world's prettiest tea party.
+
+"Oh, I wonder what that could be."
 
 > Was the best possible thing Rarity and Rainbow announcing their relationship and sharing their first public kiss? No, but that was really cute!
 
 "I'm so happy for them."
 
-"Me too."
+"Me too!"
 
-> Was the best possible thing Twilight and Pinkie sharing their one thousandth kiss? No, but that was really cute!
+> Was the best possible thing Twilight and Pinkie sharing their one thousandth kiss? No, but that was really cute too!
 
-"It was really cute!"
+"It was! You're right, Diane."
 
-Diane nodded.
+> Was the best possible thing Fluttershy and Diane sharing their first kiss? Yes! Yes it was!
 
-> Was the best possible thing Fluttershy and Diane sharing their first kiss? Yes, yes it was!
+Fluttershy hid her red face behind her pink mane and mumbled something.
 
-"What about the thing after the kiss…"
+"What'dja say, Shy?"
 
-> Was the best possible thing also Diane asking Fluttershy out and her say yes? Yes, it also was!
+"I said, um, you know… what about the thing after the kiss?"
 
-"I see."
+> Was the best possible thing also Fluttershy saying yes when Diane asked her out? Yes, that was too!
 
-"I see a really cute mare."
+With a happy sigh, Fluttershy closed the book. "What a cute story." 
 
-Fluttershy giggled. "I don't see a mirror in front of you."
+"Only 'cuz it's about such a cute mare!" Diane stared at Fluttershy from multiple angles, and then nodded. "Yup! Definitely the cutest mare in Equestria."
 
-Diane blushed more. "I love you!"
+Fluttershy giggled. "That's funny. I don't see a mirror in front of you."
 
-Fluttershy smiled. "I love you too!"
+Both mares smiled, a rosy tint on their cheeks.
+
+"I love you, Flutters!"
+
+"I love you too, Diane."
