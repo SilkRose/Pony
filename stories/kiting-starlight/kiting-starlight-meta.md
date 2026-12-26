@@ -1,4 +1,4 @@
-# Kiting Starlight
+# [Kiting Starlight](https://www.fimfiction.net/story/597904/kiting-starlight)
 
 ## Synopsis:
 Chrysalis tries to befriend Starlight in order to destroy her.
@@ -8,7 +8,7 @@ Former Queen Chrysalis is at the end of her rope. She has one last plan to destr
 
 Luckily for her, it's a simple plan, one that involves friendship. And kites!
 
-Written for [Name] for [Jinglemas](https://www.fimfiction.net/group/213263/jinglemas) 2026.
+Written for [Shay492](https://www.fimfiction.net/user/840747/Shay492) for [Jinglemas](https://www.fimfiction.net/group/213263/jinglemas) 2026.
 
 Cover art done by [Little Tigress](https://www.fimfiction.net/user/228967/Little+Tigress).
 
