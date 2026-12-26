@@ -1,32 +1,28 @@
 # Kiting Starlight
 
-Door 116 of the Ponyville Mane-Stay Inn admitted a lone mare and slammed shut. The lock clicked. 
+The perfectly generic mare slipped into room thirteen of Ponyville's Mane-Stay Inn, locking the door behind her. 
 
 *Step 1: complete.*
 
-Her meager luggage landed with a soft thump on her meager new bed, swiftly joined by a threadbare bag of clacking coins.
+Her meager luggage landed with a soft thump atop the cheap bed, swiftly joined by a threadbare bag of clacking coins. Enough for the next few months' rent.
 
 *Hopefully that snotty stallion won't mind his bits serving a better purpose. If he needed them so badly, he should have watched them more carefully.*
 
-An emerald flash burned away her coat, leaving only black chitin. 
-
-*Those should last for at least a few months.*
-
-A sigh of relief escaped her lips as she stretched her spindly legs. Her horn bumped something. She scowled.
+Emerald flames burned away her coat, leaving only black chitin; a sigh of relief escaped her lips as she stretched her spindly legs. Her horn bumped something. She scowled.
 
 *Stupid ponies and their stupid low ceilings.*
 
 Taking stock of her room, she saw a modest reading chair, a nook that one might charitably call a kitchenette, a coffee maker, and—
 
-Her eyes locked onto an innocuous piece of art, hanging on the wall. It was an abstract painting, maybe of wind, or flowing mana; its background color was a light purple, with swirls of darker purple and teal.
+Her eyes locked onto an innocuous piece of art, hanging on the wall. An abstract painting, maybe of wind, or flowing mana; swirls of teal and purple danced across a field of light magenta.
 
 *Starlight Glimmer's* colors.
 
-Her horn flared. The painting fell in tatters, ribbons of colorful cloth decorating the floor. She laughed at the scraps. "Take that, Starlight Glimmer!"
+Her horn flared. The painting fell in tatters, ribbons of colorful canvas decorating the floor. She laughed at the scraps, "Take that, you miserable wretch!"
 
-Hearing her own voice, she paused. She checked the feelings of ponies in nearby rooms. 
+Hearing her own voice, she paused. She checked the feelings of ponies in nearby rooms.
 
-*Good, nopony heard me. Need to be quiet.* 
+*Good, nopony heard me. Need to be quiet.*
 
 Her plan was months in the making. Everything before had ended in failure, sure, but this time would be different. She was going to do what she did best: befriend her. It was a changeling’s natural element, after all. It was how they fed—how they were supposed to feed—and it’d be how Starlight would be destroyed. She would be the power source of her own undoing. It was really quite genius, Chrysalis thought.
 
