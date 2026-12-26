@@ -644,7 +644,7 @@ Which one was her true self anymore?
 
 Chrysalis tried to morph into her natural self, but the love Sail absorbed from Starlight was too powerful. Sail emerged from the flames instead. 
 
-Sail grabbed her kite—her new kite—wrote a note, and tied it to the string. Gently, the kite settled next to Starlight by the fireplace. Sail Lite kissed Starlight on the cheek and whispered, "I love you, Starlight."
+Sail grabbed her kite—her new kite—wrote a note, and tied it to the string. Gently, the kite settled next to Starlight by the fireplace. Sail Lite kissed her marefriend on the cheek and whispered, "I love you, Glimmy."
 
 As tears escaped her eyes, Sail fled into the night. 
 
