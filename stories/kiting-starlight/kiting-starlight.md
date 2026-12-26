@@ -290,9 +290,9 @@ Starlight nodded.
 
 After a few minutes of flying her kite in silence, Starlight offered the winder to Sail to fly.
 
-*Alright, here goes nothing.* Mentally preparing a ready-made excuse, Sail magically lifted the kite. It remained airborne for multiple seconds.
+_Alright, here goes nothing._ Mentally preparing a ready-made excuse, Sail took the winder and attempted to keep Starlight's kite aloft. It remained airborne for only a few seconds, before plummeting like a rock.
 
-The kite smacked into the ground. Sail strategically deployed her excuse: "Oh, wow! Your kites a lot heavier than I'm used to."
+Sail strategically deployed her excuse: "Oh, wow! Your kites a lot heavier than I'm used to."
 
 "That makes sense, *Sail Lite*."
 
@@ -354,13 +354,11 @@ Nocreature raised their hoof.
 
 Maud trotted off stage to Sail. "How'd I do?"
 
-*Boring.* "You did great."
+"Wonderful."
 
 They trotted together in silence.
 
 Of all of Starlight's friends, Maud was Sail's favorite: she didn't talk much, she liked rocks, and best of all, she didn't ask questions. Sunburst was too much of a wimp for Sail's liking. And Trixie? Trixie's love for herself could've fed half the hive, but setting that up would be a full-time project by itself. It was best to leave her be.
-
-*For now.*
 
 Starlight's office door was ajar, so the pair stepped inside.
 
@@ -408,7 +406,7 @@ Starlight asked, "Sail, how'd your morning go?"
 
 "It went well. I got up and drank a little coffee before fixing Maud's kite. It took some time, but she should be flying better than ever. Then I helped Maud with her lecture and… now I’m here. How’d yours go?"
 
-"It went well too. Twilight finally replaced the coffee machine. I still don't understand who would’ve stolen it in the first place, but it's nice to finally have coffee again in the morning,"
+"It went well too. Twilight finally replaced the coffee machine. I still don't understand who would’ve stolen it in the first place, but it's nice to finally have coffee again in the morning."
 
 Sail felt a pang of guilt for stealing from her friend. Chrysalis did her best to squash it. *I didn't steal from my friend. I stole from Twilight Sparkle.* "That's good. I hate getting up without coffee."
 
@@ -478,7 +476,7 @@ Her love for Sunburst was greater than Maud's, but as a family member.
 
 Trixie’s place in Starlight’s heart was a turbulent malestrom of conflicting feelings; just sampling it gave Chrysalis a touch of heartburn.
 
-"Then there's Twilight. I'm extremely grateful for what she's done for me, but she's more of a mentor to me." Starlight leaned forward, and whispered conspiratorially, "And, of course, she's already dating Pinkie Pie. But you didn’t hear that from me," she winked.
+"Then there's Twilight. I'm extremely grateful for what she's done for me, but she's more of a mentor to me." Starlight leaned forward, and whispered conspiratorially, "And, of course, she's already dating Pinkie Pie. But you didn’t hear that from me." She winked.
 
 Her love for Twilight was the greatest, but more out of a respect and admiration.
 
@@ -701,7 +699,7 @@ Finally, she got through to her; Chrysalis glided down into a gully, the same on
 
 The changeling stood tall, proud, glaring at her down the length of her muzzle. Her breath came out in short, rough snorts, filling the cold air with steam. She waited. 
 
-Starlight ambled towards her, head low. "Chrysalis, I… I’ve known it was you for a while now."
+Starlight ambled towards her after landing a few feet away, head low. "Chrysalis, I… I’ve known it was you for a while now."
 
 The changeling’s facade shattered. "Wh-what? *How*?"
 
