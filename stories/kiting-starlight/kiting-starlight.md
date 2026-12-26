@@ -663,7 +663,7 @@ Sail's kite was laying beside her, and it had a note. She lifted it with her mag
 > Love,  
 > Sail Lite
 
-Starlight bolted to Sail's room, but she found it empty. She slammed open the door and ran outside. The lazy snowfall had not yet filled in a set of hoofprints leading into the woods.
+Starlight bolted to Sail's room, but she found it empty. In a cyan flash, she teleported just outside the Castle's doors; the lazy evening snowfall threatened to fill in a set of hoofprints leading into the woods.
 
 Heart pounding, she galloped as fast as she could, following the tracks to the edge of the Everfree Forest. Without hesitation, she entered. The shadow of the forest hid her love's tracks, but Starlight refused to give up.
 
@@ -671,9 +671,11 @@ Something caught her attention. There—in the corner of her eye, she caught a g
 
 A loud snarl to her left nearly startled her out of her skin, but she magically blasted the surly manticore without breaking her stride. She hopped across a half-frozen stream, stepping on a sleeping cragodile’s back in her pursuit.
 
-"Sail! Get back here!"
+"Chrysalis! Get back here!"
 
-She trotted into a clearing and slowed down, seeing Sail huddled up next to one of six destroyed tree stumps.
+Starlight had known. She'd known for months, but she didn't care. She loved Sail, and wanted to give Chrysalis another chance, like she was given.
+
+She makes it to a clearing where Sail is huddled up next to one of six destroyed tree stumps.
 
 "Chrysalis, please! I just want to talk!"
 
@@ -683,7 +685,7 @@ Starlight teleported in front of her and tried to grab her, but Sail slipped pas
 
 "Chrysalis! Please!"
 
-Transforming into a falcon, Chrysalis took to the air.
+Chrysalis transformed into a falcon and took to the air. She flew fast, trying to put distance between them. Starlight levitated herself and kept up with her effortlessly.
 
 "I love you, Chrysalis!"
 
