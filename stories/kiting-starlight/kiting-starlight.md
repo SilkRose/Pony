@@ -737,7 +737,7 @@ Silence fell for a moment.
 
 "I *failed*."
 
-"Hey, who *hasn’t* tried to take over Equestria?" Starlight chuckled weakly. You’re in good company."
+"Hey, who *hasn’t* tried to take over Equestria?" Starlight chuckled weakly. "You’re in good company."
 
 "How do I know you're not just saying that so I'll come back and pretend to be your marefriend again?"
 
