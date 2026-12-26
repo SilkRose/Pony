@@ -6,7 +6,7 @@ The perfectly generic mare slipped into room thirteen of Ponyville's Mane-Stay I
 
 Her meager luggage landed with a soft thump atop the cheap bed, swiftly joined by a threadbare bag of clacking coins. Enough for the next few months' rent.
 
-*Hopefully that snotty stallion won't mind his bits serving a better purpose. If he needed them so badly, he should have watched them more carefully.*
+*Hopefully that snooty stallion won't mind his bits serving a better purpose. If he needed them so badly, he should have watched them more carefully.*
 
 Emerald flames burned away her coat, leaving only black chitin; a sigh of relief escaped her lips as she stretched her spindly legs. Her horn bumped something. She scowled.
 
@@ -46,7 +46,7 @@ Sail replied, "That I am. Name’s Sail Lite. You?"
 
 Sail’s ears perked up at the last one. "I like flying kites. My cutie mark is even a kite."
 
-Pinkie thought for a moment. "Oo, Starlight likes to fly kites!"
+Pinkie thought for a moment. "Oh, Starlight likes to fly kites!"
 
 "Do you know where I might find this Starlight at this time?"
 
@@ -82,9 +82,9 @@ Her efforts at practice had paid off. She made it past the first sentence withou
 
 "What'cha been flying lately? I mostly just fly my little ole diamond kite."
 
-It suddenly dawned on Chrysalis that she knew absolutely nothing about kites. There hadn’t been much room for them, deep within the Hive. Why hadn’t she picked something simple? Something like geology, arcane power, or world domination? *Too late now.* "I brought a diamond kite with me, too," she bluffed, "but I’m planning on building something bigger once I get set up."
+It suddenly dawned on Chrysalis that she knew absolutely nothing about kites. There hadn’t been much room for them, deep within the Hive. Why hadn’t Starlight liked something simpler? Something like geology, arcane power, or world domination? "I brought a diamond kite with me, too," she bluffed, "but I’m planning on building something bigger once I get set up."
 
-"That sounds-"
+"That sounds–"
 
 A knock on the door interrupted Starlight. "Sorry, Sail, one second." Her horn glowed. The door opened. "Who is it?"
 
@@ -114,7 +114,9 @@ Luckily for Sail, a student found her. Unluckily for Chrysalis, *that* student f
 
 "My name's Ocellus! What's yours?"
 
-*As if I don’t know you. As if I don’t know the changeling I personally raised, from a hatchling, into the fine young drone before me.* "Sail Lite. It's nice to meet you, Ocellus. You're a… changeling, right?"
+*As if I don’t know you. As if I don’t know the changeling I personally raised, from a hatchling, into the fine young drone before me.*
+
+"Sail Lite. It's nice to meet you, Ocellus. You're a… changeling, right?"
 
 "Yes."
 
@@ -268,7 +270,7 @@ Starlight blushed a little. "Thank you."
 
 "Huh, that's an interesting observation. I never thought of that."
 
-*Did I go too far? Hm. Let's try again.* "Do you know any fun facts about kites?"
+"Do you know any fun facts about kites?"
 
 "I sure do! Did you know that the Wonderbolts maintain a fleet of thousands of kites? They mostly use them in conjunction with the Weather Factory for meteorology, remote sensing, that sort of thing. Rainbow Dash told me about it, once."
 
@@ -312,7 +314,7 @@ Sail paced around her room. Her kite hung on the wall, replacing the Starlight-t
 
 Chrysalis had been spending more and more time as Sail, even in private. It was *practical*, as getting caught out of disguise would ruin her plan. Yet as the time passed, she hated it less and less. She even sometimes slept as Sail, outside of her cocoon.
 
-*What's with the ponies in this town? Making us all wake up this early is a far worse crime than anything I've done.*
+*What's with the ponies in this town? Making us all wake up this early is a far worse crime than anything I've ever done.*
 
 A much fancier and faster coffee machine whirred on her table. She mentally patted herself on the back for stealing such a useful device from the teacher's lounge.
 
@@ -675,7 +677,7 @@ A loud snarl to her left nearly startled her out of her skin, but she magically 
 
 Starlight had known. She'd known for months, but she didn't care. She loved Sail, and wanted to give Chrysalis another chance, like she was given.
 
-She makes it to a clearing where Sail is huddled up next to one of six destroyed tree stumps.
+She made it to a clearing where Sail was huddled up next to one of six destroyed tree stumps.
 
 "Chrysalis, please! I just want to talk!"
 
