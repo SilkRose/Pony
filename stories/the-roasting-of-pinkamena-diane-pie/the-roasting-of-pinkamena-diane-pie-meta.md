@@ -55,30 +55,20 @@ Pinkie Pie is roasted by her friends and family.
 
 ### Undecided:
 - That's enough about the pony I want to kiss, let's talk about the pony that wants to kiss me.
-- I once tried to tell a joke to Pinkie. I asked her, 'what's the difference between a cake and a filly?' I was going to have a snark reply about how sweet one is, but she responded "52,000 calories."
-- Pinkie Pie is unreasonably good at everything she does. I'd love to see her enter a productive member of society contest.
-- Helium is a scarce resource in Equestria now and I'm pretty sure the number one reason why is Pinkie Pie.
-- Have any of you seen the photo of Pinkie dancing in the punch bowl while wearing a lamp shade on her head? Pinkie has a problem, and it's the fact the punch tasted better after she danced in it.
-- Pinkie's favorite book is a coloring book.
 - Pinkie Pie has too much confetti, I literally saw her sneeze confetti one time. I'd hate to see what comes out of the other end.
-- I can count the number of times she's helped save Equestria, but she can't.
 - She's got no personal vendettas, but she will use up all of your personal space.
-- She's got friends for days, but patience for seconds.
 - We're here to celebrate Pinkie Pie, so let me tell you in rapid fire about this vapid pyre. (Potential starting monologue?)
 - She don't mind coming in second as long as everypony is smiling. She loves to make you smile, but all the while she'll make a file on everything you love, hate, and everything in between. She won't stop at nothing to make you grin, she'll let you win, take a pin, or even wait a min. (Continued monologue?)
-- I asked Pinkie Pie how many digits of Pi she knew and she said, "Well, I have four hooves."
 - Pinkie Pie loves to make ponies smile, but what if making ponies frown makes me smile?
-- One time I saw Pinkie break into a bunch of little pieces. I did what anypony else would do, I went and got me a piece of the Pie. I grabbed her tail, I needed a new pillow.
 - Pinkie Pie is in a special interest group, as in she is the special interest of our friend group.
-- I don't think Pinkie is very good with social cues, last time I brought them up she started standing in line.
-- Pinkie Pie is one of the few ponies that kept their childlike wonder into adulthood, and I figured out where the line stops for her excitement. It's taxes, not even Pinkie likes to do taxes.
-- Everypony just assumes her favorite color is pink. Has anyone bothered to actually ask her? What do we do if it's green, or blue?
 - 
 
 ### Twilight:
 - If Pinkie stopped eating cake, I think the price of sugar would drop fifty percent overnight.
 - Pinkie Pie has either never drank coffee in her life, or drinks twelve cups a day, and I'm not sure which is more concerning.
 - I don't think I've ever seen Pinkie sit still for more than five seconds. The first time I saw her asleep, I had to check for a pulse.
+- Helium is a scarce resource in Equestria now and I'm pretty sure the number one reason why is Pinkie Pie.
+- I asked Pinkie Pie how many digits of Pi she knew and she said, "Well, I have four hooves." Pinkie could clap back, "We're odd-toed ungulates, Twilight, we only have four digits!"
 - 
 
 ### Rarity:
@@ -86,13 +76,17 @@ Pinkie Pie is roasted by her friends and family.
 - I heard that her mane and tail taste like cotton candy, while I have never been brazen enough to try, it at least explains where Gummy gets his nutrition. I don't think I've ever seen her feed him.
 - After making the dresses for the Gala, I'm surprised I haven't had to do any repairs. I would've thought Pinkie would try to eat the fake candy stitched into her dress at least twice by now.
 - You ever slept in the same bed as Pinkie, I did once. She started moving around a bunch, here I thought she was trying to cuddle. Turns out it was a Pinkie Sense and a book fell on my head.
-- 
+- Pinkie Pie is unreasonably good at everything she does. I'd love to see her enter a productive member of society contest.
+- I don't think Pinkie is very good with social cues, last time I brought them up she started standing in line.
+- Pinkie Pie is one of the few ponies that kept their childlike wonder into adulthood, and I figured out where the line stops for her excitement. It's taxes, not even Pinkie likes to do taxes.
 
 ### Rainbow:
 - Pinkie, I know you have random stashes across Ponyville and Equestria. What I want to know is do you have an insulin stash ready for when the diabetes hits?
 - Pinkie, does your Pinkie Sense ever go off at the wrong time? Ever just hanging with your special somepony and get a doozy right as they set in to hold your hoof.
 - Some ponies might say Pinkie is a better fit for the Princess of Friendship, but I have to disagree, she's enough trouble already without wings and a horn.
 - Pinkie has a secret party planning cave with folders of information of everypony in town, so she can plan the perfect party for each pony. I want to know, though, does she have a folder for herself? And can I see it?
+- I can count the number of times she's helped save Equestria, but she can't.
+- Pinkie's favorite book is a coloring book.
 - 
 
 ### Fluttershy:
@@ -109,6 +103,7 @@ Each of her jokes is written by a different pet.
 - Pinkie will throw a party for any celebration, and I mean any. If you so much as sneeze wrong, she's liable to throw you a party for it.
 - Pinkie will make friends with anypony, I swear. Once I saw her befriending a bush. (Pinkie replies, "That bush has a name!")
 - Pinkie has no concept of personal space. If she hasn't hugged you within five seconds of meeting her, she suspects something of you.
+- She's got friends for days, but patience for seconds.
 - 
 
 ### Limestone:
@@ -119,17 +114,22 @@ Each of her jokes is written by a different pet.
 ### Marble (said aloud by Maud):
 - Being Pinkie's twin sister can be hard. Especially when she does all the talking for you. Particularly when she doesn't stop talking ever. Specifically, when she has to ask your crush out for you.
 - Everyone assumes the reason Pinkie is the older twin is because she wanted to make new friends, only having Marble for the past nine months. But, the real reason why Pinkie is the older twin is, Marble pushed her out first so she could enjoy a few minutes of peace and quiet.
+- Everypony just assumes her favorite color is pink. Has anyone bothered to actually ask her? What do we do if it's green, or blue?
 - 
 
 ### Maud:
 - My sister sparkles as brightly as a freshly excavated chunk of golden pyrite. She bears the same mindset as well, namely, not to be taken seriously.
 - I tried to study a rare formation of naturally occurring pink calcium sulfate I found when we were younger, but I didn't get very far before Pinkie had used it to draw a series of numbers and boxes on the road to our farm. One could say it left me hopping mad.
+- I once tried to tell a joke to Pinkie. I asked her, 'what's the difference between a cake and a filly?' I was going to have a snark reply about how sweet one is, but she responded "52,000 calories."
+- And I'm the one who does stand-up.
 - 
 
 ### Spike:
 - I know ponies tend to burst into song a lot, but Pinkie takes it to a whole new level. I don't think she's gone a day since I met her without her randomly singing a song about something barely related to what was going on. It's almost like it's a legal requirement. Quick, burst into song if you need help.
 - Pinkie is the type of pony to remember everypony's birthday in town, but forget her own.
 - Twilight schedules everything in her life. She has "Panic Attack" on her calendar for tomorrow.
+- Have any of you seen the photo of Pinkie dancing in the punch bowl while wearing a lamp shade on her head? Pinkie has a problem, and it's the fact the punch tasted better after she danced in it.
+- One time I saw Pinkie break into a bunch of little pieces. I did what anypony else would do, I went and got me a piece of the Pie. I grabbed her tail, I needed a new pillow.
 - 
 
 ### Starlight:
