@@ -162,7 +162,7 @@ Sunset wordlessly accepted, drawing Pinkie towards her. "Thank you," she murmure
 
 Pinkie perked up, breaking from the hug. "Sunset, that's it!” she cried, “I know how to beat the game." Without another word Pinkie picked up her controller and shoved Sunset's own into her hands.
 
-Sunset started up yet another game—but this time, Pinkie started helping Sunset build her nest before ever trying to work on her own. And it was working! They each took turns gathering and defending. Pinkie brought back materials while Sunset scared off anything that tried to get them. After only five minutes Sunset's nest was completed ,and they moved onto Pinkie's. Another five minutes, and they had actually beat the first level.
+Sunset started up yet another game—but this time, Pinkie started helping Sunset build her nest before ever trying to work on her own. And it was working! They each took turns gathering and defending. Pinkie brought back materials while Sunset scared off anything that tried to get them. After only five minutes Sunset's nest was completed, and they moved onto Pinkie's. Another five minutes, and they had actually beat the first level.
 
 Sunset shouted, "We did it!"
 
