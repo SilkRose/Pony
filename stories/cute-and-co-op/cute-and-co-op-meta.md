@@ -1,4 +1,4 @@
-# Cute & Co-op
+# [Cute & Co-op](https://www.fimfiction.net/story/597942/cute-co-op)
 
 ## Synopsis:
 Sunset doesn't seem to like the gift Pinkie got her so Pinkie goes over to help her beat the game.
