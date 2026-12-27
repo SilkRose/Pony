@@ -80,7 +80,7 @@ Pinkie frowned. "Why is it so hard?"
 
 "I don't know!"
 
-Sunset ate the last of the cookies, before Pinkie could polish them off all by herself. “These are so dang good…” she mumbled, glad to have something other than the game to focus on.
+Sunset ate the last of the cookies, before Pinkie could polish them off all by herself. "These are so dang good…" she mumbled, glad to have something other than the game to focus on.
 
 "Oh, by the way! Thank you for helping with the souffle, Rarity loved it."
 
@@ -90,7 +90,7 @@ Pinkie ate a slice of pizza before they tried their next attempt.
 
 This time, things somehow went worse than their first. Neither of them made it past thirty percent on their nests. They even tried new strategies like focusing on one material over the others. The first attempt had frustrated Sunset from her past experience, while this attempt frustrated both of them. After an hour of trying again, they decided to take another break.
 
-“What? That’s so unfair!” Pinkie cried.
+"What? That’s so unfair!" Pinkie cried.
 
 Sunset put her controller down. "I need to take a bathroom break," she said before leaving the couch.
 
@@ -122,7 +122,7 @@ Pinkie nodded and forgot about her phone.
 
 The fourth attempt was the most frustrating. They barely made it past ten percent on either of their nests. Pinkie had remained composed throughout all of their attempts, while Sunset was about to crash out on this stupid little game. They decided to take another break as it was getting close to two in the morning.
 
-“I am tired! Of these-” Sunset tried to censor herself, “-goshdarn snakes! In this goshdarn meadow!”
+"I am tired! Of these-" Sunset tried to censor herself, "-goshdarn snakes! In this goshdarn meadow!"
 
 After four hours, three rage sessions, two bathroom breaks, and a partridge in a pear tree, the two gamers had gotten precisely *nowhere*.
 
@@ -160,7 +160,7 @@ Pinkie blushed. "That's fine with me. I'll always be there for you. I want to bu
 
 Sunset wordlessly accepted, drawing Pinkie towards her. "Thank you," she murmured over Pinkie's shoulder.
 
-Pinkie perked up, breaking from the hug. "Sunset, that's it!” she cried, “I know how to beat the game." Without another word, Pinkie picked up her controller and shoved Sunset's own into her hands.
+Pinkie perked up, breaking from the hug. "Sunset, that's it!" she cried, "I know how to beat the game." Without another word, Pinkie picked up her controller and shoved Sunset's own into her hands.
 
 Sunset started up yet another game—but this time, Pinkie started helping Sunset build her nest before ever trying to work on her own. And it was working! They each took turns gathering and defending. Pinkie brought back materials while Sunset scared off anything that tried to get them. After only five minutes Sunset's nest was completed, and they moved onto Pinkie's. Another five minutes, and they had actually beat the first level.
 
@@ -196,7 +196,7 @@ The world shifted one last time to show Pinkie dancing in her kitchen from earli
 
 Her past self was speaking directly to Sunset.
 
-"I... I love you, Sunny. I know I've been too afraid to say it, but not anymore!” She started to blush; her voice started off with a waver, but grew stronger and steadier with each word. "I love you, Sunset! I know you haven't been acting normal lately, and that’s got me worried. Because I care about you! I need to tell you, whatever it is, I'll be here for you! I'll be *there* for you, always." Past Pinkie pointed right at present Pinkie. "I don't know why this game is giving you so much trouble, but I'm sure we can beat it together! I know we can, because I know you. You never give up." Her face practically glowed. "And I'll never give up on you!" She finished staring directly at Sunset. "Sunny, will you go out with me?"
+"I... I love you, Sunny. I know I've been too afraid to say it, but not anymore!" She started to blush; her voice started off with a waver, but grew stronger and steadier with each word. "I love you, Sunset! I know you haven't been acting normal lately, and that’s got me worried. Because I care about you! I need to tell you, whatever it is, I'll be here for you! I'll be *there* for you, always." Past Pinkie pointed right at present Pinkie. "I don't know why this game is giving you so much trouble, but I'm sure we can beat it together! I know we can, because I know you. You never give up." Her face practically glowed. "And I'll never give up on you!" She finished staring directly at Sunset. "Sunny, will you go out with me?"
 
 The memory ended, past Pinkie faded, and Sunset found herself looking at her friend, heart laid bare, as she waited for her answer.
 
