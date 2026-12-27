@@ -1,6 +1,6 @@
 # Cute & Co-op
 
-Pinkie Pie stared down at her phone. Sunset had seen her last message, but hadn't responded in the eternity of the last ten minutes. Pinkie was starting to get worried. She retyped her same message and sent it again, rationalizing that Sunset must’ve forgotten to reply.
+Pinkie Pie stared down at her phone. Sunset had seen her last message, but hadn't responded in the eternity of the last ten minutes. Pinkie was starting to get worried. She retyped her same message and sent it again, rationalizing that Sunset must've forgotten to reply.
 
 > How's your new game going?
 
@@ -36,7 +36,7 @@ When it was all said and done, she had an absolute smorgasbord for Sunset and he
 
 It was late at night and the snow was still falling. She had to be careful or all her hard work would go flying in the air. Sunset's place was a half hour away, so she started heading towards the city center.
 
-The first leg of the journey was uneventful, all she had to do was not slip. The second leg near the start of the city proper is where she ran into something. It was a stray dog that looked hungry. Pinkie knew she couldn't leave without giving the good boy a treat, so she rummaged though her food and decided the most appropriate thing for a dog was a slice of Sunset’s pizza. Pinkie figured it was fine, Sunset never could finish an entire box in one sitting. 
+The first leg of the journey was uneventful, all she had to do was not slip. The second leg near the start of the city proper is where she ran into something. It was a stray dog that looked hungry. Pinkie knew she couldn't leave without giving the good boy a treat, so she rummaged though her food and decided the most appropriate thing for a dog was a slice of Sunset's pizza. Pinkie figured it was fine, Sunset never could finish an entire box in one sitting. 
 
 The rest of the trek was as uneventful as the first leg. She knocked on Sunset's door and waited for her to answer, her iconic Pinkie Pie smile beaming. It wasn't very long until the door opened.
 
@@ -90,7 +90,7 @@ Pinkie ate a slice of pizza before they tried their next attempt.
 
 This time, things somehow went worse than their first. Neither of them made it past thirty percent on their nests. They even tried new strategies like focusing on one material over the others. The first attempt had frustrated Sunset from her past experience, while this attempt frustrated both of them. After an hour of trying again, they decided to take another break.
 
-"What? That’s so unfair!" Pinkie cried.
+"What? That's so unfair!" Pinkie cried.
 
 Sunset put her controller down. "I need to take a bathroom break," she said before leaving the couch.
 
@@ -104,7 +104,7 @@ Pinkie ate another two slices of pizza while she waited for Sunset to return.
 
 Sunset got back, opened her own pizza box, then cocked her head. "Did you eat some of my pizza already?" she asked.
 
-Pinkie choked down a mouthful of hot, cheesy goodness, then replied, "I met a hungry dog on my way here. Figured you wouldn’t mind."
+Pinkie choked down a mouthful of hot, cheesy goodness, then replied, "I met a hungry dog on my way here. Figured you wouldn't mind."
 
 Sunset giggled, "Really? Alright, well, it went to a good cause." She chowed down, the game session working up her appetite. 
 
@@ -150,11 +150,11 @@ But Sunset didn't let go.
 
 So neither did Pinkie. They both relaxed—just existed together.
 
-"I've been doing a lot of thinking lately, and I don't like where it’s lead me to…"
+"I've been doing a lot of thinking lately, and I don't like where it's lead me to…"
 
 "What's on your mind? I'm here for you…"
 
-"We're about to graduate in just a few months… and I'm afraid that we’re all going to drift apart. Twilight's going to some big fancy college. Rainbow's got a sports scholarship. Rarity has her dreams of making it in Manehatten. I... don't actually know what Fluttershy’s going to do. Applejack at least isn't going anywhere. And you–"
+"We're about to graduate in just a few months… and I'm afraid that we're all going to drift apart. Twilight's going to some big fancy college. Rainbow's got a sports scholarship. Rarity has her dreams of making it in Manehatten. I… don't actually know what Fluttershy's going to do. Applejack at least isn't going anywhere. And you–"
 
 Pinkie squeezed Sunset's hand. "I'm not going anywhere. I want to go where you go."
 
@@ -200,15 +200,15 @@ The world shifted one last time to show Pinkie dancing in her kitchen from earli
 
 Her past self was speaking directly to Sunset.
 
-"I... I love you, Sunny. I know I've been too afraid to say it, but not anymore!" She started to blush; her voice started off with a waver, but grew stronger and steadier with each word. "I love you, Sunset! I know you haven't been acting normal lately, and that’s got me worried. Because I care about you! I need to tell you, whatever it is, I'll be here for you! I'll be *there* for you, always." Past Pinkie pointed right at present Pinkie. "I don't know why this game is giving you so much trouble, but I'm sure we can beat it together! I know we can, because I know you. You never give up." Her face practically glowed. "And I'll never give up on you!" She finished staring directly at Sunset. "Sunny, will you go out with me?"
+"I… I love you, Sunny. I know I've been too afraid to say it, but not anymore!" She started to blush; her voice started off with a waver, but grew stronger and steadier with each word. "I love you, Sunset! I know you haven't been acting normal lately, and that's got me worried. Because I care about you! I need to tell you, whatever it is, I'll be here for you! I'll be *there* for you, always." Past Pinkie pointed right at present Pinkie. "I don't know why this game is giving you so much trouble, but I'm sure we can beat it together! I know we can, because I know you. You never give up." Her face practically glowed. "And I'll never give up on you!" She finished staring directly at Sunset. "Sunny, will you go out with me?"
 
 The memory ended, past Pinkie faded, and Sunset found herself looking at her friend, heart laid bare, as she waited for her answer.
 
 As if there was any doubt in her own heart. "Yes! Yes, I'd love to go out with you."
 
-Sunset found herself *bowled off her feet* by Pinkie’s tackle-hug; she let out a half-laugh, half-cough, then wrapped her arms around her.
+Sunset found herself *bowled off her feet* by Pinkie's tackle-hug; she let out a half-laugh, half-cough, then wrapped her arms around her.
 
-They gazed into each others’ eyes for a minute before they leaned forward and shared their first kiss. It was everything either of them thought it would be. Passionate and exciting.
+They gazed into each others' eyes for a minute before they leaned forward and shared their first kiss. It was everything either of them thought it would be. Passionate and exciting.
 
 After it was over, Pinkie murmured, "I love you, Sunny. With all my heart."
 
