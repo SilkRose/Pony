@@ -102,7 +102,11 @@ Sunset's phone still laying on the table buzzed a few seconds later as Pinkie sm
 
 Pinkie ate another two slices of pizza while she waited for Sunset to return.
 
-Sunset got back and chowed down on more of her own pizza while they relaxed.
+Sunset got back, opened her own pizza box, then cocked her head. "Did you eat some of my pizza already?" she asked.
+
+Pinkie choked down a mouthful of hot, cheesy goodness, then replied, "I met a hungry dog on my way here. Figured you wouldn’t mind."
+
+Sunset giggled, "Really? Alright, well, it went to a good cause." She chowed down, the game session working up her appetite. 
 
 After they finished eating, Pinkie turned to Sunset. "You ready to build these nests?"
 
