@@ -1,6 +1,6 @@
 # Fly
 
-Twilight levitated the next book in her shimmering aura. It was a small rectangular hardback with a black cover, and the title '*Fly'* was written in a golden cursive font. Its appearance oozed luxury, but, everypony knows what they say about books and covers.
+Twilight levitated the next book in her shimmering aura. It was a small rectangular hardback with a black cover, and the title *Fly* was written in a golden cursive font. Its appearance oozed luxury, but, everypony knows what they say about books and covers.
 
 "Fly?" exclaimed Rainbow Dash when she saw the title. "Will it be about flying? If it is, Twilight, you know I'm gonna nitpick it."
 
@@ -14,7 +14,7 @@ Twilight levitated the next book in her shimmering aura. It was a small rectangu
 
 "Mhm," Fluttershy agreed, "The one where we went to Aldi was… odd… What even is an 'Aldi?'"
 
-"Everypony ready?" Twilight announced, "let's see what *'Fly'* is all about!"
+"Everypony ready?" Twilight announced, "Let's see what *'Fly'* is all about!"
 
 <p align="center">—🪰—</p>
 
@@ -62,7 +62,7 @@ With a horrid THWACK, Twilight realised the error of her blind rage. She had sla
 
 "Yeah, this is a little… mean spirited?" Twilight scanned the next few pages. "Next the fly heads to Sugarcube Corner… looks like I spill salt in Pinkie's pancake mix. Rainbow Dash gets electrocuted, Rarity gets sprayed with fly spray…"
 
-"Oh, darling, this is horrid!" Rarity clutched her none-existant pearls. Well, they did exist, and they were glamorous, but this wasn't a special occasion.
+"Oh, darling, this is horrid!" Rarity clutched her none-existent pearls. Well, they did exist, and they were glamorous, but this wasn't a special occasion.
 
 "Let me skip to the end… It looks like I've invented an energy cannon to kill the fly…"
 
@@ -74,7 +74,7 @@ I know what you're thinking: four thirds? Well, that's what happens when you're 
 
 And, let us consider this poor fly. The bright, electrifying purple light reflected in its compound eyes. This poor innocent creature. All it did was wind up a pretty, purple pony princess for fun. Yes, dear reader, it is true. The fly enjoyed watching all the chaos unfold. But did it really deserve to be reduced to dust, nay atoms, NAY quantum particles over that?
 
-Then, dashing in from stage right, came dead Fluttershy. She placed herself between the fly and the enraged Twilight, and said, "WAIT! This poor fly… All he's done is be a bit silly. A bit wacky. Are those the charges?"
+Then, dashing in from stage right, came Fluttershy. She placed herself between the fly and the enraged Twilight, and said, "WAIT! This poor fly… All he's done is be a bit silly. A bit wacky. Are those the charges?"
 
 Twilight grit her hayburger-munching teeth and lowered the cannon. "Fluttershy, this fly is sentient, malicious, and a genuine threat to Equestrian security."
 
@@ -98,7 +98,7 @@ Twilight looked as unimpressed as she'd ever looked. "A tiring, mean-spirited wo
 
 "Yeah… Who…?" Twilight turned the page, and there, written in fifty point bold italic text, was the culprit's name, waiting for all to see…
 
-<span style="font-size: 50;"><b><i>By Discord.</i></b></span>
+<span style="font-size: 50pt;"><b><i>By Discord.</i></b></span>
 
 Nopony even flinched at the revelation.
 
