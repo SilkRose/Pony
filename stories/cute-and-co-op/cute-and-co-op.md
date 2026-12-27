@@ -1,6 +1,6 @@
 # Cute & Co-op
 
-Pinkie Pie stared down at her phone. Sunset had seen her last message, but hasn't responded in the eternity of the last ten minutes. Pinkie was starting to get worried. She retyped her same message and sent it again, rationalizing that Sunset must’ve forgotten to reply.
+Pinkie Pie stared down at her phone. Sunset had seen her last message, but hadn't responded in the eternity of the last ten minutes. Pinkie was starting to get worried. She retyped her same message and sent it again, rationalizing that Sunset must’ve forgotten to reply.
 
 > How's your new game going?
 
@@ -8,7 +8,7 @@ This time she got a reply after only a moment.
 
 > on the title screen
 
-This confused Pinkie. It's been almost a week since they did their group gift exchange at the mall. Why would Sunset not have beaten it by now? Did Sunset not like the game she got her? She decided to ask.
+This confused Pinkie. It'd been almost a week since they did their group gift exchange at the mall. Why would Sunset not have beaten it by now? Did Sunset not like the game she got her? She decided to ask.
 
 > You don't like it?
 
@@ -22,7 +22,7 @@ She got three messages in response.
 
 She remembered watching Sunset's stream with Fluttershy where they played the first game in the series: That Squirrel Game. Pinkie had gotten her the sequel, That Squirrel Game II. It was Hearth's Warming Eve, so being busy made a lot of sense. What intrigued Pinkie was the last message.
 
-She thought about if there way anything she could do for her friend… then it hit her. A controller for the same game system Sunset played on fell right into her lap.
+She thought about if there was anything she could do for her friend… then it hit her. A controller for the same game system Sunset played on fell right into her lap.
 
 *I can go help Sunset beat the game!*
 
@@ -56,7 +56,7 @@ Sunset smiled. "Well, thank you."
 
 Pinkie hugged Sunset. "You're welcome!"
 
-After the hug they sat down on Sunset's couch where she handed Pinkie a controller.
+After the hug, they sat down on Sunset's couch where she handed Pinkie a controller.
 
 "Have you ever played this game?"
 
@@ -72,7 +72,7 @@ Pinkie nodded as she scarfed down her fifth chocolate chip cookie.
 
 Sunset hit play as Pinkie picked up her controller. They were sharing the same map, but they each had to build their own nest. They had to gather moss, sticks, and other building materials for their nests, but the amount of materials was the same for single player and co-op. Birds kept swooping down from off screen, snakes popped out of the grass, and the whole field was littered with snapping rat traps.
 
-To put it simply, this game seemed to be designed to be as frustrating as possible. Luckily for Sunset, Pinkie was there. They played for over an hour, but only one of them managed to make it past fifty percent construction on their nest, before they ran out of time.
+To put it simply, this game seemed to be designed to be as frustrating as possible. Luckily for Sunset, Pinkie was there. They played for over an hour, but only one of them managed to make it past fifty percent construction on their nest before they ran out of time.
 
 "URRRGH! See what I mean?" Sunset shouted, letting her controller drop with a *clonk*.
 
@@ -136,7 +136,7 @@ Both girls laughed together.
 
 Sunset sighed and set her controller down on the coffee table. "I just don't know how we're going to beat this game…"
 
-Pinkie moved the pear tree to the floor and set her controller down to. She checked her phone and blushed when she saw Sunset's message.
+Pinkie moved the pear tree to the floor and set her controller down too. She checked her phone and blushed when she saw Sunset's message.
 
 She leaned back and played it cool, offering her hand to Sunset to hold. Sunset took it.
 
@@ -150,7 +150,7 @@ So neither did Pinkie. They both relaxed—just existed together.
 
 "What's on your mind? I'm here for you…"
 
-"We're about to graduate in just a few months… and I'm afraid that we’re all going to drift apart. Twilight going to some big fancy college. Rainbow's got a sports scholarship. Rarity has her dreams of making it in Manehatten. I... don't actually know what Fluttershy’s going to do. Applejack at least isn't going anywhere. And you–"
+"We're about to graduate in just a few months… and I'm afraid that we’re all going to drift apart. Twilight's going to some big fancy college. Rainbow's got a sports scholarship. Rarity has her dreams of making it in Manehatten. I... don't actually know what Fluttershy’s going to do. Applejack at least isn't going anywhere. And you–"
 
 Pinkie squeezed Sunset's hand. "I'm not going anywhere. I want to go where you go."
 
@@ -160,7 +160,7 @@ Pinkie blushed. "That's fine with me. I'll always be there for you. I want to bu
 
 Sunset wordlessly accepted, drawing Pinkie towards her. "Thank you," she murmured over Pinkie's shoulder.
 
-Pinkie perked up, breaking from the hug. "Sunset, that's it!” she cried, “I know how to beat the game." Without another word Pinkie picked up her controller and shoved Sunset's own into her hands.
+Pinkie perked up, breaking from the hug. "Sunset, that's it!” she cried, “I know how to beat the game." Without another word, Pinkie picked up her controller and shoved Sunset's own into her hands.
 
 Sunset started up yet another game—but this time, Pinkie started helping Sunset build her nest before ever trying to work on her own. And it was working! They each took turns gathering and defending. Pinkie brought back materials while Sunset scared off anything that tried to get them. After only five minutes Sunset's nest was completed, and they moved onto Pinkie's. Another five minutes, and they had actually beat the first level.
 
@@ -198,13 +198,13 @@ Her past self was speaking directly to Sunset.
 
 "I... I love you, Sunny. I know I've been too afraid to say it, but not anymore!” She started to blush; her voice started off with a waver, but grew stronger and steadier with each word. "I love you, Sunset! I know you haven't been acting normal lately, and that’s got me worried. Because I care about you! I need to tell you, whatever it is, I'll be here for you! I'll be *there* for you, always." Past Pinkie pointed right at present Pinkie. "I don't know why this game is giving you so much trouble, but I'm sure we can beat it together! I know we can, because I know you. You never give up." Her face practically glowed. "And I'll never give up on you!" She finished staring directly at Sunset. "Sunny, will you go out with me?"
 
-The memory ended, past Pinkie fade, and Sunset found herself looking at her friend, heart laid bare, as she waited for her answer.
+The memory ended, past Pinkie faded, and Sunset found herself looking at her friend, heart laid bare, as she waited for her answer.
 
 As if there was any doubt in her own heart. "Yes! Yes, I'd love to go out with you."
 
 Sunset found herself *bowled off her feet* by Pinkie’s tackle-hug; she let out a half-laugh, half-cough, then wrapped her arms around her.
 
-They gazed into each others’ eyes for a minute, before they leaned forward and shared their first kiss. It was everything either of them thought it would be. Passionate and exciting.
+They gazed into each others’ eyes for a minute before they leaned forward and shared their first kiss. It was everything either of them thought it would be. Passionate and exciting.
 
 After it was over, Pinkie murmured, "I love you, Sunny. With all my heart."
 
