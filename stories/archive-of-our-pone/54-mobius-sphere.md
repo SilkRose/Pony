@@ -1,6 +1,6 @@
 # Mobius Sphere
 
-The story in question did not resemble a book at all; more accurately, it bore the attributes of a young filly's paper mache bust of the globe for a school project. As Pinkie lifted the paper sphere with her forelegs and tossed it to herself, watching it twirl like a homemade Atlas, the countless mazes of tiny words layered in a grid all around it became a veritable zoetrope of language, crawling like little black earthworms along a white earth. By the time she caught it in her hooves again, her eyes were still revolving rapidly in her sockets, and she needed to set a hoof on her temple to stop them.
+The book in question did not resemble a book at all; more accurately, it bore the attributes of a young filly's paper mache bust of the globe for a school project. As Pinkie lifted the paper sphere with her forelegs and tossed it to herself, watching it twirl like a homemade Atlas, the countless mazes of tiny words layered in a grid all around it became a veritable zoetrope of language, crawling like little black earthworms along a white earth. By the time she caught it in her hooves again, her eyes were still revolving rapidly in her sockets, and she needed to set a hoof on her temple to stop them.
 
 "I don't even… Know where to *begin* with this one, dear." Rarity's own hoof ran through her hair, attempting to calm herself. "This is not a 'book'. This is a *thesaurus* which is attempting to eat itself."
 
@@ -34,19 +34,19 @@ Twilight was beginning to get it, but it still didn't sit well with her.
 
 "But they can't all make sense." Twilight went back to the first word- It. This time, she kept restarting the sentence, using that first word as an anchor point to launch all future sentences off of.
 
-> **It** was a beautiful day in Equestria
+> **It was a beautiful day in** Equestria
 >
-> **It** was a beautiful day in the middle of spring
+> **It was a beautiful day in** the middle of spring
 >
-> **It** was a beautiful day when the birds finally returned from their migration
+> **It was a beautiful day** when the birds finally returned from their migration
 >
-> **It** was a beautiful voice that called to her
+> **It was a beautiful** voice that called to her
 >
-> **It** was a particularly cruel thought that struck her when she first saw
+> **It was a** particularly cruel thought that struck her when she first saw
 >
-> **It** was still a long ways off, but she couldn't stop thinking about
+> **It was** still a long ways off, but she couldn't stop thinking about
 >
-> **It** *began to boggle the mind.
+> **It** began to boggle the mind.
 
 Twilight disagreed, personally. It was a long way past the beginning. Every word had four- Twilight quickly checked diagonally- *eight* branches you could potentially follow to make a story. Even if you veered wildly left midway through a sentence, or careened off in a new direction every two words, it still *flowed*. It should not have been possible. It was certainly enchanted, if *only* to hold more text than paper was typically capable of. But why bother? Who would possibly go to all the trouble of such a thing?
 
