@@ -50,7 +50,7 @@ Pinkie entered the apartment and set all her food down on Sunset's coffee table.
 
 "Oh, you didn't have to come all the way over here for that."
 
-Pinkie blushed slightly. "I didn't have to, but I wanted to! And I brought of snacks for us while we play!"
+Pinkie blushed slightly. "I didn't have to, but I wanted to! And I brought some snacks for us while we play!"
 
 Sunset smiled. "Well, thank you."
 
@@ -174,7 +174,7 @@ Pinkie cheered, "Yay!"
 
 The duo high five'd—and Sunset's geode activated at their contact.
 
-Sunset found herself in Pinkie's memories. She was staring at her past self, experiencing Pinkie's mind for the first time with her geode powers, back at Camp Everfree. She watched their past selves frolicking together as the held hands.
+Sunset found herself in Pinkie's memories. She was staring at her past self, experiencing Pinkie's mind for the first time with her geode powers, back at Camp Everfree. She watched their past selves frolicking together as they held hands.
 
 She heard a familiar voice behind her.
 
@@ -182,7 +182,7 @@ She heard a familiar voice behind her.
 
 Sunset blushed. "Me too…"
 
-"I replay this memory a lot of my mind, and the next one to be honest."
+"I replay this memory a lot in my mind, and the next one to be honest."
 
 "The next one?"
 
