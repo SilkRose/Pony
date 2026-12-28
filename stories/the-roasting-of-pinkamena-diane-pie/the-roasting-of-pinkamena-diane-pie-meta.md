@@ -61,15 +61,24 @@ Pinkie Pie is roasted by her friends and family.
 - She don't mind coming in second as long as everypony is smiling. She loves to make you smile, but all the while she'll make a file on everything you love, hate, and everything in between. She won't stop at nothing to make you grin, she'll let you win, take a pin, or even wait a min. (Continued monologue?)
 - Pinkie Pie loves to make ponies smile, but what if making ponies frown makes me smile?
 - Pinkie Pie is in a special interest group, as in she is the special interest of our friend group.
+- Whenever I need a random number I just ask Pinkie. She never gives me the number 4 or 7. (Pinkie replies with, "Four score and seven years ago…")?
+- Pinkie Pie's so random, if you asked her for a random number, it'd have next to no sevens or fours. (Rephrase of the previous one?)
+- From Maud, "At least my middle name is food. What the hay is a 'Diane?'
+- Now Winona, Winona just loves it whenever Pinkie Pie comes to visit. They play fetch together, root around the orchard together... it came as quite a shock to the poor pup when I told her Pinkie isn't a dog. (Old Winona joke)
+- I once saw Pinkie fail to fix a busted water chute. And to think, her voice actor's an engineer!
 - 
 
 ### Twilight:
-- If Pinkie stopped eating cake, I think the price of sugar would drop fifty percent overnight.
+- If Pinkie stopped eating cake, the entire sugar industry would collapse overnight.
+- Pinkie eats cupcakes like she has shares in the frosting industry.
 - Pinkie Pie has either never drank coffee in her life, or drinks twelve cups a day, and I'm not sure which is more concerning.
 - I don't think I've ever seen Pinkie sit still for more than five seconds. The first time I saw her asleep, I had to check for a pulse.
 - Helium is a scarce resource in Equestria now and I'm pretty sure the number one reason why is Pinkie Pie.
-- I asked Pinkie Pie how many digits of Pi she knew and she said, "Well, I have four hooves." Pinkie could clap back, "We're odd-toed ungulates, Twilight, we only have four digits!"
-- 
+- I asked Pinkie Pie how many digits of pi she knew and she said, "Well, I have four hooves." Pinkie could clap back, "We're odd-toed ungulates, Twilight, we only have four digits!"
+- And speaking of pi, the value of pi is the quotient between a circle's circumference and its diameter… but Pinkie's got plenty of both.
+- Never ask Pinkie to proofread your work. She identified the grammar errors and spelling mistakes, but for some reason, she annotated it in candy floss flavoured frosting. The library still smells like a fairground!
+- Pinkie Pie is an exemplary example of a pony outstanding in her field of work, while Applejack is just out, standing in her field.
+- Rarity is the only mare I know who would try to posit that hooficures are work expenses.
 
 ### Rarity:
 - Pinkie, darling, if your mane were any more unkempt, a bird would start building a nest in it. Oh wait, I think I see one now. Fluttershy, what is it saying? (Have a bird planted for the joke?)
@@ -79,6 +88,9 @@ Pinkie Pie is roasted by her friends and family.
 - Pinkie Pie is unreasonably good at everything she does. I'd love to see her enter a productive member of society contest.
 - I don't think Pinkie is very good with social cues, last time I brought them up she started standing in line.
 - Pinkie Pie is one of the few ponies that kept their childlike wonder into adulthood, and I figured out where the line stops for her excitement. It's taxes, not even Pinkie likes to do taxes.
+- Did you know, one time Pinkie invaded my workshop and attempted to pass _my own curtains_ off as a dress? I wish she'd do that more often, it certainly covered her up.
+- Though of course, at least Pinkie has a good work ethic. Childish as her job may be, you'll never catch her sleeping through it, _Rainbow Dash_.
+- And while Pinkie's fashion sense could charitably be called 'eclectic,' -one might say 'bold,' 'brash,' or even 'garish,' -you'll never be able to accuse her of buying ten thousand identical cowpony hats. To which Applejack replies, "Ah'm catchin' strays, here."
 
 ### Rainbow:
 - Pinkie, I know you have random stashes across Ponyville and Equestria. What I want to know is do you have an insulin stash ready for when the diabetes hits?
@@ -87,16 +99,17 @@ Pinkie Pie is roasted by her friends and family.
 - Pinkie has a secret party planning cave with folders of information of everypony in town, so she can plan the perfect party for each pony. I want to know, though, does she have a folder for herself? And can I see it?
 - I can count the number of times she's helped save Equestria, but she can't.
 - Pinkie's favorite book is a coloring book.
+- Pinkie made a joke once, and a few seconds later, she starts laughing at it. I tell her it's not cool to laugh at your own jokes, and she says 'I know, but I just got it'.
 - 
 
 ### Fluttershy:
 Each of her jokes is written by a different pet.
-- Angel Bunny: Oh, the pink one? She's annoying and loud.
+- Angel Bunny: Oh, the pink one? She's loud and annoying.
 - Owlicious: Who? But keeps laughing when Fluttershy explains.
-- Tank: 
-- Opalescence: 
-- Winona: 
-- Gummy: 
+- Tank: I sometimes clonk into ponies' heads when I'm flying around. I'm really sorry about that. But when I hit Pinkie's head, I just bounced off with a hollow thud, and she didn't seem to notice.
+- Opalescence: I also asked Opal if she had any thoughts on Pinkie. She replied, 'who?' but it looks like Owlowlicious already made that joke.
+- Winona: Last time I played fetch with Pinkie, I couldn’t find the stick for the life of me. I ran back to her, only to see the stick firmly in her snout, her tail wagging behind her!
+- Gummy: I asked Gummy what he thought of his owner. He had no comment.
 
 ### Applejack:
 - They need to classify you as some kind of weapon, that girl could agitate the apples off a pear tree.
@@ -104,6 +117,7 @@ Each of her jokes is written by a different pet.
 - Pinkie will make friends with anypony, I swear. Once I saw her befriending a bush. (Pinkie replies, "That bush has a name!")
 - Pinkie has no concept of personal space. If she hasn't hugged you within five seconds of meeting her, she suspects something of you.
 - She's got friends for days, but patience for seconds.
+- Mah sister-in-law once baked muffins that're blander 'n' cardboard. So, Pinkie, how much cardboard _have_ you eaten?
 - 
 
 ### Limestone:
@@ -179,6 +193,7 @@ They each tell a joke about their sister and a joke about Pinkie.
 ### EqG Pinkie:
 - I'd make a joke about how many Pinkie Pie's it take to screw in a light bulb, but you'd have to invent the light bulb first.
 - I'd ask whats the difference between this Pinkie and me are, but so far nopony has noticed when we've swapped, not even the Elements of Harmony.
+- Pinkie's Wordle starting word is 'Fizzy'. This is disturbing. What's more disturbing is that she has a 124 day streak with that word.
 - 
 
 ## Story:
