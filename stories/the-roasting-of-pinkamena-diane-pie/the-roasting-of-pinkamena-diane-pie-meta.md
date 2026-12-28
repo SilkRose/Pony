@@ -99,8 +99,10 @@ Pinkie Pie is roasted by her friends and family.
 - Pinkie has a secret party planning cave with folders of information of everypony in town, so she can plan the perfect party for each pony. I want to know, though, does she have a folder for herself? And can I see it?
 - I can count the number of times she's helped save Equestria, but she can't.
 - Pinkie's favorite book is a coloring book.
+- I dunno what you're laughing about, Applejack, at least Pinkie's literate.
 - Pinkie made a joke once, and a few seconds later, she starts laughing at it. I tell her it's not cool to laugh at your own jokes, and she says 'I know, but I just got it'.
-- 
+- Pinkie can just... _appear_, wherever she wants. On the clouds, in a mirror, _right behind you_... but when the Idol of Boreas fell down a little canyon, oh no, there's no getting that thing back!
+- See, this is how I know Twilight's an egghead: she's read all the Daring Do novels... but then she just kept reading!
 
 ### Fluttershy:
 Each of her jokes is written by a different pet.
@@ -118,11 +120,16 @@ Each of her jokes is written by a different pet.
 - Pinkie has no concept of personal space. If she hasn't hugged you within five seconds of meeting her, she suspects something of you.
 - She's got friends for days, but patience for seconds.
 - Mah sister-in-law once baked muffins that're blander 'n' cardboard. So, Pinkie, how much cardboard _have_ you eaten?
-- 
+- Y'know, I used'ta set my daily routine around Pinkie's antics. She'd spook mah pigs from one side a'th yard to th' other. Y'know why Ah stopped? Th' pigs started seein' her as one a' them.
+- Oh, mah whole family loves it when Ah bring Pinkie to family gatherin's. She makes Hayseed look smart.
+- Pinkie n' Ah both grew up on farms. But Ah'm an Apple to th' core... while Pinkie's head is fulla _rocks_.
+- So Twi uses her horn to teleport, an' Rainbow Dash's got her wings to fly faster'n'th speed o' sound... but Pinkie's faster'n all y'all. What's your excuse?
 
 ### Limestone:
+- So, you all probably don't know me. I'm Limestone Pie. The _other sister._ Ponies say I'm a bit... _acerbic_. But, I get along with my sisters... except Pinkie. It's only natural, since she's so _basic_.
 - As a filly, Pinkie's mane used to be completely straight. Then, one day, it was all poofy, and she said she had seen a magical rainbow in the sky. We all just assumed she had finally gone crazy. I'm just glad we were wrong… We were wrong, right?
 - Pinkie takes her Pinkie Promises very serious, I was the first one she made Pinkie Promise to her. I think I'm also the only pony to survive breaking one.
+- Pinkie would make a great alarm clock if she had an off button. I would know from all the time she's woke me up blabbering in her sleep.
 - 
 
 ### Marble (said aloud by Maud):
@@ -174,11 +181,11 @@ Each of her jokes is written by a different pet.
 ### Cutie Mark Crusaders:
 They each tell a joke about their sister and a joke about Pinkie.
 - Pinkie is so bad at Pin the tail on the Pony, I saw her pin it to herself.
+- Rarity takes so long to get ready, I'm surprised she isn't still at home, doing her makeup.
+- It's been, I dunno _how_ many years... and she still hasn't told us how she got her cutie mark.
 - Rainbow Dash naps so much, she'd miss her own funeral.
 - You're so pink, I couldn't find you in a pig pen.
 - Applejack's so stubborn, she'd win an argument against a brick wall.
-- You'd make a great alarm clock if you had an off button.
-- Rarity takes so long to get ready, I'm surprised she isn't still at home, doing her makeup.
 
 ### Cheese Sandwich
 - I thought I was coming here to roast my wife, but it turns out I married her clone. And here I thought I was the one who performed, '[I Think I'm a Clone Now](https://www.youtube.com/watch?v=7vFGKHzY_38)'.
