@@ -1,6 +1,6 @@
-# Mobius Fic
+# Mobius Sphere
 
-The fic in question did not resemble a book at all; more accurately, it bore the attributes of a young filly's paper mache bust of the globe for a school project. As Pinkie lifted the paper sphere with her forelegs and tossed it to herself, watching it twirl like a homemade Atlas, the countless mazes of tiny words layered in a grid all around it became a veritable zoetrope of language, crawling like little black earthworms along a white earth. By the time she caught it in her hooves again, her eyes were still revolving rapidly in her sockets, and she needed to set a hoof on her temple to stop them.
+The story in question did not resemble a book at all; more accurately, it bore the attributes of a young filly's paper mache bust of the globe for a school project. As Pinkie lifted the paper sphere with her forelegs and tossed it to herself, watching it twirl like a homemade Atlas, the countless mazes of tiny words layered in a grid all around it became a veritable zoetrope of language, crawling like little black earthworms along a white earth. By the time she caught it in her hooves again, her eyes were still revolving rapidly in her sockets, and she needed to set a hoof on her temple to stop them.
 
 "I don't even… Know where to *begin* with this one, dear." Rarity's own hoof ran through her hair, attempting to calm herself. "This is not a 'book'. This is a *thesaurus* which is attempting to eat itself."
 
