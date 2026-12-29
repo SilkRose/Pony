@@ -23,7 +23,8 @@ fn main() -> Result<(), Box<dyn Error>> {
 }
 
 fn create_story_folder(title: &str, synopsis: &str) {
-	let filename = title.to_ascii_lowercase().replace(' ', "-");
+	let mut filename = title.to_ascii_lowercase().replace(' ', "-");
+	filename.retain(|c| c.is_ascii_alphanumeric() || c == '-');
 	let md = TEMPLATE
 		.replace("# Title", format!("# {title}").as_str())
 		.replace(
