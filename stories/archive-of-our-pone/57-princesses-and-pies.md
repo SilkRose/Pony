@@ -342,3 +342,61 @@ Twilight nodded. "Yea, I'm not ready for that yet either."
 
 ***
 
+As soon as everypony was back at Holder's Boulder, Pinkie hugged Twilight. "I love you, Twilight."
+
+Twilight hugged back. "I love you too, Pinkie."
+
+After the hug, Pinkie asked, "Who found the rock?"
+
+Luna and Marble stepped forward. Luna had the paper in her magic and said, "We won!"
+
+Pinkie nodded. "That's the paper."
+
+Luna asked, "How do we raise the flag on this boulder?"
+
+"We just kinda stick it at the top, you can do it with your magic."
+
+Maud unfurled the flag and Luna took it in her magic. It had rope tied to it with counterweights so it would sit properly on top of Holder's Boulder. Luna placed it and everypony cheered.
+
+Cadance spoke up, "I had something I wanted to ask about Holder's Boulder."
+
+Pinkie nodded.
+
+"Are you sure it's an ordinary boulder? I have this strange feeling their is something different about it. It's love related, I just can't put my hoof on it."
+
+Limestone said, "You're darn right you can't put your hoof on it! Um, respectfully, princess."
+
+Maud stepped forward and explained, "It's a rock. But it's also an egg. It's an egg that became a rock after thousands of years of gradual calcification. You might know it as a fossil."
+
+***
+
+Twilight commented, "That's one big egg…"
+
+Pinkie nodded.
+
+Rarity asked, "You don't think it could actually be an egg do you?"
+
+Rainbow Dash said, "No way!"
+
+Twilight just shrugged.
+
+***
+
+Igneous spoke up, "It is now time to sing the heart carol."
+
+Pinkie asked, "Everypony has to know that one, right?"
+
+Everypony nodded.
+
+Igneous led them in song. His voice was like a pipe organ. Cloudy sang clear. Limestone sounded like a rock crusher. Maud was as monotone as ever. Pinkie was as cute as could be. And Marble mimed along.
+
+Twilight sang with anticipation gripping her heart. Cadance sang with love. Luna sang with with the pride from her victory. And Celestia sang with poise and grace.
+
+***
+
+Pinkie said, "Hey, we sang that on Hearth's Warming!"
+
+Twilight giggled. "I think a lot of ponies do, Pinkie."
+
+***
+
