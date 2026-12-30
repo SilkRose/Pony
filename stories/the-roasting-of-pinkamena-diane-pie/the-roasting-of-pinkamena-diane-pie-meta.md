@@ -130,43 +130,44 @@ Each of her jokes is written by a different pet.
 - As a filly, Pinkie's mane used to be completely straight. Then, one day, it was all poofy, and she said she had seen a magical rainbow in the sky. We all just assumed she had finally gone crazy. I'm just glad we were wrong… We were wrong, right?
 - Pinkie takes her Pinkie Promises very serious, I was the first one she made Pinkie Promise to her. I think I'm also the only pony to survive breaking one.
 - Pinkie would make a great alarm clock if she had an off button. I would know from all the time she's woke me up blabbering in her sleep.
-- 
+- I'm the only daughter still working on the farm. Pinkie left to go throw parties, Maud got her roctorate, and now Marble's off to the University of Abyssinia. And you know what? I have the exact same workload as when you all were still here!
 
 ### Marble (said aloud by Maud):
 - Being Pinkie's twin sister can be hard. Especially when she does all the talking for you. Particularly when she doesn't stop talking ever. Specifically, when she has to ask your crush out for you.
 - Everyone assumes the reason Pinkie is the older twin is because she wanted to make new friends, only having Marble for the past nine months. But, the real reason why Pinkie is the older twin is, Marble pushed her out first so she could enjoy a few minutes of peace and quiet.
 - Everypony just assumes her favorite color is pink. Has anyone bothered to actually ask her? What do we do if it's green, or blue?
-- 
+- It's tough being the younger sister to somepony who's just so bright and vibrant and in-your-face all the time. But it's alright. Nothing to launch a rebellion and get trapped on the moon over.
+- And then her last one is pushing Maud out of the way, "And Pinkie? I _can_ talk, thank you very much."
 
 ### Maud:
+- I'm Maud. I'm Pinkie's sister. I've lived in—or under—Ponyville for a while now. Some of you might know me. And of us sisters, I'm the one who does stand-up
+- I once tried to tell a joke to Pinkie. I asked her, 'What's the difference between a cake and a filly?' I was going to have a snark reply about how sweet one is, but she responded, '52,000 calories.'
 - My sister sparkles as brightly as a freshly excavated chunk of golden pyrite. She bears the same mindset as well, namely, not to be taken seriously.
 - I tried to study a rare formation of naturally occurring pink calcium sulfate I found when we were younger, but I didn't get very far before Pinkie had used it to draw a series of numbers and boxes on the road to our farm. One could say it left me hopping mad.
-- I once tried to tell a joke to Pinkie. I asked her, 'what's the difference between a cake and a filly?' I was going to have a snark reply about how sweet one is, but she responded "52,000 calories."
-- And I'm the one who does stand-up.
-- 
+- Once, Pinkie traded away her beloved party cannon for a fancy bag for me to hold my rocks in. Because she just couldn't wait a day or two extra. I wouldn't have minded. Even extrusive igneous rocks can take days to solidify. I'm nothing if not patient, Pinkie.
 
 ### Spike:
 - I know ponies tend to burst into song a lot, but Pinkie takes it to a whole new level. I don't think she's gone a day since I met her without her randomly singing a song about something barely related to what was going on. It's almost like it's a legal requirement. Quick, burst into song if you need help.
 - Pinkie is the type of pony to remember everypony's birthday in town, but forget her own.
-- Twilight schedules everything in her life. She has "Panic Attack" on her calendar for tomorrow.
+- Twilight schedules everything in her life. She has 'Panic Attack' on her calendar for tomorrow. And she doesn't just sing freak-out arias, she practices them in the shower!
 - Have any of you seen the photo of Pinkie dancing in the punch bowl while wearing a lamp shade on her head? Pinkie has a problem, and it's the fact the punch tasted better after she danced in it.
 - One time I saw Pinkie break into a bunch of little pieces. I did what anypony else would do, I went and got me a piece of the Pie. I grabbed her tail, I needed a new pillow.
-- 
 
 ### Starlight:
 - "You want to know a secret? Pinkie you have to Pinkie Promise to not get mad if I tell you." Pinkie does the Pinkie Promise. "I broke a Pinkie Promise once." (She winks at Pinkie, and Pinkie starts laughing.)
 - I'm glad Pinkie was already in the group of friends when I joined, saved me from being the *pink one*.
 - I might have done some horrible things in my past, but at least I didn't look at my sister and think, needs more cowbell.
-- 
+- Pinkie is known to go off the rails from time to time. I heard about a time when she cloned herself a bunch of times. I've decided to make a kit for times such as these, the Pinkie Outbreak Neutralization Kit, or P.O.N.K. for short.
+- Alright, listen everypony. As much fun as we've all had implying Pinkie isn't the brightest wick in the candelabra, the one time I turned her brain off and asked her to bake, she flooded Twilight's castle with cakes in under an hour.
 
-### Igneous Rock Pie
-- A lot of ponies ask why we named our daughter Pinkamena instead of something more normal, well you see: pink ah mean a lot to my daughter.
+### Igneous Rock Pie:
 - I still remember teaching her how to farm, it was a rocky experience.
+- A lot of ponies ask why we named our daughter Pinkamena instead of something more normal, well you see: pink ah mean a lot to my daughter.
 - Ponies don't understand why our last name is a baked good and not something rock related. Well, it changed over the generations, it used to be pyrite. as in look at that Pie right there.
 - We still have a family feud with a schism of the pyrite family. It all stems back to a huge argument before the pyleft.
 - 
 
-### Cloudy Quartz
+### Cloudy Quartz:
 - Each of our daughter's had a unique first word. Limestone said, "Holder's Boulder," which makes sense seeing how much she loves that thing. Maud's first word was, "rock," unsurprisingly. Marble hasn't actually spoken yet, her first word was, "Mmmhmm." And Pinkie first word was, "antidisestablishmentarianism."
 - We tried to bring Pinkie and Big Mac to the Pairing Stone that suited my husband and I, but it refused to wed the two and we didn't understood why. I guess now we know.
 - Speaking of disappointments, I've always bugged Pinkie about giving us grandfoals. Now that we know that will never happen, I'll have to turn my attention somewhere else. Clone grandfoals would fit into my life just as well.
@@ -187,11 +188,11 @@ They each tell a joke about their sister and a joke about Pinkie.
 - You're so pink, I couldn't find you in a pig pen.
 - Applejack's so stubborn, she'd win an argument against a brick wall.
 
-### Cheese Sandwich
+### Cheese Sandwich:
 - I thought I was coming here to roast my wife, but it turns out I married her clone. And here I thought I was the one who performed, '[I Think I'm a Clone Now](https://www.youtube.com/watch?v=7vFGKHzY_38)'.
 - 
 
-### Pinkie's Mirror Pool Clone
+### Pinkie's Mirror Pool Clone:
 - I heard the Cakes went to everyone else in Equestria before you for child care, even a group of children. I would know because they asked me before you.
 - Will the real Pinkie Pie please stand up? Oh wait, I'm already standing!
 - Last time I had this many eyes on me, I thought that they had found me. I had to be here, though, I couldn't turn down the opportunity to make fun of myself without looking in a mirror.
