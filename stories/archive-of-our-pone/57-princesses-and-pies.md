@@ -506,9 +506,311 @@ Her doll turned out reasonably well for her first time.
 
 ***
 
-Pinkie said, "that reminds me," before she hugged Twilight. "I love you, Twilight."
+Pinkie said, "That reminds me," before she hugged Twilight. "I love you, Twilight."
 
 Twilight blushed and returned the hug. "I love you too, Pinkie."
+
+***
+
+Celestia struggled making her doll. It'd been decades if not centuries since she had carved anything herself. Marble was as helpful as she could be with basically only saying yes or no.
+
+She mostly tried to watch Marble and repeat what she did.
+
+She did try and strike up a conversation, but it was limited due to the yes or no answers only.
+
+"You're Pinkie's twin sister?"
+
+Marble nodded.
+
+"You two are very different from each other, aren't you?"
+
+Marble said, "Mm-hmm."
+
+"Like the sun and the moon…"
+
+Marble giggled.
+
+"You miss her when she's gone?"
+
+Marble said, "Mm-hmm."
+
+"Me too."
+
+Celestia kept working on her doll, but it was taking longer than she expected.
+
+"Does it normally take this long?"
+
+Marble nodded.
+
+"Do you think Luna is having as much trouble as I am?"
+
+Marble shrugged.
+
+"I'm glad you and Luna won. She can get a little competitive sometimes."
+
+Marble nodded.
+
+"Are any of your sister's competitive?"
+
+Marble nodded.
+
+"Which one?"
+
+Marble makes a grumpy face.
+
+"Limestone, got it."
+
+Marble giggled before nodding.
+
+"Is Pinkie your closest sister since she's your twin?"
+
+Marble said, "Mm-hmm."
+
+"She's a good sister to have."
+
+Marble nodded.
+
+***
+
+Pinkie said, "Aww, that was a nice conversation."
+
+Twilight nodded in agreement.
+
+***
+
+Luna carved her doll with ease. All the time she had spent on the moon gave her a lot of opportunity to carve thing from the rocks on the moon.
+
+While everypony else had chosen to make small appropriate sized dolls that would fit on the fireplace mantle, Limestone was making hers almost life size. Luna saw this and took it as a challenge, making her actual life size to herself. Which was far bigger than a normal pony.
+
+Limestone saw this challenge and decided to put as much effort into making her doll as lifelike as she could. Unfortunately, Luna was better.
+
+Luna asked, "How's the doll coming along?"
+
+"Great, yours?"
+
+"Mine is great too," Luna said as she finished her left ear.
+
+Limestone was working on her tail, thankful for how simple it was.
+
+"Are princesses just naturally skilled at these things or are you secretly a world famous sculptor?"
+
+"I had a lot of time to hone my skills on the moon…"
+
+Limestone stopped for a second as she reconsidered her attitude.
+
+"Can you help me get my face right? I don't have a mirror."
+
+"Certainly, but I will need your help on my butt."
+
+Limestone couldn't tell if she was joking or not, so she just laughed.
+
+***
+
+Pinkie said, "Limestone is a big softie once you get to know her!"
+
+Twilight said, "I'm glad they started working together."
+
+***
+
+Everypony put their doll on the fireplace mantle, except Luna and Limestone, who put their dolls on the floor next to the fireplace.
+
+They took turns going out and hiding their presents for each other as the rest enjoyed the cozy vibes around the fireplace.
+
+After everypony had hid their presents, it was now time to eat dinner: rock soup.
+
+***
+
+Twilight asked, "Rock soup?"
+
+Pinkie beamed. "It's delicious!"
+
+***
+
+Everypony had gathered around the dinner table. Pinkie prepared each of their bowls and it was time to eat.
+
+All the Pies drank their soup and ate the rock in the middle without complaint.
+
+Cadance and Luna followed their lead and ate the rock in their soup.
+
+Celestia and Twilight drank the soup, but left the rock untouched.
+
+***
+
+Twilight said, "This author knows me."
+
+Pinkie giggled.
+
+***
+
+After everypony had ate, they all gathered outside in front of Holder's Boulder.
+
+Pinkie said, "It's time to find presents now! You can look by yourself or you can work with another pony. Good luck everypony! Go find those presents!"
+
+***
+
+Twilight said, "They love to air up the ponies, don't they."
+
+Pinkie nodded.
+
+***
+
+Celestia and Maud were searching in the rock quarry for their presents.
+
+Celestia was using her magic to lift rocks and boulders trying to find her gift.
+
+"Do you know where it is?"
+
+"Yes."
+
+"Where is it?"
+
+"It's a secret."
+
+"Makes sense."
+
+Celestia started trotting to the far side of the quarry, and Maud followed her.
+
+After making it to the far end, Maud saw something sticking out of a pile of rocks. And it wasn't another rocks.
+
+"There's something."
+
+Celestia lifted it out with her magic an inspected the present. It was for Maud. "It's your gift!"
+
+Maud set the present on her back. "Okay, now let's look for yours."
+
+"Aren't you going to open yours?"
+
+"Not until you find yours."
+
+Celestia smiled as they continued to look for her gift.
+
+They searched all throughout the quarry, but didn't find it. They did find one for Cadance, but they left it where they found it.
+
+They started to trot out of the quarry up to the rock fields.
+
+Maud said, "We should check the southern field."
+
+"I thought you weren't supposed to tell me where it was?"
+
+Maud winked. "I'm not."
+
+***
+
+Pinkie said, "I'm so happy they're all getting along."
+
+Twilight nodded in agreement.
+
+***
+
+Luna and Pinkie were looking for their presents in the southern field.
+
+They weren't having any luck. Every rock they turned out had nothing under them.
+
+Luna asked, "How hard are they to find?"
+
+"Most years ponies never find their gift, or they find one from a previous year."
+
+Luna gasped. "How are we going to find our gifts?"
+
+Pinkie shrugged. "With our good luck!"
+
+Luna searched more and more. finally she came to the edge of the field where a cluster of trees marked the edge. She scanned the trees until she finally spotted something.
+
+Using her magic she lifted the present to her and celebrated when she saw her name on it. "I found mine, huzzah!"
+
+"Yay!"
+
+"Now, let us begin the quest for your present."
+
+"I don't see it out here. Want to go to a different part of the farm?"
+
+Luna nodded.
+
+"Let's go to the crystal caves. It's where I go to mop and cry when I'm sad."
+
+Luna stopped and gave Pinkie a hug. "this time your visit will be much more pleasant as you will find your present!"
+
+Pinkie hugged back before the duo left for their destination.
+
+***
+
+Twilight smiled. "I love all the friendships in this."
+
+Pinkie nodded. "Me too!"
+
+***
+
+Cadance and Marble found themselves in the attic of the Pie family farmhouse.
+
+Cadance asked, "Is it fine to go through some of the stuff up here to find our presents?"
+
+Marble nodded.
+
+Cadance dug through boxes full of old childhood memorabilia. Unsurprisingly, there were also a lot of rocks, most of them with labels.
+
+They had kept every year's carved Hearth's Warming dolls. "Hey, there's some in here from the Apple family. Did they visit for Hearth's Warming?"
+
+Marble said, "Mm-hmm."
+
+In the next box which somehow still had dust covering it, Cadance found her present.
+
+"I found my present Marble." She pulled it out. "Should we go somewhere else to look for yours?"
+
+Marble nodded.
+
+They left the attic and started to look in the backyard behind the farmhouse.
+
+Cadance saw a swing set and other long unused children's play equipment. She could tell it had once been used and loved daily by the family she was visiting.
+
+She went and sat down on a swing. Marble joined her and smiled.
+
+"I take it you girls used to play here everyday?"
+
+Marble said, "Mm-hmm."
+
+As Cadance started to swing she saw something in the corner of her eyes: a present.
+
+***
+
+Pinkie said, "That was sweet."
+
+Twilight teased, "Just like you!"
+
+***
+
+Twilight and Limestone were searching the crystal caves for their presents.
+
+Limestone was looking through a pile of rocks, while Twilight was scanning the crystals for anything that looked out of place.
+
+Neither of them were having any luck, so they decided to move deeper in the cave. they checked an empty mine cart on their way, no presents.
+
+Twilight asked, "Do you have any idea why Cadance said Holder's Boulder had something to do with love?"
+
+Limestone replied, "I don't know. I just don't want anypony touching it. That's my rock, and I love it, I guess."
+
+"Why can't anypony touch it?"
+
+"I don't know. Its supposed to bring us good luck. If it is we need that luck. Without it I don't know how we'd survive."
+
+"If you girls ever need help, I know Pinkie and her friends would always be willing to lend a hoof."
+
+Limestone paused for a second. "T– thank you."
+
+After a bit more searching they made it to the same room where Luna and Marble found the drawing of the obsidian rock.
+
+Whoever hid Limestone's present did a repeat job, as she found it under the same pickaxe, although she didn't know that.
+
+"Hey, we found my present."
+
+"Nice. Where do you think mine would be?"
+
+"I think Pinkie hid it really well. We might want to just go back and search near the house."
+
+***
+
+Pinkie said, "See, big softie!"
+
+Twilight giggled.
 
 ***
 
