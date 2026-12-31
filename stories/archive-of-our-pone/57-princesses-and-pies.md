@@ -2,25 +2,27 @@
 
 Pinkie dashed over to Twilight. "Look, somepony wrote about us on our first Hearth's Warming together!"
 
-Twilight took the book in her magic, and read the title and author. "*Princesses & Pies*, by Silk Rose."
+Twilight took the book in her magic and read the title and author. "*Princesses & Pies*, by Silk Rose."
 
-"Hey, I remember them, they wrote a story for use before."
+"Hey, I remember them, they wrote a story about us before."
 
-"Yeah, hopefully this one is a bit more serious."
+"Yeah. Hopefully this one is a bit more serious."
 
-"From the few bits I read it is!"
+"From the few bits I read, it is!"
 
 Twilight read the story aloud as the rest of their friends gathered around…
 
 ***
 
-Twilight followed Pinkie as the party pony lead the four princesses of Equestria to the Pie family rock farm. As a group, they were spending Hearth's Warming together. Twilight had devised a plan for the princesses to collectively spend the holiday with each of her friends' families. This was the first year where they would be staying with the Pies.
+Twilight followed Pinkie as the party pony led the four princesses of Equestria to the Pie family rock farm. As a group, they were spending Hearth's Warming together. Twilight had devised a plan for the princesses to collectively spend the holiday with each of her friends' families. This was the first year where they would be staying with the Pies.
 
-Twilight was excited to be spending Hearth's Warming with Pinkie, especially now that they were dating. She was also very nervous that she would make a bad impression on her beloved's family. Similarly, she was worried the princesses wouldn’t understand the Pie family traditions and have a bad impression of the Pies.
+Twilight was excited to spend Hearth's Warming with Pinkie, especially since they were officially in a relationship now. As such, a familiar concern gnawed at the back of her mind—how Celestia, Luna and Cadance, who Twilight brought along, would react to the Pie family and what their perception of the family's traditions would be.
 
-After a bit of walking, they stopped in front of truly massive rock, a smooth stone the size of a house: Holder's Boulder. Pinkie gave her sister's spiel, "This is Holder's Boulder. It's my sister favorite rock, she *hates* it whenever anypony touches it. So, please don't touch it."
+Twilight was also worried about how she would look in front of the Pies. But with Pinkie by her side, she was more than certain that everything would turn out just fine.
 
-Nopony questioned her, and all but Cadance moved on; the Princess of Love lingered near the stone for a second longer, before following the rest.
+After a bit of walking, they stopped in front of a truly massive rock, a smooth stone the size of a house: Holder's Boulder. Pinkie gave her sister's spiel. "This is Holder's Boulder. It's my sister's favorite rock. She *hates* it whenever anypony touches it. So, please don't touch it."
+
+Nopony questioned her, and all but Cadance moved on; the Princess of Love lingered near the stone for a second longer before following the rest.
 
 ***
 
@@ -30,11 +32,11 @@ Applejack peered over her shoulder. "Ah think somethin’s up with Holder's Boul
 
 “I wonder what it could be?" Pinkie replied.
 
-Twilight held the book out a bit further, so both her friends could read. "I guess we'll have to continue and find out."
+Twilight held the book out a bit further so both of her friends could read. "I guess we'll have to keep reading and find out."
 
 ***
 
-Pinkie and the princesses made it to the farmhouse. Pinkie went inside, and after a few seconds her whole family came out.
+Pinkie and the princesses made it to the farmhouse. Pinkie went inside and, after a few seconds, her whole family came out.
 
 Pinkie introduced everypony on her side, starting with the eldest. "These are my wonderful parents!"
 
@@ -42,25 +44,25 @@ An older, amber-brown stallion adjusted his wide-brimmed hat, then bowed before 
 
 A light gray, matronly mare followed suit. "And I am Cloudy Quartz."
 
-Igneous added, "We are but humbled to have you bestow our humble homestead with your presence."
+Igneous added, "We are but humbled to have you bestow our dear homestead with your presence."
 
-Twilight replied, "We are very gracious to be spending the holiday with you."
+Twilight replied, "We are very grateful to spend the holiday with you."
 
-Pinkie moved onto her sisters First up with a slate-gray mare with piercing green eyes. "This is my oldest sister, Limestone Pie."
+Pinkie moved onto her sisters—first up with a slate-gray mare with piercing green eyes. "This is my oldest sister, Limestone Pie."
 
-Limestone stepped forward with a snap, and put on the most menacing grimace as she could muster before the four alicorns. "I run this farm. What I say goes, even for a princess."
+Limestone stepped forward with a snap, putting on the most menacing grimace she could muster before the four alicorns. "I run this farm. What I say goes, even for a princess."
 
-Pinkie pushed her back and patted her head. "Calm down, grumpy pants." She turned to the princesses. "She's harmless."
+Pinkie pushed Limestone back before patting her on the head. "Calm down, grumpy pants." She turned to the princesses. "She's harmless."
 
 Limestone growled, "I'll show you harmless-"
 
 Pinkie interrupted what Limestone was about to say. "And yes, I told them not to touch your special rock."
 
-Limestone continued to grumble to herself, as Pinkie moved on to Maud. "This is my older sister Maud! She’s the first Pie to get her rocktorate! We’re so proud of her!"
+While Limestone continued to grumble to herself, Pinkie moved on to Maud. "This is my older sister, Maud! She’s the first Pie to get her rocktorate! We’re so proud of her!
 
 "Hello. I'm Maud."
 
-Of course, Twilight already knew Maud quite well, she’d hired her as a substitute teach at the School of Friendship a few times. She smiled at her, and nodded at her festive garland of fine emeralds and rubies. “Hey Maud, feeling the spirit of Hearth’s Warming?”
+Of course, Twilight already knew Maud quite well; she’d hired her as a substitute teacher at the School of Friendship a few times. She smiled at her and nodded at her festive garland of fine emeralds and rubies. “Hey, Maud. Feeling the spirit of Hearth’s Warming?”
 
 “I’m feeling the weight of chromium-rich corundum and beryl.”
 
@@ -72,27 +74,27 @@ Pinkie continued, "She doesn't talk much."
 
 Marble nodded.
 
-"Twilight, would you want to introduce the princess party?"
+"Twilight, would you like to introduce the princess party?
 
-Twilight stepped forward. "Sure thing. I am Twilight Sparkle, I am the Princess of Friendship, and the Element of Magic." She blushed a little, before continuing, "I’m also Pinkie's marefriend."
+Twilight stepped forward. "Of course! My name is Twilight Sparkle. I am the Princess of Friendship and the Element of Magic." She blushed a little before continuing, "I’m also Pinkie's marefriend."
 
 Everypie bowed to Twilight.
 
-She turned to Cadance. "This is Princess Mi Amore Cadenza, or Cadance for short. She's the princess of love."
+She turned to Cadance. "This is Princess Mi Amore Cadenza, or Cadance for short. She's the Princess of Love."
 
 Everypie bowed to Cadance.
 
-She turned to Luna. "This is Princess Luna. She's the princess of the moon, and she watches over ponies dreams at night."
+She turned to Luna. "This is Princess Luna. She's the Princess of the Moon, and she watches over ponies’ dreams at night."
 
 Everypie bowed to Luna.
 
-She turned to Celestia. "And I’m sure she needs no introduction, but, this is Princess Celestia, Daybringer, and ruler of Equestria."
+She turned to Celestia. "And I’m sure she needs no introduction, but this is Princess Celestia—Daybringer, and ruler of Equestria."
 
 Everypie bowed to Celestia.
 
 ***
 
-Twilight commented, "Glad to see the introductions have gone well. They sure know a lot about Pinkie's family."
+Twilight smiled. "Glad to see the introductions have gone well. They sure know a lot about Pinkie's family."
 
 Pinkie asked, "Twilight, do you think one of the princesses would join a band with you and me?"
 
@@ -100,15 +102,15 @@ Pinkie asked, "Twilight, do you think one of the princesses would join a band wi
 
 "Pinkie and the Princesses would make a great band name!"
 
-Twilight just giggled.
+Twilight let out a soft chuckle, unconsciously scooting closer to Pinkie.
 
 ***
 
-After the introductions were done, Maud explained the first of the night’s festivities. "We're going to do the flag finding mission now. Pinkie will split us into teams, and the team who finds the obsidian stone wins."
+After the introductions were done, Maud explained the first of the night’s festivities. "We're going to do the flag-finding mission now. Pinkie will split us into teams, and the team that finds the obsidian stone wins."
 
-Twilight looked down, a memory of Hearth’s Warming past coming to mind. “Uhhhh, Maud, do you mean a physical rock, or a drawing you made?”
+Twilight looked down, a memory of Hearth’s Warming past coming to mind. “Um, Maud, do you mean a physical rock or a drawing you made?”
 
-Maud fixed her with a soul-melting stare, the fire in her eyes draining all the color from the world; with a clench of the rock farmer’s jaw, the princess knew true fear—and a split second later, she was back to normal. Which was to say, she looked exactly the same. “It is a drawing, yes.”
+Maud fixed her with a soul-melting stare, the fire in her eyes draining all the color from the world; with a clench of the rock farmer’s jaw, the princess knew true fear—and a split second later, she was back to normal—which was to say she looked exactly the same. “It is a drawing, yes.”
 
 Pinkie added, "The winning team gets to raise the Equestrian flag on Holder's Boulder!"
 
@@ -124,7 +126,7 @@ Pinkie pushed the ponies and princesses into pairs for pondering the place of th
 
 "Four!" And lastly, Twilight was pushed to Pinkie's parents.
 
-In a pink flash, Pinkie darted to the top of Holder’s Boulder, shouting, "Okay everypony, go find that drawing of a rock!"
+In a pink flash, Pinkie darted to the top of Holder’s Boulder, shouting, "Okay, everypony, go find that drawing of a rock!"
 
 ***
 
@@ -134,7 +136,7 @@ Twilight asked, "Why did I get paired up with your parents?"
 
 "So they can interrogate you about our relationship, duh."
 
-Twilight just blushed as she realized Pinkie was probably right.
+Twilight blushed as she realized Pinkie was probably right.
 
 ***
 
@@ -142,7 +144,7 @@ Celestia and Limestone found themselves searching the southern fields. The furro
 
 Celestia struck up a conversation as she continued to look for the picture. "How long has this farm been in your family?"
 
-"Hundreds of years. I think the details of the early stuff is lost to history."
+"Hundreds of years. I think the details of the early stuff are lost to history."
 
 Celestia let out a quiet chuckle. She could remember hundreds of years ago as easily as this morning’s breastfast spread. "You know, I once knew a rock farmer who settled these lands, but he wasn't a Pie."
 
@@ -156,11 +158,11 @@ Celestia nodded. "He was the best rock farmer in the whole country."
 
 "He's my great-great-great-great-great-great-grandfather. He's the reason we have Holder's Boulder."
 
-"I’m sure there’s quite the story behind it; one I’d be glad to hear." Of course she already knew the facts, but, it was often fun to hear the tales told by her subjects.
+"I’m sure there’s quite the story behind it—one I’d be glad to hear." Of course she already knew the facts, but it was often fun to hear the tales told by her subjects.
 
-Limestone almost smiled. "Holder got it from a dragon's nest. He brought it home and built the farm around it. Its brought us good luck ever since."
+Limestone almost smiled. "Holder got it from a dragon's nest. He brought it home and built the farm around it. It’s brought us good luck ever since."
 
-"That's a really old rock it seems."
+"That's a really old rock, it seems."
 
 "Older than you, we reckon."
 
@@ -170,11 +172,11 @@ Celestia laughed.
 
 "It's fine. The very date is tied to my age."
 
-"Can you tell me more about Holder? If you remember."
+"Can you tell me more about Holder, if you remember?"
 
-Celestia nodded, and Limestone abandoned her search, entirely, to listen to her.
+Celestia nodded, and Limestone abandoned her search to listen to the princess.
 
-"He was once captain of my royal guard, long ago. Out of every captain who’s ever served me, he was one of the best."
+"A long time ago, he was captain of my Royal Guard. Out of every captain who has ever served me, he was among the best."
 
 ***
 
@@ -184,13 +186,13 @@ Pinkie nodded.
 
 "I wonder if the Holder Cobblestone stuff is also true?"
 
-Pinkie shrugged.
+Pinkie shrugged. "If it is true, that'd be *so* cool!
 
 ***
 
 Luna and Marble found themselves searching in the crystal caves, deep beneath the farm.
 
-Luna lifted a mine cart with her magic trying to find the drawing. "Is it normally hidden so well?"
+Luna lifted a mine cart with her magic, trying to find the drawing. "Is it normally hidden so well?"
 
 Marble nodded.
 
@@ -206,7 +208,7 @@ Luna asked, "Why do you search for a drawing of a rock, and not an actual rock?"
 
 Marble pointed at a rock, then at a pile of very similar looking rocks.
 
-"I see, hard to tell them all apart…"
+"I see; hard to tell them all apart…"
 
 Luna trotted deeper into the cave and examined the crystals jutting out everywhere in the cave. "This cave is absolutely beautiful."
 
@@ -228,9 +230,7 @@ Marble said, "Mm-hmm."
 
 Marble giggled.
 
-They trotted into an offshoot of the cave with mine cart tracks going into it.
-
-They searched over every inch of the room until Marble found it. It was laying under a pickaxe, near the end of the track.
+Trotting into an offshot of the cave with minecart tracks going into it, Marble and Luna searched every inch of the room until the Pie found it. It was lying under a pickaxe near the end of the track
 
 Marble brought it to Luna with a smile.
 
@@ -246,7 +246,7 @@ Twilight snickered, "I can definitely see Luna getting competitive with Celestia
 
 Cadance and Maud found themselves looking for the drawing near the farmhouse and Holder's Boulder.
 
-Cadance was trying to steer them towards the giant boulder. "Would it be hidden near Holder's Boulder?"
+"Would it be hidden near Holder's Boulder?" Cadance asked, inching closer to the giant stone.
 
 "It could be anywhere."
 
@@ -254,23 +254,23 @@ Cadance was trying to steer them towards the giant boulder. "Would it be hidden 
 
 "Okay."
 
-They trotted to the boulder; Maud searched the clearing around it, while Cadance stared at it, intrigued.
+They trotted to Holder's Boulder. While Maud searched the clearing surrounding it, Cadance stared at the boulder with a look of intrigue on her face. 
 
 "Are you sure this is just an ordinary rock?"
 
 "Limestone is sure."
 
-"Where did it come from?"
+Cadance let out a quiet hum. "Where did it come from?
 
 "Holder found it in a dragon's nest."
 
 "Am I allowed to touch it?"
 
-"Limestone wouldn't like that."
+Maud affixed the princess with her flinty gaze. "Limestone wouldn't like that."
 
 "What if we didn't tell her?"
 
-"Okay."
+The fires receded. "Okay."
 
 Cadance looked around for anypony; when all she saw was Maud, she moved close and pressed her ear to Holder's Boulder.
 
@@ -278,13 +278,13 @@ Something deep inside stirred. She couldn't tell what she was hearing, but it ce
 
 "Maud, can you come listen to it? I don't think it sounds like a rock should."
 
-Maud came and listened to the rock. "I agree, it doesn't sound like any rocks I've listened to."
+Maud walked over and put her ear against the rock. "I agree, it doesn't sound like any rock I've listened to."
 
 "What could it be then?"
 
 "I don't know."
 
-"Can I try and use my magic on it?"
+"Can I try to use my magic on it?"
 
 Maud shrugged.
 
@@ -300,13 +300,15 @@ Twilight pondered, "I wonder what creature it could be…"
 
 Pinkie answered, "A dragon, Twilight. It came from a dragon's nest."
 
+Twilight opened her mouth, before closing it. She felt an itch in her mane to ask Pinkie how she was certain that it was a dragon's nest, but she clicked her tongue instead and nodded once.
+
 ***
 
 Twilight and the Pie parents found themselves looking for the drawing in the rock quarry.
 
 Twilight lifted a large rock and looked behind it for the paper.
 
-Igneous asked, "How long hast though known our daughter?"
+Igneous asked, "How long hast thou known our daughter?"
 
 "A few years now."
 
@@ -314,7 +316,7 @@ Cloudy asked the next question, "And how long hast thou been dating our daughter
 
 Twilight’s face flushed. "About a year now."
 
-Igneous asked, "We do not wish to pry, but, what dost thou see in our daughter?"
+Igneous asked, "We do not wish to pry, but what dost thou see in our daughter?"
 
 Twilight blushed a bit harder. "Well, a lot actually. We started out as friends, and we bounce off each other really well. She's so chaotic, and I'm always organized. She thinks of things I never would, and I help keep her on track. We grew closer over time, and one day she just asked me out."
 
@@ -328,9 +330,13 @@ Igneous asked, "Have you two been to the Choosing Stone?"
 
 Cloudy answered, "The Pairing Stone chose us to love each other, and it was true."
 
-"Oh, we haven't been yet."
+"Oh, we haven't been yet…” Twilight’s ears folded. “Wait, so, that’s the Pairing Stone. What’s the *Choosing* Stone?”
 
-Igneous asked, "Wouldst thou be willing to go with our daughter before your wedding?"
+Cloudy and Igneous replied in unison, “They are the same stone.”
+
+“Ah...”
+
+Igneous stroked his chin. "Wouldst thou be willing to go with our daughter before your wedding?"
 
 "Well, sure, but we're not—wait, is Pinkie planning to propose to me?"
 
@@ -338,19 +344,19 @@ Igneous asked, "Wouldst thou be willing to go with our daughter before your wedd
 
 Twilight said, "I did not see that coming."
 
-“Neither did I!” Rainbow chuckled, setting into the group, "Yeah, Pinkie, when you going to propose?"
+“Neither did I!” Rainbow chuckled, settling into the group. "Yeah, Pinkie, when you going to propose?"
 
 "As much as I love Twilight, we've only been dating twenty five day now."
 
-Twilight nodded. "Yea, I'm not ready for that yet either."
+Twilight nodded. "Yeah, I'm not ready for that yet either."
 
 “Oo, but there’s just so much to a wedding that needs to be planned in advance!” Rarity chimed in, summoning her couch and taking a seat. “Why, most couples need at least a year! The venue, the catering—and, of course, the dresses!”
 
-“She’s right about the caterin’, best ta put yer order in early.”
+“She’s right about the caterin’; best ta put yer order in early.”
 
 “And my bird choir needs to practice…” Fluttershy sighed.
 
-Twilight giggled. “Alright, alright. I’m telling you, the wedding’s going to be a ways out, but, when we do have a date, you’ll all be a part of it, don’t worry.”
+Twilight giggled. “Alright, alright. I’m telling you, the wedding’s going to be a ways out, but when we *do* have a date, you’ll all be a part of it, don’t worry.”
 
 ***
 
@@ -360,23 +366,25 @@ Twilight hugged back. "I love you too, Pinkie."
 
 After the hug, Pinkie asked, "Who found the rock?"
 
-Luna and Marble stepped forward. Luna had the paper in her magic and said, "We won!"
+Luna and Marble stepped forward, the paper floating in Luna's magic.
+
+"We won!" Luna exclaimed, a beaming grin spreading across her face.
 
 Pinkie nodded. "That's the paper."
 
 Luna asked, "How do we raise the flag on this boulder?"
 
-"We just kinda stick it at the top, you can do it with your magic."
+"We just kinda stick it at the top. You can do it with your magic."
 
-Maud unfurled the flag, and Luna took it in her magic. It had rope tied to it with counterweights so it would balance properly atop Holder's Boulder. Luna placed it and everypony cheered.
+Maud unfurled the flag, and Luna took it in her magic. It had rope tied to it with counterweights so it would balance properly atop Holder's Boulder. Luna placed it, and everypony cheered.
 
 Cadance spoke up, "I had something I wanted to ask about the boulder."
 
 “Yeah?” Pinkie nodded.
 
-"Are you sure it's an ordinary boulder? I have this strange feeling there is something different about it. It's love related, I just can't put my hoof on it."
+"Are you sure it's an ordinary boulder? I have this strange feeling there is something different about it. It's love-related; I just can't put my hoof on it."
 
-Limestone snapped, "You're darn right you can't put your hoof on it! Um, respectfully, princess."
+Limestone snapped, "You're darn right you can't put your hoof on it! Um, respectfully, Princess."
 
 Maud stepped forward and explained, "It's a rock. But it's also an egg. It's an egg that became a rock after thousands of years of gradual calcification. You might know it as a fossil."
 
@@ -386,11 +394,11 @@ Twilight commented, "That's one big egg…"
 
 Pinkie nodded.
 
-Rarity asked, "You don't think it could actually be an egg do you?"
+Rarity asked, "You don't think it could actually be an egg, do you?"
 
-Rainbow Dash said, "No way!"
+"No way!" Rainbow exclaimed.
 
-“You say that, darling, but remember our venture into the Dragon Lands? There are some positively gargantuan drakes out there.”
+Rarity tapped a hoof against her muzzle. “You say that, darling, but remember our venture into the Dragon Lands? There are some positively gargantuan drakes out there.”
 
 Twilight just shrugged.
 
@@ -402,9 +410,9 @@ Pinkie asked, "Everypony has to know that one, right?"
 
 Everypony nodded.
 
-Igneous hummed a crisp D major chord, then led them in song. His voice was like a pipe organ. Cloudy sang clear. Limestone sounded like a rock crusher. Maud was as monotone as ever. Pinkie was cute as could be. And Marble mimed along.
+Igneous hummed a crisp D major chord, then led them in song. His voice was like a pipe organ. Cloudy sang clearly. Limestone sounded like a rock crusher. Maud was as monotone as ever. Pinkie was cute as she could be, and Marble mimed along.
 
-Twilight sang with anticipation gripping her heart. Cadance sang with love. Luna sang with pride from her victory. And Celestia sang with poise and grace.
+Twilight sang with anticipation gripping her heart. Cadance sang with love. Luna sang with pride from her victory, and Celestia sang with poise and grace.
 
 ***
 
@@ -418,11 +426,11 @@ Pinkie stepped forward and announced, "We're going to carve our Hearth's Warming
 
 "Carve?" Cadance asked.
 
-Pinkie nodded. "We carve them out of rock each year. This year we're going to do it in teams since last year some of the Apples had trouble making their dolls."
+Pinkie nodded. "We carve them out of rock each year. This year we're going to do it in teams since last year, some of the Apples had trouble making their dolls."
 
 Everypony nodded.
 
-Pinkie pushed them together like before but in different teams.
+Pinkie pushed them together like before, but in different teams.
 
 "Team one!" Pinkie pushed her parents to Cadance.
 
@@ -434,33 +442,31 @@ Pinkie pushed them together like before but in different teams.
 
 Pinkie looked around and realized she wasn't on a team. "Twilight, Maud, can I join your team?"
 
-Twilight nodded with a smile and Maud said, "Sure."
+Twilight nodded with a smile, and Maud said, "Sure."
 
 ***
 
-Twilight said, "That sounds fun. I'd love to carve my doll with you Pinkie."
+Twilight said, "That sounds fun. I'd love to carve my doll with you, Pinkie."
 
 Pinkie nodded. "I'd love that as well."
 
 ***
 
-Cadance was doing her best, but carving with a pick was a lot harder than if she used her magic directly. It also didn't help that Pinkie's parent's were more interested in asking about their daughter's relationship than teaching her how to carve.
+Cadance was doing her best, but carving with a pick was a lot harder than if she used her magic directly. It also didn't help that Pinkie's parents were more interested in asking about their daughter's relationship than teaching her how to carve.
 
-Cloudy asked, "Can you read the love between two ponies?"
+Cloudy asked, "Canst thou read the love between two ponies?"
 
-Cadance smiled as she focused on their love. they never even noticed since her horn was already lit from the pick in her telekinesis.
-
-"I can tell you two share a love that is true. It's deep and lasted for decades."
+Cadance smiled as she focused on their love. They never even noticed since her horn was already lit from the pick in her telekinesis. "I can tell you two share a love that is true. It's deep and lasted for decades."
 
 Cloudy nodded.
 
-Igneous asked, "Can you tell us of thee daughter's love?"
+Igneous asked, "Canst thou tell us of our daughter's love?"
 
-Cadance smiled. "I don't need to sense them to tell you their in love. Just look at the way Pinkie looks at Twilight. She loves that mare more than anything in the world."
+Cadance beamed. "I don't need to sense them to tell you they’re in love. Just look at the way Pinkie looks at Twilight. She loves that mare more than anything in the world."
 
 "And what of Twilight. Does she love our daughter true?"
 
-"Absolutely. I could sense she's anticipating something love related soon, but I haven't figured out what yet."
+"Absolutely. I could sense she's anticipating something love-related soon, but I haven't figured out what yet." Cadance decided to abandon her pick; she had the strength of an earth pony, the same as all alicorns, but she was also a child of the Crystal Empire. She took her rock in her hooves, and slowly began to give it shape. 
 
 Cloudy clarified, "Pinkie is planning to propose to the princess."
 
@@ -476,21 +482,19 @@ Twilight giggled. "Of course I'm going to say yes, Pinkie!"
 
 ***
 
-Twilight was slowly getting the hang of carving. Pinkie was teaching her well. While they were all carving Twilight was asking questions.
-
-"We don't really know much about dragons. Do you think Limestone would let us study Holder's Boulder?"
+Twilight was slowly getting the hang of carving. Pinkie was teaching her well. As they worked, Twilight had some questions to ask. "We don't really know much about dragons. Do you think Limestone would let us study Holder's Boulder?"
 
 Pinkie shook her head. "She gets mad anytime anypony even touches it. She'd go crazy if you tried to move it or study it."
 
-"Why do you think Cadance mentioned love? Does the egg have something to do with love?"
+"Why do you think Cadance mentioned love? Does the egg have something to do with love? Besides the obvious, I mean.” 
 
 Maud shrugged.
 
 Pinkie said, "I don't know. How's the doll going?"
 
-Twilight looked down at her half finished doll. "surprisingly well."
+Twilight looked down at her half-finished doll. "Surprisingly well."
 
-After a few seconds of silence Maud asked, "Do you ever think rocks are happy to be carved into stuff?"
+After a few seconds of silence, Maud asked, "Do you ever think rocks are happy to be carved into stuff?"
 
 Pinkie answered, "I'm sure all our dolls love being turned into adorable decorations!"
 
@@ -500,25 +504,19 @@ Twilight didn't say anything and continued to work on her doll. Before she could
 
 Twilight blushed. "I love you too, Pinkie."
 
-After the hug was over Twilight managed to finish her doll with only a little help from Maud and Pinkie.
-
-Her doll turned out reasonably well for her first time.
+After the hug was over, Twilight managed to finish her doll with only a little help from Maud and Pinkie; overall, her doll turned out reasonably well for her first time.
 
 ***
 
-Pinkie said, "That reminds me," before she hugged Twilight. "I love you, Twilight."
+Pinkie said, "Oh, that reminds me," before hugging Twilight, "I love you!"
 
 Twilight blushed and returned the hug. "I love you too, Pinkie."
 
 ***
 
-Celestia struggled making her doll. It'd been decades if not centuries since she had carved anything herself. Marble was as helpful as she could be with basically only saying yes or no.
+Celestia struggled making her doll. It'd been decades, if not centuries, since she’d carved anything herself. Marble was as helpful as she could be, while only saying yes or no. 
 
-She mostly tried to watch Marble and repeat what she did.
-
-She did try and strike up a conversation, but it was limited due to the yes or no answers only.
-
-"You're Pinkie's twin sister?"
+The princess mostly tried to watch Marble and repeat what she did. After a while, and her second shattered rock, she tried to hold some semblance of a conversation. "You're Pinkie's twin sister?"
 
 Marble nodded.
 
@@ -534,11 +532,7 @@ Marble giggled.
 
 Marble said, "Mm-hmm."
 
-"Me too."
-
-Celestia kept working on her doll, but it was taking longer than she expected.
-
-"Does it normally take this long?"
+"Me too." Celestia kept working on her doll, taking her time, working methodically and meticulously. "Does it normally take this long?" she asked.
 
 Marble nodded.
 
@@ -578,45 +572,45 @@ Twilight nodded in agreement.
 
 ***
 
-Luna carved her doll with ease. All the time she had spent on the moon gave her a lot of opportunity to carve thing from the rocks on the moon.
+Luna carved her doll with ease. All the time she’d spent on the moon had given her plenty of opportunities to carve, etch, and sculpt.
 
-While everypony else had chosen to make small appropriate sized dolls that would fit on the fireplace mantle, Limestone was making hers almost life size. Luna saw this and took it as a challenge, making her actual life size to herself. Which was far bigger than a normal pony.
+While everypony else had chosen to make dolls sized to sit upon the mantle, Limestone chiseled away at a block as big as she; in only a few minutes, she’d hewn out the rough form of a barrel, four legs, and a neck. 
 
-Limestone saw this challenge and decided to put as much effort into making her doll as lifelike as she could. Unfortunately, Luna was better.
+Luna saw this, and took it as a challenge. With a flash of her horn, she teleported to the nearby quarry, selected a stone block slightly bigger than herself, then returned to the farmhouse. Limestone may have had the advantage of starting first, but Luna had determination on her side. 
+
+Limestone acknowledged the princess’s challenge, and decided to push herself towards making her doll as lifelike as she could. 
+
+Unfortunately for her, Luna was better.
 
 Luna asked, "How's the doll coming along?"
 
 "Great, yours?"
 
-"Mine is great too," Luna said as she finished her left ear.
+"Mine is great, too," Luna said as she finished her left ear.
 
-Limestone was working on her tail, thankful for how simple it was.
+Limestone chipped away at her tail, thankful for how simple it was. "Are princesses this naturally talented at these things, or are you secretly a world-famous sculptor?"
 
-"Are princesses just naturally skilled at these things or are you secretly a world famous sculptor?"
+"For a thousand years, I honed my craft, alone, upon the moon..."
 
-"I had a lot of time to hone my skills on the moon…"
+Limestone stopped for a second as she reconsidered her attitude. "Can you help me get my face right? I don't have a mirror."
 
-Limestone stopped for a second as she reconsidered her attitude.
-
-"Can you help me get my face right? I don't have a mirror."
-
-"Certainly, but I will need your help on my butt."
+"Certainly, but I will need your help with my flank."
 
 Limestone couldn't tell if she was joking or not, so she just laughed.
 
 ***
 
-Pinkie said, "Limestone is a big softie once you get to know her!"
+"Limestone is a big softie once you get to know her!" Pinkie said.
 
-Twilight said, "I'm glad they started working together."
+"I'm glad they started working together."
 
 ***
 
-Everypony put their doll on the fireplace mantle, except Luna and Limestone, who put their dolls on the floor next to the fireplace.
+Everypony perched their dolls on the fireplace mantle—except Luna and Limestone. Their dolls flanked the fireplace like stone sentries.
 
-They took turns going out and hiding their presents for each other as the rest enjoyed the cozy vibes around the fireplace.
+Next, each pony took turns going out and hiding their presents for each other, as the rest enjoyed the cozy vibes around the fireplace.
 
-After everypony had hid their presents, it was now time to eat dinner: rock soup.
+After everypony had hidden their presents, it was time for dinner: rock soup.
 
 ***
 
@@ -626,13 +620,13 @@ Pinkie beamed. "It's delicious!"
 
 ***
 
-Everypony had gathered around the dinner table. Pinkie prepared each of their bowls and it was time to eat.
+Everypony gathered around the dinner table. Pinkie prepared each of their bowls, and passed the around.
 
-All the Pies drank their soup and ate the rock in the middle without complaint.
+All the Pies drank their soup and ate their soupstones as easily as sopped bread.
 
-Cadance and Luna followed their lead and ate the rock in their soup.
+Cadance and Luna followed their lead, and ate their rocks without complaint.
 
-Celestia and Twilight drank the soup, but left the rock untouched.
+Celestia and Twilight drank their soup, but left their rocks untouched.
 
 ***
 
@@ -642,21 +636,19 @@ Pinkie giggled.
 
 ***
 
-After everypony had ate, they all gathered outside in front of Holder's Boulder.
+With dinner eaten, they all gathered outside in front of Holder's Boulder.
 
-Pinkie said, "It's time to find presents now! You can look by yourself or you can work with another pony. Good luck everypony! Go find those presents!"
+Pinkie yelled, "And now it's time to find your presents! You can look by yourself, or you can work with another pony. Good luck everypony!"
 
 ***
 
-Twilight said, "They love to air up the ponies, don't they."
+Twilight said, "They love to pair up the ponies, don't they." 
 
 Pinkie nodded.
 
 ***
 
-Celestia and Maud were searching in the rock quarry for their presents.
-
-Celestia was using her magic to lift rocks and boulders trying to find her gift.
+Celestia and Maud searched the rock quarry for their presents, the princess using her magic to lift whole slabs of rock to try to find her gifts.
 
 "Do you know where it is?"
 
@@ -670,11 +662,11 @@ Celestia was using her magic to lift rocks and boulders trying to find her gift.
 
 Celestia started trotting to the far side of the quarry, and Maud followed her.
 
-After making it to the far end, Maud saw something sticking out of a pile of rocks. And it wasn't another rocks.
+After making it to the far end, Maud saw something sticking out of a pile of rocks. And it wasn't more rocks.
 
 "There's something."
 
-Celestia lifted it out with her magic an inspected the present. It was for Maud. "It's your gift!"
+Celestia lifted it out with her magic an inspected the present; it was for Maud. "It's your gift!"
 
 Maud set the present on her back. "Okay, now let's look for yours."
 
@@ -684,7 +676,7 @@ Maud set the present on her back. "Okay, now let's look for yours."
 
 Celestia smiled as they continued to look for her gift.
 
-They searched all throughout the quarry, but didn't find it. They did find one for Cadance, but they left it where they found it.
+They searched all throughout the quarry, but couldn’t find it. They did find one for Cadance, but they left it where they found it.
 
 They started to trot out of the quarry up to the rock fields.
 
@@ -702,11 +694,9 @@ Twilight nodded in agreement.
 
 ***
 
-Luna and Pinkie were looking for their presents in the southern field.
+Luna and Pinkie were looking for their presents in the southern field, and they weren't having any luck. Every rock they turned out had nothing under it.
 
-They weren't having any luck. Every rock they turned out had nothing under them.
-
-Luna asked, "How hard are they to find?"
+"How hard are they to find?" Luna asked.
 
 "Most years ponies never find their gift, or they find one from a previous year."
 
@@ -714,9 +704,7 @@ Luna gasped. "How are we going to find our gifts?"
 
 Pinkie shrugged. "With our good luck!"
 
-Luna searched more and more. finally she came to the edge of the field where a cluster of trees marked the edge. She scanned the trees until she finally spotted something.
-
-Using her magic she lifted the present to her and celebrated when she saw her name on it. "I found mine, huzzah!"
+Luna searched more and more. Finally she came to the edge of the field marked by a copse of trees. She scanned the trees until she finally spotted something. Using her magic, she drew the present to her, and celebrated when she saw her name on it. "I found mine, huzzah!"
 
 "Yay!"
 
@@ -728,7 +716,7 @@ Luna nodded.
 
 "Let's go to the crystal caves. It's where I go to mop and cry when I'm sad."
 
-Luna stopped and gave Pinkie a hug. "this time your visit will be much more pleasant as you will find your present!"
+Luna stopped and gave Pinkie a hug. "This time your visit will be much more pleasant, as you will find your present!"
 
 Pinkie hugged back before the duo left for their destination.
 
@@ -746,29 +734,29 @@ Cadance asked, "Is it fine to go through some of the stuff up here to find our p
 
 Marble nodded.
 
-Cadance dug through boxes full of old childhood memorabilia. Unsurprisingly, there were also a lot of rocks, most of them with labels.
+Cadance dug through boxes full of old childhood memorabilia. Unsurprisingly, most it was rocks, occasionally labeled or marked in some way.
 
 They had kept every year's carved Hearth's Warming dolls. "Hey, there's some in here from the Apple family. Did they visit for Hearth's Warming?"
 
 Marble said, "Mm-hmm."
 
-In the next box which somehow still had dust covering it, Cadance found her present.
+In the next box, which somehow still had dust covering it, Cadance found her present.
 
-"I found my present Marble." She pulled it out. "Should we go somewhere else to look for yours?"
+"I found my present, Marble." She pulled it out. "Should we go somewhere else to look for yours?"
 
 Marble nodded.
 
 They left the attic and started to look in the backyard behind the farmhouse.
 
-Cadance saw a swing set and other long unused children's play equipment. She could tell it had once been used and loved daily by the family she was visiting.
+Cadance saw a swing set and other long-unused children's play equipment. She could tell it had once been used and loved daily by the family she was visiting.
 
-She went and sat down on a swing. Marble joined her and smiled.
+She went and gingerly sat down on a swing, testing it to make sure it could carry her weight. Marble joined her and smiled.
 
 "I take it you girls used to play here everyday?"
 
 Marble said, "Mm-hmm."
 
-As Cadance started to swing she saw something in the corner of her eyes: a present.
+As Cadance started to swing, she saw something in the corner of her eye: a present.
 
 ***
 
@@ -780,9 +768,9 @@ Twilight teased, "Just like you!"
 
 Twilight and Limestone were searching the crystal caves for their presents.
 
-Limestone was looking through a pile of rocks, while Twilight was scanning the crystals for anything that looked out of place.
+Limestone sifted through a pile of rubble, while Twilight scanned the crystals for anything that looked out of place.
 
-Neither of them were having any luck, so they decided to move deeper in the cave. they checked an empty mine cart on their way, no presents.
+Neither of them were having much luck, so they decided to move deeper into the cave. They checked an empty mine cart on their way; no presents.
 
 Twilight asked, "Do you have any idea why Cadance said Holder's Boulder had something to do with love?"
 
@@ -790,21 +778,19 @@ Limestone replied, "I don't know. I just don't want anypony touching it. That's 
 
 "Why can't anypony touch it?"
 
-"I don't know. Its supposed to bring us good luck. If it is we need that luck. Without it I don't know how we'd survive."
+"I don't know. It’s supposed to bring us good luck. And we need that luck. Without it, I don't know how we'd survive." She glanced around to make sure nopony could hear them, before continuing, “We have a big steam drill, part of our family for generations. It broke down a few years ago, and we can’t fix it. They just don’t make parts for it, anymore. Normally, we’d be fine, but…” she sucked in air between her teeth, “First Pinkie left the farm, then Maud, and now Marble’s making noises like she wants to leave, too. And I don’t know if my parents and I can do it all on our own.”
 
 "If you girls ever need help, I know Pinkie and her friends would always be willing to lend a hoof."
 
-Limestone paused for a second. "T– thank you."
+“We don’t need yo-” Limestone paused, mid-sentence, before muttering, "Thank you."
 
-After a bit more searching they made it to the same room where Luna and Marble found the drawing of the obsidian rock.
-
-Whoever hid Limestone's present did a repeat job, as she found it under the same pickaxe, although she didn't know that.
+After a bit more searching they made it to the same room where Luna and Marble found the drawing of the obsidian rock; whoever hid Limestone's present pulled the same trick twice, as they found it under the same pickaxe, although neither of them knew that.
 
 "Hey, we found my present."
 
-"Nice. Where do you think mine would be?"
+"Nice. Where do you think mine would be?" Twilight asked.
 
-"I think Pinkie hid it really well. We might want to just go back and search near the house."
+"I think Pinkie hid it really well. We might want to go back and search near the house."
 
 ***
 
@@ -814,11 +800,11 @@ Twilight giggled.
 
 ***
 
-Everypony was gathered back in front of Holder's Boulder. Everypony had found their present but Twilight.
+Everypony gathered back in front of Holder's Boulder, their presents in tow. Everypony save Twilight, who still hadn’t found hers.
 
 "Pinkie, I couldn't find my present, what do I do?"
 
-Pinkie blushed. "I may have hid it in my mane… but I have a good reason. I think everypony else should open their gifts first before us."
+Pinkie blushed. "I hid it really well, but you’re closer to it than you’d know. I think everypony else should open their gifts first before us, then I can help you find it."
 
 "Oh, okay."
 
@@ -828,7 +814,7 @@ They both nodded. Marble opened her gift first. It was a set of marbles: little 
 
 Maud looked over her shoulder, "Plagioclastic feldspar. From the lunar highlands. You're very lucky, Marble."
 
-Marble smiled at her gift before Luna opened hers. It's a set of hoof-ground lenses, for a telescope. Some of the finest, most optically-pure crystal.
+Marble smiled at her gift before Luna opened hers. Inside was a set of hoof-ground lenses, for a telescope, made of some of the finest, most optically-pure crystal.
 
 Luna hugged Marble. "Thank you, these will do wonders in my telescope back in Canterlot."
 
@@ -838,25 +824,31 @@ Marble said, "Mm-hmm."
 
 Twilight commented, "Those are some good gift ideas."
 
-Pinkie said, "Yea, maybe we can steal them!"
+Pinkie said, "Yeah, maybe we can steal them!"
 
 ***
 
 Pinkie pointed at Celestia and Limestone. "You two next!"
 
-Limestone opened her present first. (Celestia's gift description here.)
+Limestone opened her present first. Within a small wooden packing crate, she found a hoofful of metal… parts. Cogs, coils springs, a dampener, and a chain belt.
 
-She smiled up at Celestia. "Thank you."
+Pinkie peered over her sister’s shoulder. “Whatcha got there?”
 
-Celestia smiled back as she opened her gift. It's a roughly-cut cylinder of speckled marble.
+After studying the contents for just a moment, Limestone replied, “*Wait*. These are parts for our broken steam drill! But… but they don’t make spare parts for it anymore, it’s over a hundred years old!”
 
-Limestone explained, "It's the latest core sample I pulled out of the quarry. I can only offer you what is already yours: our hard work, and the stone to build Equestria."
+Celestia grinned, “Oh, I remember that model well. Dozens of them helped build modern Equestria.”
+
+Limestone smiled up at Celestia. "*Thank you*.”
+
+Celestia smiled back as she opened her gift, a roughly-cut cylinder of speckled marble.
+
+Limestone explained, "That’s the latest core sample I pulled out of the quarry. I can only offer you what’s already yours: our hard work, and the stone to build Equestria."
 
 Celestia joked, "This'll be in a museum one day."
 
 ***
 
-Twilight said, "i think she right, it would end up in some museum in Canterlot."
+Twilight said, "I think she right, it would end up in some museum in Canterlot."
 
 Pinkie said, "Celestia's good at giving gifts."
 
@@ -864,11 +856,9 @@ Pinkie said, "Celestia's good at giving gifts."
 
 Pinkie pointed at Cadance and Maud. "You two!"
 
-Maud opened her present first, then, in her typical deadpan voice, said, "Galoshes. So my hooves won't get wet as I explore the flooded caves beneath Ponyville. How very practical. I love them." For the briefest moment, the corners of her mouth turned up just a fraction of an inch, into what, for Maud, was a beaming smile. Then a fifth boot fell out, sized for a foal, that's just the right size for Boulder to ride in.
+Maud opened her present first, then, in her typical deadpan voice, said, "Galoshes. So my hooves won't get wet as I explore the flooded caves beneath Ponyville. How very practical. I love them." For the briefest moment, the corners of her mouth turned up just a fraction of an inch, into what, for Maud, was a beaming smile. Then a fifth boot fell out, sized for a foal—just the right size for Boulder to ride in.
 
-Cadance smiled as she opened her gift, it's a mosaic made from gems from their mine.
-
-"It's so beautiful! Thank you."
+Cadance’s jaw dropped as she opened her present. Inside the large, flat package was a tile mosaic, made with gems from the family’s mine. The mosaic depicted the princess and Shining Armor, horns crossed, a field of magenta energy swirling around them. Cadance instantly recognized it; their wedding day, when they drove Chrysalis and her swarm out of Canterlot. "It's so beautiful! Thank you."
 
 "You're welcome."
 
@@ -884,23 +874,27 @@ Pinkie pointed to her parents. "You two now!"
 
 Her parents hadn't gotten each other a gift, instead the four princesses and the four Pie daughters worked together to get them something special.
 
-(Parent gift description.)
+From the princesses, Cloudy opened a set of fine spices from the Dragonlands. Jars of ground jasper, saltpeter, and metal hydrides promised to bring some flavor to the Pie kitchen. Cloudy adjusted her glasses, and said, “I do not promise to use these in abundance, but neither will they see neglect. Thank you.”
 
-They both smiled and said thank you to everypony.
+And from the Pie sisters, Igneous tore open a package of new collars and ties. 
 
-***
-
-
+A tear came to Igneous’s eye, “This is exactly what I wanted. Thank you, dears.”
 
 ***
+“Oo! Do you think your mom would like draconic spices?”
 
+Pinkie rubbed her chin in thought. “Uh… maybe! I know I would! And that was the right call, getting dad a new tie. Besides a new razor or maybe a hat, there isn’t much he’d want.”
+
+“...Razor… got it…” Twilight made a note to herself. 
+
+***
 Pinkie turned to Twilight. "Now it's our turn!"
 
 Twilight watched as Pinkie opened her gift. It was a small unassuming key.
 
 Pinkie asked, "What's it for?"
 
-Twilight blushed. "the castle. I want you to feel welcome there anytime you want. I want it to be your house too, if you want."
+Twilight blushed. "The castle. I want you to feel welcome there anytime you want. I want it to be your house too, if you want."
 
 Pinkie hugged Twilight. "Oh, I love it so much! And I love you so much!"
 
@@ -908,27 +902,30 @@ Twilight hugged back. "I also had a new kitchen installed that's up to the same 
 
 Pinkie wiped away a few tears. "I don't think I could ever ask for a better marefriend."
 
-Twilight blushed as Pinkie pulled a small box out of her mane.
 
-Pinkie said, "Here, this is for you."
 
-Twilight took it in her magic and opened it slowly. After removing all the wrapping, she opened the box to reveal wedding ring.
+Twilight blushed as she looked around. “Alright… can you help me find my- oh!” 
 
-Pinkie asked, "Twilight Sparkle, will you marry me?"
+Pinkie reached up into her mane, and pulled out a small box of her own. "Here, this is for you."
 
-Even thought Twilight thought it would happen, she wasn't prepared for it. She even got a little carried away with her excitement. She hopped around Pinkie like a school filly shouting yes over and over. After a few laps around her fiance, Twilight stopped and they stared into each other's eyes. they leaned forward and their lips met.
+Twilight took it in her magic, and unwrapped it slowly. Inside, she found a hinged box. *No!* Her hear fluttered as she cracked it open; the wedding ring—her wedding ring—twinkled in the evening light. “Pinkie, I-”
 
-Pinkie wrapped her hooves around Twilight and squeezed her. Both of them wore blushes that consumed their faces, but they didn't care. Everypony present was family to them.
+She looked over just as Pinkie knelt down on one knee. "Twilight Sparkle, will you marry me?"
+
+Even though Twilight thought it might happen, she still wasn't prepared for it. A rush of emotions washed over her, and before she knew it, she was hopping around Pinkie like a school filly, shouting, 
+“Yes!” over and over. After a few laps around her fiance, Twilight stopped, and they gazed into each other's eyes. They leaned forward, and their lips met.
+
+Pinkie wrapped her hooves around Twilight, and *squeezed*. Both of them blushed furiously, but they didn't care. Everypony present was family to them.
 
 ***
 
-Pinkie said, "they know how to write a cute Twilight."
+Pinkie sighed. "D’awww. They know how to write a cute Twilight."
 
 Twilight blushed. "You're cuter."
 
 ***
 
-After they broke the kiss, Holder's Boulder started shaking. Everypony stepped back.
+After they broke from their kiss, Holder's Boulder started shaking. Everypony stepped back.
 
 Limestone asked, "What's happened to my boulder?!"
 
@@ -940,9 +937,9 @@ Limestone asked, "Can we stop it?"
 
 Cadance said, "I don't think we can."
 
-The top of the boulder shot off and the sides went flying. Inside was a giant baby dragon. It looked like a gigantic version of Spike when he had been hatched, but this dragon was slate gray.
+The top of the boulder shot off, and the sides fell away. Inside was a giant baby dragon. They looked vaguely like a slate-gray, newly-hatched Spike, only they were as big as Celestia.
 
-Luna said, "That's incredible!"
+"That's incredible!" Luna gasped.
 
 Twilight asked, "How did this happen?"
 
@@ -956,7 +953,7 @@ Pinkie asked, "So, the love Twilight and I feel for each other is what pushed it
 
 "Exactly, Pinkie."
 
-"Wow."
+"Wowsers!"
 
 Everypony took in the sight of the dragon as it started sucking on its tail.
 
@@ -972,8 +969,8 @@ Pinkie said, "I agree, and it did remind of something I love to do though."
 
 "What's that?"
 
-Pinkie leaned forward until their lips met. they kissed passionately.
+Pinkie leaned forward until their lips met for a passionate kiss.
 
-After the kiss, Twilight said, "I love you, Pinkie."
+After the kiss, Twilight murmured, "I love you, Pinkie."
 
 Pinkie smiled. "I love you too, Twilight."
