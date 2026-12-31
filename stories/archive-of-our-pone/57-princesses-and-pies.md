@@ -814,3 +814,166 @@ Twilight giggled.
 
 ***
 
+Everypony was gathered back in front of Holder's Boulder. Everypony had found their present but Twilight.
+
+"Pinkie, I couldn't find my present, what do I do?"
+
+Pinkie blushed. "I may have hid it in my mane… but I have a good reason. I think everypony else should open their gifts first before us."
+
+"Oh, okay."
+
+Pinkie pointed at Marble and Luna. "You two want to go first?"
+
+They both nodded. Marble opened her gift first. It was a set of marbles: little white spheres of lunar regolith.
+
+Maud looked over her shoulder, "Plagioclastic feldspar. From the lunar highlands. You're very lucky, Marble."
+
+Marble smiled at her gift before Luna opened hers. It's a set of hoof-ground lenses, for a telescope. Some of the finest, most optically-pure crystal.
+
+Luna hugged Marble. "Thank you, these will do wonders in my telescope back in Canterlot."
+
+Marble said, "Mm-hmm."
+
+***
+
+Twilight commented, "Those are some good gift ideas."
+
+Pinkie said, "Yea, maybe we can steal them!"
+
+***
+
+Pinkie pointed at Celestia and Limestone. "You two next!"
+
+Limestone opened her present first. (Celestia's gift description here.)
+
+She smiled up at Celestia. "Thank you."
+
+Celestia smiled back as she opened her gift. It's a roughly-cut cylinder of speckled marble.
+
+Limestone explained, "It's the latest core sample I pulled out of the quarry. I can only offer you what is already yours: our hard work, and the stone to build Equestria."
+
+Celestia joked, "This'll be in a museum one day."
+
+***
+
+Twilight said, "i think she right, it would end up in some museum in Canterlot."
+
+Pinkie said, "Celestia's good at giving gifts."
+
+***
+
+Pinkie pointed at Cadance and Maud. "You two!"
+
+Maud opened her present first, then, in her typical deadpan voice, said, "Galoshes. So my hooves won't get wet as I explore the flooded caves beneath Ponyville. How very practical. I love them." For the briefest moment, the corners of her mouth turned up just a fraction of an inch, into what, for Maud, was a beaming smile. Then a fifth boot fell out, sized for a foal, that's just the right size for Boulder to ride in.
+
+Cadance smiled as she opened her gift, it's a mosaic made from gems from their mine.
+
+"It's so beautiful! Thank you."
+
+"You're welcome."
+
+***
+
+Twilight said, "It's cute they thought of Boulder."
+
+Pinkie nodded in agreement.
+
+***
+
+Pinkie pointed to her parents. "You two now!"
+
+Her parents hadn't gotten each other a gift, instead the four princesses and the four Pie daughters worked together to get them something special.
+
+(Parent gift description.)
+
+They both smiled and said thank you to everypony.
+
+***
+
+
+
+***
+
+Pinkie turned to Twilight. "Now it's our turn!"
+
+Twilight watched as Pinkie opened her gift. It was a small unassuming key.
+
+Pinkie asked, "What's it for?"
+
+Twilight blushed. "the castle. I want you to feel welcome there anytime you want. I want it to be your house too, if you want."
+
+Pinkie hugged Twilight. "Oh, I love it so much! And I love you so much!"
+
+Twilight hugged back. "I also had a new kitchen installed that's up to the same amenities as Sugarcube Corner. So, you can bake whatever you want when you're with me."
+
+Pinkie wiped away a few tears. "I don't think I could ever ask for a better marefriend."
+
+Twilight blushed as Pinkie pulled a small box out of her mane.
+
+Pinkie said, "Here, this is for you."
+
+Twilight took it in her magic and opened it slowly. After removing all the wrapping, she opened the box to reveal wedding ring.
+
+Pinkie asked, "Twilight Sparkle, will you marry me?"
+
+Even thought Twilight thought it would happen, she wasn't prepared for it. She even got a little carried away with her excitement. She hopped around Pinkie like a school filly shouting yes over and over. After a few laps around her fiance, Twilight stopped and they stared into each other's eyes. they leaned forward and their lips met.
+
+Pinkie wrapped her hooves around Twilight and squeezed her. Both of them wore blushes that consumed their faces, but they didn't care. Everypony present was family to them.
+
+***
+
+Pinkie said, "they know how to write a cute Twilight."
+
+Twilight blushed. "You're cuter."
+
+***
+
+After they broke the kiss, Holder's Boulder started shaking. Everypony stepped back.
+
+Limestone asked, "What's happened to my boulder?!"
+
+Twilight said, "I don't know."
+
+It started to crack as the shaking intensified.
+
+Limestone asked, "Can we stop it?"
+
+Cadance said, "I don't think we can."
+
+The top of the boulder shot off and the sides went flying. Inside was a giant baby dragon. It looked like a gigantic version of Spike when he had been hatched, but this dragon was slate gray.
+
+Luna said, "That's incredible!"
+
+Twilight asked, "How did this happen?"
+
+Cadance answered, "It was you love! That's what I was feeling."
+
+Limestone asked, "What do you mean."
+
+"This dragon egg has been absorbing the love from your family for hundreds of years. It's been waiting to hatch until it had the love it needed!"
+
+Pinkie asked, "So, the love Twilight and I feel for each other is what pushed it over the edge?"
+
+"Exactly, Pinkie."
+
+"Wow."
+
+Everypony took in the sight of the dragon as it started sucking on its tail.
+
+Pinkie said, "So, what should we name him? Gray Goober? Slim Slate? Big Boulder?"
+
+Limestone shouted, "What do you mean what should we name him! He's had a name for centuries: Holder!"
+
+***
+
+Twilight said, "That is a pretty fitting name, and that was a cute story."
+
+Pinkie said, "I agree, and it did remind of something I love to do though."
+
+"What's that?"
+
+Pinkie leaned forward until their lips met. they kissed passionately.
+
+After the kiss, Twilight said, "I love you, Pinkie."
+
+Pinkie smiled. "I love you too, Twilight."
