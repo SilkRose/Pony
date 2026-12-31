@@ -168,11 +168,11 @@ Celestia laughed.
 
 "Sorry."
 
-"It's fine. They very date is tied to my age."
+"It's fine. The very date is tied to my age."
 
 "Can you tell me more about Holder? If you remember."
 
-Celestia nodded, and Limestone abandoned her search, entirely, listen to her.
+Celestia nodded, and Limestone abandoned her search, entirely, to listen to her.
 
 "He was once captain of my royal guard, long ago. Out of every captain who’s ever served me, he was one of the best."
 
@@ -402,7 +402,7 @@ Pinkie asked, "Everypony has to know that one, right?"
 
 Everypony nodded.
 
-Igneous hummed a crisp D major chord, then led them in song. His voice was like a pipe organ. Cloudy sang clear. Limestone sounded like a rock crusher. Maud was as monotone as ever. Pinkie was as cute as could be. And Marble mimed along.
+Igneous hummed a crisp D major chord, then led them in song. His voice was like a pipe organ. Cloudy sang clear. Limestone sounded like a rock crusher. Maud was as monotone as ever. Pinkie was cute as could be. And Marble mimed along.
 
 Twilight sang with anticipation gripping her heart. Cadance sang with love. Luna sang with pride from her victory. And Celestia sang with poise and grace.
 
