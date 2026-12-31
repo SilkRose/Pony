@@ -58,7 +58,7 @@ Limestone growled, "I'll show you harmless-"
 
 Pinkie interrupted what Limestone was about to say. "And yes, I told them not to touch your special rock."
 
-While Limestone continued to grumble to herself, Pinkie moved on to Maud. "This is my older sister, Maud! She's the first Pie to get her rocktorate! We're so proud of her!
+While Limestone continued to grumble to herself, Pinkie moved on to Maud. "This is my older sister, Maud! She's the first Pie to get her rocktorate! We're so proud of her!"
 
 "Hello. I'm Maud."
 
@@ -74,7 +74,7 @@ Pinkie continued, "She doesn't talk much."
 
 Marble nodded.
 
-"Twilight, would you like to introduce the princess party?
+"Twilight, would you like to introduce the princess party?"
 
 Twilight stepped forward. "Of course! My name is Twilight Sparkle. I am the Princess of Friendship and the Element of Magic." She blushed a little before continuing, "I'm also Pinkie's marefriend."
 
@@ -186,7 +186,7 @@ Pinkie nodded.
 
 "I wonder if the Holder Cobblestone stuff is also true?"
 
-Pinkie shrugged. "If it is true, that'd be *so* cool!
+Pinkie shrugged. "If it is true, that'd be *so* cool!"
 
 ***
 
@@ -230,7 +230,7 @@ Marble said, "Mm-hmm."
 
 Marble giggled.
 
-Trotting into an offshot of the cave with minecart tracks going into it, Marble and Luna searched every inch of the room until the Pie found it. It was lying under a pickaxe near the end of the track
+Trotting into an offshot of the cave with minecart tracks going into it, Marble and Luna searched every inch of the room until the Pie found it. It was lying under a pickaxe near the end of the tracks.
 
 Marble brought it to Luna with a smile.
 
@@ -240,7 +240,7 @@ Marble brought it to Luna with a smile.
 
 "They're writing my sisters really well!"
 
-Twilight snickered, "I can definitely see Luna getting competitive with Celestia."
+Twilight snickered. "I can definitely see Luna getting competitive with Celestia."
 
 ***
 
@@ -260,7 +260,7 @@ They trotted to Holder's Boulder. While Maud searched the clearing surrounding i
 
 "Limestone is sure."
 
-Cadance let out a quiet hum. "Where did it come from?
+Cadance let out a quiet hum. "Where did it come from?"
 
 "Holder found it in a dragon's nest."
 
@@ -344,13 +344,13 @@ Igneous stroked his chin. "Wouldst thou be willing to go with our daughter befor
 
 Twilight said, "I did not see that coming."
 
-""Neither did I!" Rainbow chuckled, settling into the group. "Yeah, Pinkie, when you going to propose?"
+"Neither did I!" Rainbow chuckled, settling into the group. "Yeah, Pinkie, when you going to propose?"
 
-"As much as I love Twilight, we've only been dating twenty five day now."
+"As much as I love Twilight, we've only been dating twenty five days now."
 
 Twilight nodded. "Yeah, I'm not ready for that yet either."
 
-"Oo, but there's just so much to a wedding that needs to be planned in advance!" Rarity chimed in, summoning her couch and taking a seat. "Why, most couples need at least a year! The venue, the catering—and, of course, the dresses!"
+"Oh, but there's just so much to a wedding that needs to be planned in advance!" Rarity chimed in, summoning her couch and taking a seat. "Why, most couples need at least a year! The venue, the catering—and, of course, the dresses!"
 
 "She's right about the caterin'; best ta put yer order in early."
 
@@ -594,7 +594,7 @@ Limestone chipped away at her tail, thankful for how simple it was. "Are princes
 
 Limestone stopped for a second as she reconsidered her attitude. "Can you help me get my face right? I don't have a mirror."
 
-"Certainly, but I will need your help with my flank."
+"Certainly, but I will need your help with my flanks."
 
 Limestone couldn't tell if she was joking or not, so she just laughed.
 
@@ -676,7 +676,7 @@ Maud set the present on her back. "Okay, now let's look for yours."
 
 Celestia smiled as they continued to look for her gift.
 
-They searched all throughout the quarry, but couldn't find it. They did find one for Cadance, but they left it where they found it.
+They searched all throughout the quarry, but couldn't find it. They did find one for Pinkie, but they left it where they found it.
 
 They started to trot out of the quarry up to the rock fields.
 
@@ -881,6 +881,7 @@ And from the Pie sisters, Igneous tore open a package of new collars and ties.
 A tear came to Igneous's eye, "This is exactly what I wanted. Thank you, dears."
 
 ***
+
 "Oo! Do you think your mom would like draconic spices?"
 
 Pinkie rubbed her chin in thought. "Uh… maybe! I know I would! And that was the right call, getting dad a new tie. Besides a new razor or maybe a hat, there isn't much he'd want."
@@ -888,6 +889,7 @@ Pinkie rubbed her chin in thought. "Uh… maybe! I know I would! And that was th
 "…Razor… got it…" Twilight made a note to herself.
 
 ***
+
 Pinkie turned to Twilight. "Now it's our turn!"
 
 Twilight watched as Pinkie opened her gift. It was a small unassuming key.
@@ -902,13 +904,11 @@ Twilight hugged back. "I also had a new kitchen installed that's up to the same 
 
 Pinkie wiped away a few tears. "I don't think I could ever ask for a better marefriend."
 
-
-
 Twilight blushed as she looked around. "Alright… can you help me find my- oh!"
 
 Pinkie reached up into her mane, and pulled out a small box of her own. "Here, this is for you."
 
-Twilight took it in her magic, and unwrapped it slowly. Inside, she found a hinged box. *No!* Her hear fluttered as she cracked it open; the wedding ring—her wedding ring—twinkled in the evening light. "Pinkie, I-"
+Twilight took it in her magic, and unwrapped it slowly. Inside, she found a hinged box. *No!* Her heart fluttered as she cracked it open; the wedding ring—her wedding ring—twinkled in the evening light. "Pinkie, I-"
 
 She looked over just as Pinkie knelt down on one knee. "Twilight Sparkle, will you marry me?"
 
