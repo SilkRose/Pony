@@ -414,3 +414,101 @@ Twilight giggled. "I think most ponies do, Pinkie."
 
 ***
 
+Pinkie stepped forward and announced, "We're going to carve our Hearth's Warming dolls now!"
+
+"Carve?" Cadance asked.
+
+Pinkie nodded. "We carve them out of rock each year. This year we're going to do it in teams since last year some of the Apples had trouble making their dolls."
+
+Everypony nodded.
+
+Pinkie pushed them together like before but in different teams.
+
+"Team one!" Pinkie pushed her parents to Cadance.
+
+"Team two!" Maud was pushed to Twilight.
+
+"Three!" Marble was pushed to Celestia.
+
+"Four!" Limestone was pushed to Luna.
+
+Pinkie looked around and realized she wasn't on a team. "Twilight, Maud, can I join your team?"
+
+Twilight nodded with a smile and Maud said, "Sure."
+
+***
+
+Twilight said, "That sounds fun. I'd love to carve my doll with you Pinkie."
+
+Pinkie nodded. "I'd love that as well."
+
+***
+
+Cadance was doing her best, but carving with a pick was a lot harder than if she used her magic directly. It also didn't help that Pinkie's parent's were more interested in asking about their daughter's relationship than teaching her how to carve.
+
+Cloudy asked, "Can you read the love between two ponies?"
+
+Cadance smiled as she focused on their love. they never even noticed since her horn was already lit from the pick in her telekinesis.
+
+"I can tell you two share a love that is true. It's deep and lasted for decades."
+
+Cloudy nodded.
+
+Igneous asked, "Can you tell us of thee daughter's love?"
+
+Cadance smiled. "I don't need to sense them to tell you their in love. Just look at the way Pinkie looks at Twilight. She loves that mare more than anything in the world."
+
+"And what of Twilight. Does she love our daughter true?"
+
+"Absolutely. I could sense she's anticipating something love related soon, but I haven't figured out what yet."
+
+Cloudy clarified, "Pinkie is planning to propose to the princess."
+
+"Does Twilight know she's going to ask her?"
+
+"We might have said something that implied it."
+
+***
+
+Pinkie said, "I hope she says yes!"
+
+Twilight giggled. "Of course I'm going to say yes, Pinkie!"
+
+***
+
+Twilight was slowly getting the hang of carving. Pinkie was teaching her well. While they were all carving Twilight was asking questions.
+
+"We don't really know much about dragons. Do you think Limestone would let us study Holder's Boulder?"
+
+Pinkie shook her head. "She gets mad anytime anypony even touches it. She'd go crazy if you tried to move it or study it."
+
+"Why do you think Cadance mentioned love? Does the egg have something to do with love?"
+
+Maud shrugged.
+
+Pinkie said, "I don't know. How's the doll going?"
+
+Twilight looked down at her half finished doll. "surprisingly well."
+
+After a few seconds of silence Maud asked, "Do you ever think rocks are happy to be carved into stuff?"
+
+Pinkie answered, "I'm sure all our dolls love being turned into adorable decorations!"
+
+Twilight didn't say anything and continued to work on her doll. Before she could finish, she found herself wrapped in another hug from Pinkie.
+
+"I love you, Twilight."
+
+Twilight blushed. "I love you too, Pinkie."
+
+After the hug was over Twilight managed to finish her doll with only a little help from Maud and Pinkie.
+
+Her doll turned out reasonably well for her first time.
+
+***
+
+Pinkie said, "that reminds me," before she hugged Twilight. "I love you, Twilight."
+
+Twilight blushed and returned the hug. "I love you too, Pinkie."
+
+***
+
