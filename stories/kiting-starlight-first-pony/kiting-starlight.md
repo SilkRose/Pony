@@ -236,7 +236,7 @@ First thing after we paid, Starlight asked me, "You wanna go fly?"
 
 Yes, Star. You sound *exactly* like that when you're excited.
 
-That's when she showed me her kite. From my highly extensive reading on the subject, I easily identifed it as a simple diamond kite, with an extra—some might say superfluous—pair of reinforcing struts.
+That's when she showed me her kite. From my highly extensive reading on the subject, I easily identified it as a simple diamond kite, with an extra—some might say superfluous—pair of reinforcing struts.
 
 What? They are!
 
@@ -284,15 +284,29 @@ You steal two things and—
 
 Honestly, you steal a few things here and there and everypony automatically assumes you stole everything you own!
 
-[TODO: CONVERT THE BELOW, & INTEGRATE THE PUBLISHED DRAFT]
+Anyway, where was I? Oh, yea, my kite workshop.
 
+My kite workshop had been instrumental in my plan to befri— destroy Starlight Glimmer.
 
+I built my own kite and even made ones for Starlight's and Sail's friends. Of course they all loved them. It was a good feeding day even if I had to endure all those hugs.
 
-My kite workshop had been instrumental in my plan to ~~befriend~~ destroy Starlight Glimmer. I built my own kite and even made ones for Starlight's and Sail's friends. Of course they all loved them. It was a good feeding day even if I had to endure all those hugs.
+Yes, I like your hugs now—
 
-Speaking of said workshop, it held a broken kite, Maud's. Last time it had flown, it crashed into a tree. I lived up to my new name and became the local kite mechanic. I’d fixed the frame and sewn together a fresh sail; the fabric had spent the whole night drying, from its dye job, and I just needed to put it all back together. 
+No I don't need one—
 
-Maud was supposed to fly with me and Starlight today, after a lecture I was also helping Maud with. I sat down to begin the final assembly. I needed to get it done, then get to Maud's lecture. I downed my third cup of coffee, and got to work.
+Okay fine, I want a hug.
+
+Getting back on track. Maud's kite was on my workbench at the time. It was damaged from hitting a tree.
+
+You don't need to mention that I was the one flying it when it hit the tree!
+
+Anyway, I’d fixed the frame and sewn together a fresh sail; the fabric had spent the whole night drying, from its dye job, and I just needed to put it all back together. 
+
+I needed to get it done in time for Maud's lecture I was helping with.
+
+Of course it was about rocks! they're all about rocks.
+
+I downed my third cup of coffee from my *borrowed* coffee machine and got to work.
 
 ***
 
