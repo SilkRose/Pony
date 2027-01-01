@@ -1,354 +1,290 @@
 # Kiting Starlight
 
-As soon as I closed and locked the door behind me, I transformed back into my normal self. I was staying at the Mane-Stay Inn in Ponyville. My mission was simple: destroy Starlight Glimmer. Renting the room was the very first step.
+Where should I start?
 
-I dumped my meager luggage onto the bed with my bag of stolen bits. Enough to comfortably pay for the next few months. Taking stock of my room, I saw a modest reading chair, a nook that one might charitably call a kitchenette, a coffee maker, and--
+I had just checked into Ponyville's Mane-Stay Inn. Renting the room was, of course, only the first step in my mission to destroy Starlight Glimmer.
 
-My eyes locked onto something hanging on the wall. Ponies would probably call it an innocuous piece of art — an abstract painting, maybe of wind, or flowing mana, swirls of darker purple and teal atop a pale purple background.
+After putting away my luggage and my bag of completely legally-acquired bits, I looked around the room. It was quite spartan—barely fit for a pony, much less a Queen. The only decoration I saw was a painting with Starlight's colors.
 
-Starlight Glimmer's colors.
+No, you can't see it.
 
-I tore the painting down with a flare of my horn, shredding the offending thing with relish, savoring every moment until there was nothing left. I laughed at the scraps, "Take that, Starlight Glimmer!"
+Where is it now? Well…
 
-Why yes, I *do* have a flair for the dramatic.
+It was, ah… I'm afraid that the painting ended up destroyed. Somehow.
 
-I had spent months crafting this plan. Everything before it had ended in failure, sure, but I knew this time would be different. And I was right. It was.
+Don't give me that look.
 
-I was going to do what I did best: befriend her. Don't laugh! It's a changeling’s natural element, after all. It's how we fed—how we were *supposed* to feed—and it would be the instrument of Starlight's destruction. She would be the power source of her own undoing. It was really quite ingenious.
+My fault? *Moi?*
+
+Come now, why must you always suspect—
+
+—fine. Yes, it was my fault. I shredded it. Are you happy now?
+
+Don't you 'Chryssy' me! I've changed!
+
+Fine! I'll pay them back later. I still have some of those bits that I definitely earned legitimately.
+
+Moving on, I had spent months crafting my plan. Just because all my other plans failed didn't mean this one would. I knew this time would be different. And I was right!
+
+I was going to do what I do best: befriend and seduce her.
+
+Don't laugh! I'm a changeling. Love is my element.
+
+I planned to feed on her love and use it as the instrument of her own destruction. It was really quite ingenious, if I do say so myself.
 
 Well, yes, I know that *now.* But you have to understand, I was… in a different headspace back then.
 
-I cleared the bed and crawled in for the night after resolving to spin my self a more fitting cocoon some other time. It was late. Starlight wouldn't be up until morning. I needed to find her at just the right time to initiate first contact. Tomorrow would be the start of it all. Tomorrow would be the first day of Starlight's downfall.
+I called it a night. I was too tired to make a proper cocoon, but I was excited for the first day of Starlight's downfall.
 
 I told you not to laugh!
 
 ***
 
-The next morning, I stepped out of the inn and trotted towards Sugarcube Corner. As much as I detested Starlight’s friends—no offense—I thought they would be useful in my master plan. The annoying pink one—
+I left for Sugarcube Corner the next morning. As much as I detested Starlight’s friends—no offense—I needed them for my master plan. The annoying pink one—
 
-What? That's how I thought of her!
+What?
 
-Fine. I thought that *Pinkie Pie* would be the perfect introduction for Sail Lite.
+That's how I thought of her!
 
-Yes, my disguise: a unicorn with pale green fur, a pink mane, and blue eyes. Sail Lite's cutie mark was a kite, the perfect object to get Starlight's attention. Her affect, mild and unassuming. Laid-back, even. I had created the perfectest backstory—
+Fine. *Pinkie Pie* was my test run to introduce Sail Lite.
+
+Yes, my disguise. I picked a kite cutie mark to get Starlight's attention, and I'd say that it worked quite well. I gave her the perfectest backstory—
 
 Please don't interrupt me with pointless pedantry.
 
-Whatever you say. I had given Sail a perfect backstory to appeal to Starlight's desires.
+Whatever you say. The backstory I gave Sail was perfectly crafted after Starlight's desires.
 
-Quit giggling! I meant her sensibilities.
+Quit giggling!
 
-Well… desires too. Don't try to deny it, Star. Anyway, I already knew that Sail and Starlight were going to be best friends by the time I was done.
+I meant her… you know… sensibilities.
 
-I didn't make it halfway to my destination before the annoyi— before Pinkie Pie found me. She bounced right in front of me and exclaimed, "Hey! You're new to Ponyville!"
+Well… desires too.
 
-Why am I doing the voice? For accuracy, of course. I assumed that you meant it when you asked me to tell the story as accurately as possible.
+Don't try to deny it, Star. I made Sail perfect for you. Right from the beginning, I could tell exactly how you felt whenever you looked at me. My, my, the things on your mind…
+
+Oh, you'd rather I didn't share? Whyever not?
+
+I'm only teasing, Star.
+
+Anyway, I'd made it three steps out of the inn when the annoyi— when Pinkie Pie ran right up to me and yelled in my face, "Hey! You're new to Ponyville!"
+
+Why am I doing the voice? For accuracy, of course. Did you not ask me to tell the story honestly? I assumed that you meant it.
 
 Should I not use her voice?
 
-Too bad. I replied to Pinkie Pie with something like, "That I am. Name’s Sail Lite. You?"
+Too bad. After introducing myself, I asked Pinkie Pie to help me find somepony sharing my interest in kites, wink wink, nudge nudge. She obviously played right into my hooves. She told me that Starlight worked at the school and offered to take me there herself. She also said, "Sometimes I forget I have a job there. In fact, I'm supposed to be teaching today!"
 
-"Pinkie Pie!"
+I swear, those were her exact words!
 
-"I was just looking around town. I'm trying to find ponies sharing my interests. Would you be able to help?"
+Yes, I'm sure!
 
-"Of course I can! What do you like? Books, parties, dresses, parties, animals, parties, apples, parties, or flying?"
+Despite Pinkie Pie's incessant jabbering—I mean, highly engaging small talk—we somehow arrived in one piece.
 
-My ears perked up at the last one. "I like flying kites. My cutie mark is even a kite."
-
-Pinkie thought for a moment. "Ooh, Starlight likes to fly kites!"
-
-"Do you know where I might find this Starlight at this time?"
-
-"She's probably at the School of Friendship. She's the guidance counselor."
-
-"Can you point me in the right direction?"
-
-Pinkie smiled. "I can do better! I can take you there. I forget I have a job there sometimes. I'm supposed to be teaching today."
-
-I swear, that's what she said!
-
-I endured the trek to the school with the pink menace beside me. That pony never shut up. Don't tell her I said this, but her welcome song could drive a herd of sheep off a cliff. I resisted every urge to *tell* her to shut up by thinking about how satisfying it would be when my plan was complete. I considered the pink menace an idiot, but a useful idiot.
+Don't tell her I said this, but at the time I saw her as little more than an unusually annoying food source.
 
 I already told you, that's how I thought of her back then! Obviously it isn't anymore!
 
-Pinkie Pie's heart brimmed with passion. I picked her as my meal ticket, at least in the short run, because befriending her would be so trivial. The pony seemed to suffer from a pathological urge to befriend everycreature she met.
+When we got there, I confidently strolled into Starlight's office with absolutely zero thoughts of violence whatsoever.
 
-Once we reached the school, Pinkie showed me to the counselor’s room and left for her classroom. Finally alone and this close to Starlight, I took a moment to compose myself and prepare for our first meeting—at least, Sail Lite's first meeting.
+Okay, maybe one or two.
 
-*Introduce yourself and get her interested enough for a second meeting.*
+…I wanted to blast her in the face with a laser beam.
 
-I took a deep breath and knocked on the door.
+Don't act all high and mighty, Star. You told me all about your alternate timeline adventures. Remember? You did the exact same thing to Twilight!
 
-*Just like we practiced, don't shoot her in the face with a laser beam. Yet.*
+You know, I still think we should visit the timeline where I beat you.
 
-Yes, that's exactly what I was thinking.
+Why not? It'd be fun!
 
-Starlight said, "Come in," and—
+Oh, psh. I'm sure you'd be safe. You'd have me there the whole time.
 
-Yes, Star, that is how you sound. Are you ponies going to keep interrupting me?
+Where were we again? Ah yes. I immediately impressed Starlight with my natural charisma, stunning good looks, and vast knowledge of kites—
 
-I entered the room and approached Starlight's desk. I gave her my well-rehearsed speech: "Hello, nice to meet you! My name is Sail Lite, and I'm new in town. I just got here when a teacher at this school found me. I think her name was Pinkie Pie? I'm looking for ponies with similar interests. She brought me here when I mentioned kites."
+That last one was a joke, Star, I swear!
 
-My efforts at practice clearly paid off. I said the whole thing without violence.
+She asked me, "What'cha been flying lately? I mostly just fly my little ole diamond kite."
 
-"My name is Starlight Glimmer, and yes, I do love to fly kites!"
+Yes, Star, that is exactly how you sound. "Little ole diamond kite." You're lucky that didn't turn me away right then and there. Are you ponies going to stop interrupting me?
 
-"Oh, how wonderful."
+It was at that exact moment when I realized I knew absolutely nothing about kites.
 
-"What'cha been flying lately? I mostly just fly my little ole diamond kite."
+Yes, laugh it up. I know more than enough about them now. I bet I know even more than you!
 
-It suddenly dawned on me that I knew absolutely nothing about kites.
+What was that, Star?
 
-Yes, laugh it up. I know all about them now.
+Honestly? I didn't even have a kite yet. I'm good, aren't I?
 
-There hadn’t been much room for them, deep within the Hive.
+Ow! Hey, don't hit me!
 
-I was cursing myself for picking kites intead of something simple, like geology, arcane power, or world domination, but it was too late. So I bluffed. "I brought a diamond kite with me, too, but I’m planning on building something bigger once I get set up."
+*Obviously* it didn't hurt. My exoskeletal armor protects me, but—
 
-"That sounds—"
+*What* did you just call me?
 
-A knock on the door interrupted Starlight. She apologized to me and opened it. "Sorry, one second. Who is it?"
+I'll show *you* who's a "Drama Queen!" Get back here!
 
-A blue griffon entered the room—
+…
 
-Gallus, right. He told her that he had something he wanted to talk about.
+Now, where was I?
 
-Starlight nodded before turning to me. "Why don't we do lunch tomorrow to continue this conversation?"
+Right. Some student interrupted us.
 
-"Sounds good, when and where should we go?"
+A blue gryphon, I think. Does it matter?
 
-"My lunch break’s at noon, and we can go to the Hayburger. It's not too far from the school."
+Yes, him. Right after he came in, Starlight asked me out. I scored a lunch date at our first meeting, just like I knew I would.
 
-I nodded. "See you tomorrow."
+Admit it, Star. I'm irresistable.
 
-Starlight replied with a smile, "See you tomorrow!"
+What did you say?
 
-With that, I left the room. First contact went reasonably well, but I had more to do. I needed to find the school’s library. Luckily, a student found me. Unluckily, it was a student I dreaded seeing again.
+I'm "something, all right"? And what exactly would that *something* be?
 
-"Hello," Ocellus said.
+You know I am!
 
-"Hi, do you know where the library is?"
+The next thing that happened was, well…
 
-"I sure do!” Ocellus beamed. Of course that eager little bookbug knew the way to the library.
+Star? Do I need to tell her that part? 
 
-“What's your name? Are you a new student here?" Of course she'd want to befriend every—
+…
 
-I followed Ocellus to the library. "My name is Sail Lite. I'm trying to find some books about kites. I just transferred today."
+Alright. I'll tell it.
 
-She smiled and said, "My name's Ocellus, by the way."
+Making it through my first meeting with Starlight left me feeling on top of the world. Everything was going perfectly. I was unstoppable. All I had to do was find some books to learn enough about kites to fool Starlight, and then I would be home free. And then…
 
-As if I didn't know her. As if I didn't know the changeling I’d personally raised from a hatchling into the fine young drone before me. As if—
+I needed to find the library. So, I tried asking a student.
 
-I know.
+No, she knew. That student knew exactly what I wanted to know, and she told me. It's who it was that…
 
-…let's move on. "It's nice to meet you. You're a… changeling, right?"
+It was the last student I wanted to see.
 
-Because I had to play dumb!
+Ocellus.
 
-"Yes."
+Seeing her, I…
 
-"I don't think I've ever met a changeling. I thought they weren't so colorful."
+The way I felt seeing my little baby prance around like a pony in her— her *"new look,"* hearing her go on and on about how much she loved her new life after she chose to turn her back on me forever…
 
-Give me a moment. What she said next… the way she said it, I… ugh.
+The way I felt, I bet she saw right through me. No wonder you all caught on so quickly.
 
 I'm fine.
 
+To add insult to injury, even though she probably already knew *exactly* who I was under that disguise, she still acted like she didn't know me. Me. Her Queen, who raised her since she was a grub.
+
+I had to pretend not to know her either. I even pretended that I'd never met a changeling before.
+
+Because I had to play dumb!
+
+After she *introduced herself*, I asked about the form she was wearing. What she said next… Give me a moment. The way she said it, I… ugh.
+
 I remember it exactly. She said, "You're thinking of what we used to be. We’ve reformed, and with it came a new look!"
 
-Yes, "a new look." There was the traitor, telling her Queen all about her *new look*. My little one stabbed me in the heart and all she could talk about was—
+Yes, "a new look." I can't… I just…
 
 I told you, I'm fine!
 
+…
+
 Thanks, Star. I… I needed that.
 
-I knew the story all too well, but I couldn't think about it or my seething rage would blow my cover. I felt so sure she saw right through me. But I had to remain in control. I had to destroy Starlight.
+She showed me where to find books about kites, so I started my collection.
 
-We made it to the library, where Ocellus said, "I know where the books about kites are. I spend a lot of time in the library…"
+Oh, all kinds. Books about the different types, how to build them, their history…
 
-"Quite the little book—" I caught myself milliseconds before disaster. "—*worm*, I see."
+I didn't even need to steal saddlebags. They were just giving them away. So, I carefully placed the books in my new bags and went home to start studying.
 
-Ocellus nodded before leading me to the kite section. "Here they are!"
+It took hours. *So many* hours. I learned more about kites than anypony should ever have to know. I even memorized *fun* facts about them to tell Starlight the next day. But I did it for the plan. I did it to get revenge.
 
-I began sifting through the books. "Thank you."
+After stuffing enough kite facts into my head to make it explode, I reviewed my progress. I'd successfully infiltrated Ponyville and established a base of operations for the semester. I'd secured a food source through Pinkie Pie, and Starlight soon enough. Those two proved more than sufficient. In fact, with Pinkie's friendship and Starlight's love, I knew I’d have to kiss my slim figure goodbye.
 
-"I guess I'll see you around. Great to meet you, Sail Lite!"
+Starry, please! Believe me, I know how much you appreciate my figure, but I'm trying to tell a story!
 
-I swallowed the burning lump in my throat and managed a "See you later." Ocellus left while I made a pile of books.
+The next step of my plan was simply to get as close to Starlight as possible, so I could capture and replace her. I was going to steal Starlight's life for ruining mine.
 
-Oh, all kinds. Books on the different types of kites, a book on how to build a kite, and a book on the history of kites. I figured that those would be enough.
+Well, I did, didn't I? In the end?
 
-I levitated the books beside me as I looked around the library for a pair of saddlebags. The checkout desk offered free saddlebags for patrons. Taking one, I placed the books in it and left.
+At the time I liked the plan quite a bit, especially the part where Starlight suffered greatly at my hooves.
 
-I started back towards the inn. There was a lot I needed to learn, and I needed to know it all to fool Starlight Glimmer the next day.
-
-***
-
-I spent hours reading about kites. I learned more about kites than anypony should ever have to know. I even memorized *fun* facts about them to bring up in our conversation tomorrow. But I did it for the plan. I did it to get revenge.
-
-Getting up from my reading chair, I paced around the room—and while I was up, I made myself yet another cup of coffee. I had to think about something other than kites or I was going to *explode*. So, I decided to think about my plan.
-
-The first two steps were already done: infiltrate Ponyville and secure a base of operations. The room was cheap, and the pile of stolen bits would pay for my stay for the whole semester.
-
-The next three steps were actively in progress: secure a source of food, befriend Starlight Glimmer, and integrate into the town. The pink menace would work for food, for now, but a heart full of joy and passion wasn’t quite the same as a heart full of love. I ducked my head low and gazed down the length of my trim, concave belly. I’d have to kiss my figure goodbye, that was for sure.
-
-Starry, please! I'm trying to tell a story!
-
-The good news was that Starlight wanted to continue talking to me. I just had to make sure not to mess it up. As for integrating into the town, attending lectures at the School of Friendship would provide ample cover. 
-
-The following two steps were vital to the plan: learn as much as possible about Starlight—more than the broad strokes I’d figured out already—and get as close to her as possible. 
-
-The final two steps wouldn't be for a long time, but they were my favorites: capturing Starlight and replacing her. The capture shouldn't be hard, as long as I stayed close with Starlight until the end. Becoming her would be the fun part. I'd steal Starlight's life for ruining mine!
-
-Well, I did, didn't I?
-
-At the time I liked my plan quite a bit. Especially the part where Starlight suffered greatly at my hooves.
-
-All this research and thinking made me hungry, though. I needed to eat. I left as Sail to try and find the pink menace for another feeding.
+Next, I left as Sail to try and find Pinkie Pie for another feeding session.
 
 Oh, relax. That mare has more than enough energy. I doubt that she even noticed.
 
 ***
 
-I trotted into the Hayburger. Looking around, I spotted Starlight sitting alone at a corner table. Once Starlight saw me, she waved me over. I sat across from her.
+The first time Star and I went kite-flying together was after our lunch date at some fast food joint.
 
-Starlight said, "Hey, glad you came."
+Hayburger, right. Pinkie was working there, strangely enough.
 
-"Been stood up before?"
+I asked her about it and she just said she's "a mare of many hats." And then—I have no idea where she pulled all of those hats from, especially without magic, or where they went. I still don't know.
 
-Starlight nodded.
+If you say so.
 
-"I would never."
-
-"Thank you."
-
-I noticed Starlight had something leaned against the wall under the table. "What'd you bring?"
-
-"Oh, I brought my kite in case you wanted to go for a quick fly after we eat."
-
-"Sure, that sounds fun, but I didn't bring my kite. It's still packed up," I lied.
-
-"That's fine, we can share mine."
-
-I smiled at Starlight.
-
-Starlight smiled back.
-
-Pinkie showed up to take our order. "Hello, what can I get you two today?"
-
-I questioned, "I thought you worked at Sugarcube Corner? And at the school?"
-
-"Oh, I work at a lot of places. I'm a mare of many hats!" And then—I have no idea where she pulled all of those hats from, especially without magic. I still don't know.
-
-If you say so. After she removed the hats and sent them back to the impossible void whence they came, she asked us, "What’re you having?"
-
-Starlight giggled. "I'll have a hayburger."
-
-I said, "I'll have the same."
-
-Pinkie left to get our food.
-
-Starlight said, "I've heard you've made quick friends with Pinkie."
-
-"I don't see how you could make friends with her slowly. She doesn’t do subtle introductions."
-
-She laughed. I noticed her laugh. It was…
+Star laughed at some comment I made about Pinkie's lack of subtlety. I noticed her laugh. It was…
 
 You know. I've told you before, Star—
 
-Fine! I can admit it now. Starlight, you have a cute laugh.
+Fine! I can admit it now. Starlight Glimmer, you have a cute laugh.
 
-You said, "I got into kites as a young adult. You must have gotten into them earlier since it's your cutie mark. What was it like when you got it?"
+You're welcome. I think that's when I told Star the cutie mark story I made up.
 
-"It was fun. I had entered a kite building competition. We had to test our kites is various tasks and whoever's kite did the best won."
+All of it was made up. I thought I already told you that.
 
-"Did you win?"
+Next? Oh, Pinkie brought our food. We were too busy eating to say much.
 
-"I sure did. My kite sailed the lightest while being the most durable. I got my cutie mark while she was in the air."
+No. Neither of us *felt* awkward, at least.
 
-"That's awesome!"
+How did I know? I can literally sense feelings!
 
-Yes? Just spit it out.
+First thing after we paid, Starlight asked me, "You wanna go fly?"
 
-Oh, all of it was made up. I already told you.
+Yes, Star. You sound *exactly* like that when you're excited.
 
-Pinkie interrupted our conversation with the food. "Here's your food, fillies!"
-
-“Thanks,” we both replied.
-
-After Pinkie left, we ate in silence.
-
-No. Neither of us felt awkward, at least.
-
-As soon as she paid for our meal, Starlight asked me, "You wanna go fly?"
-
-Yes, Star, you sound *exactly* like that when you get excited.
-
-I nodded, then followed her as she led us to her favorite flight location. We talked on the way.
-
-"You like my kite?" Starlight asked as she held it up.
-
-After all of my research, I was easily able to identify it as a simple diamond kite, with an extra—some might say superfluous—pair of reinforcing struts.
+That's when she showed me her kite. From my highly extensive reading on the subject, I easily identifed it as a simple diamond kite, with an extra—some might say superfluous—pair of reinforcing struts.
 
 What? They are!
 
-I told you a million times, Starlight, they—
+I told you a million times, Starlight, your kite doesn't need—
 
-Alright, we don't have to get into it. The kite fabric was dyed to match Starlight's mane, in quadrants. I called it cute.
+Alright, we don't have to get into it. Starry had dyed the fabric to match her mane. I called it cute.
 
-The kite, of course! What, do you think I meant her mane? Do you seriously think I was ready to admit yet that her little blush was cuter?
+The kite, of course! What, did you think I meant her mane? Do you seriously think I was ready to admit that she's cute yet? That her little blush is objectively a thousand times cuter than her kite?
 
-See? Just look! Anypony can tell. It's obvious.
+See? Just look at her right now! Anypony can tell. It's obvious.
 
-Next, I said, "All your kite needs is a symbol or two, and it'd be a proper heraldic banner. It's even the right shape, a lozenge, typical of a noblemare."
+We talked about kites for a while. I clearly impressed her with how much I knew.
 
-"Huh, I never thought of that. Interesting observation."
+You were too! You were totally impressed, Star. I sensed it.
 
-Her reply briefly made me wonder whether I'd gone too far. To recover, I asked, "Do you know any fun facts about kites?"
+Then we flew her kite for a while. Maybe a couple hours?
 
-"Did you know the Wonderbolts maintain a fleet of thousands of kites? They mostly use them in conjunction with the Weather Factory for meteorology, remote sensing, that sort of thing. Rainbow Dash told me about it once."
-
-"That's really interesting. I wonder what it's like to fly one of those…"
-
-"Maybe someday I can ask her to borrow one for us to fly."
-
-"That sounds fun."
-
-We made it to the top of a small hill. Starlight lifted her kite in the air with her magic and released it into the wind, holding the string to keep it under control.
-
-"This is where I fly my kites. Between the town, the Everfree Forest, and the big reservoir behind the dam, there are all sorts of thermals around here, perfect flying weather all year ‘round. It's where I can relax and just be myself…"
-
-"It's very serene out here."
-
-Starlight nodded.
-
-After a few minutes of flying her kite in silence, Starlight offered the winder to me to fly.
-
-I took it in my magic and flew it as best I could. I wasn't controlling it as well as Starlight, but I had an excuse ready.
-
-"Oh, wow. Your kites a lot heavier than I'm used to."
-
-"That makes sense, *Sail Lite*."
-
-I giggled.
-
-We spent the rest of Starlight's lunch break together flying her kite.
-
-It was such a strange feeling, the sensation of the kite tugging and twisting at the line. It reminded me of teaching my young drones to fly, tethered to me by silk ropes. Of course, changelings’ wings resembled a delta, not a diamond. When it came time for me to build my own kite, that would be the design I’d go with, I decided. 
-
-*But that would mean there’d have to be a next time.* I would’ve almost been having fun, if I wasn't doing this with the one pony I hated more than anycreature else in Equestria. Almost.
+Honestly, I did have fun. It was much less boring than I expected.
 
 ***
 
-I had thoroughly integrated into Ponyville life, over the last three months. I was close with Starlight, and a lot of her friends. I was close with the pink menace, who continued to be an efficient source of food when Starlight wasn't available; Starlight had became my main food source after a month and a half. Really, the entire town was my pantry, and eating for one meant no single pony ever noticed the drain.
+The next few months weren't very eventful, other than building my first kite and embedding myself in Starlight's social circle.
 
-I paced around my room as Sail; my kite hung on the wall, replacing the Starlight-themed painting that I shredded upon getting the room. I’d stolen a much fancier, much faster coffee machine, and I’d converted the kitchenette into my kite workshop, since I had no use for pony food.
+And stealing your coffee machine, yes. That too.
+
+I didn't include that because it didn't seem very eventful! Besides, I already gave it back. I even apologized! What more do you want from me?
 
 I had been spending more and more time as Sail, even in private. It was *practical*, as getting caught out of disguise would ruin my plan. And, as the time went on, I hated it less and less. I even sometimes slept as Sail, outside of my cocoon.
 
-The new coffee machine had proved itself useful for me, and I drained my third cup this morning. The ponies of this town woke up far too early than should be reasonable or required ever. My favorite part was that I stole it from the teacher's lounge at the school Starlight worked at.
+Have you seen my first kite? It's a work of art. I modeled it on myself. I dyed it a rich emerald-green and lovingly hoof-crafted it from the finest silk.
 
-My kite, lovely hoof-crafted, was made of the finest silk—stolen from the fashion menace's shop—and dyed a shimmering, iridescent green. I'd gone with a swept-wing delta pattern for the sail, the blend of aggressive curves and trim characteristics modeled after my own wings. Perfection, like myself. 
+The silk? From that white unicorn's shop.
+
+No, I don't think Rarity has seen my kite. Why?
+
+What exactly are you implying?
+
+Are you accusing me of *theft?* What, are you mad because I stole your coffee machine?
+
+I purchased that silk fair and square! I'm sure that Rarity would back me up on this if she remembered, but it was a long time ago and she obviously won't remember—
+
+—the receipt? Nopony keeps receipts! Honestly, you steal one thing and—
+
+You steal two things and—
+
+Honestly, you steal a few things here and there and everypony automatically assumes you stole everything you own!
+
+[TODO: CONVERT THE BELOW, & INTEGRATE THE PUBLISHED DRAFT]
 
 My kite workshop had been instrumental in my plan to ~~befriend~~ destroy Starlight Glimmer. I built my own kite and even made ones for Starlight's and Sail's friends. Of course they all loved them. It was a good feeding day even if I had to endure all those hugs.
 
@@ -424,7 +360,7 @@ Starlight asked, "Sail, how'd your morning go?”
 
 "It went well too. Twilight finally replaced the coffee machine. I still don't understand who would’ve stolen it in the first place, but it's nice to finally have coffee again in the morning,"
 
-I felt a ping of guilt for stealing from my friend, but I did my best to squash it. I reasoned with myself that it was actually Twilight I’d stolen from. "That's good. I hate getting up without coffee."
+I felt a pang of guilt for stealing from my friend, but I did my best to squash it. I reasoned with myself that it was actually Twilight I’d stolen from. "That's good. I hate getting up without coffee."
 
 "Maud, how was your morning?"
 
