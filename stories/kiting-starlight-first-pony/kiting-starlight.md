@@ -296,6 +296,8 @@ No I don't need one—
 
 Okay fine, I want a hug.
 
+…
+
 Getting back on track. Maud's kite was on my workbench at the time. It was damaged from hitting a tree.
 
 You don't need to mention that I was the one flying it when it hit the tree!
