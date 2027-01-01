@@ -440,9 +440,9 @@ Starlight puts her kite in the air and holds on to the string. Her kite is the s
 
 Maud lifted her kite into the air like a crane. It raised up slow and steady. Her kite even had a name, the Fool's Gold. It was a box kite, and I had rebuilt it to resemble the the cubic crystal structure of pyrite. The lustrous golden dye—again, stolen from the fashion menace's shop—glittered in the sun as the kite danced in the wind. She flew it like a brick, and I figured she wouldn't have it any other way.
 
-I raised my kite and let go. It flew in the wind as a representation of the wings I didn't have anymore. As the kite got farther and farther away, I felt as though Sail Lite and Chrysalis were falling apart. Two halves pulled apart. One dead-set on the destruction and ruination of a life, while the other embraced newfound friendship and connections.
+I raised my kite and let go. It flew in the wind, a representation of the wings I didn't have anymore. As the kite got farther and farther away, I felt as though Sail Lite and Chrysalis were falling apart. Two halves pulled apart. One dead-set on the destruction and ruination of a life, while the other embraced newfound friendship and connections.
 
 I'd done my best to hide the rift forming inside me, but somepony did notice. Starlight wordlessly put her hoof around me and held me as they flew kites together. I managed to recover and smiled at Starlight, who smiled back.
 
-After spending the entire afternoon flying their kites, the trio decide to break for dinner. Maud has a prior engagement with Mudbriar, leaving just Starlight and I.
+After spending the entire afternoon flying their kites, the trio decide to break for dinner. Maud had a prior engagement with Mudbriar, leaving Starlight and I alone.
 
