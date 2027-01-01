@@ -666,7 +666,7 @@ After making it to the far end, Maud saw something sticking out of a pile of roc
 
 "There's something."
 
-Celestia lifted it out with her magic an inspected the present; it was for Maud. "It's your gift!"
+Celestia lifted it out with her magic and inspected the present; it was for Maud. "It's your gift!"
 
 Maud set the present on her back. "Okay, now let's look for yours."
 
