@@ -42,7 +42,7 @@ Original Rainbow barely had time to gasp before they were face to face, tussling
 
 Twilight reappeared shortly…and zapped Original Rainbow.
 
-Clone Rainbow kept up the kiss, and held up her *saddlebag* to the original’s shocked face before it imploded into sparkles*.*
+Clone Rainbow kept up the kiss, and held up her *saddlebag* to the original’s shocked face before it imploded into sparkles.
 
 Rainbow licked her lips and smirked. “Tingly. Uh…*she* made out with *me*, the weirdo! Awesome, though…”
 
