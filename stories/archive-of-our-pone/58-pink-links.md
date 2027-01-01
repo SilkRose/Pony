@@ -51,14 +51,10 @@ Applejack's jaw hung for a moment before she found her words, screwing her eyes 
 
 "Somebody did send a comic, actually. I found it digging around earlier."
 
-"Oh, goodie." AJ sighed, shutting Runway and dropping it in her chair-pile. "Give it here. This'll
-
-take less time than a full-on book."
+"Oh, goodie." AJ sighed, shutting Runway and dropping it in her chair-pile. "Give it here. This'll take less time than a full-on book."
 
 Pinkie passed it over. Applejack shook it out, smiling to herself, and opened to the first page.
 
-It, and every other page, were completely blank, save for a now-familiar little red rectangle at the
-
-center. AJ flipped through the entire comic and tossed it aside.
+It, and every other page, were completely blank, save for a now-familiar little red rectangle at the center. AJ flipped through the entire comic and tossed it aside.
 
 "Well. I read it." Applejack sighed.
