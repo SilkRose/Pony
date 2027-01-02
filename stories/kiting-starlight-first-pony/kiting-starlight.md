@@ -368,45 +368,35 @@ Of course its not worth the effort now, I've changed!
 
 We met with Starlight in her office where all our kites were stored. We greeted each other and left to go fly kites.
 
+This trek was a lot more talkative, but I didn't mind that much. I'd become accustomed to being Sail at this point. I found myself enjoying my talks with Starlight. We were growing closer and closer each day.
 
+Maud thanked me for fixing her Kite and Starlight was excited we all got to fly kites together again.
 
-This trek would be a lot more talkative, but I didn't mind that much. I'd become accustomed to being Sail at this point. I found myself enjoying my talks with Starlight. The two were growing closer and closer each day.
+I'd really took to flying kites as Sail.
 
-"Thank you for fixing my kite, Sail."
+Sail loved the peaceful and quiet time with friends, while I loved the meal.
 
-"You're welcome!"
-
-"I'm excited. It's been so long since we were all able to fly at the same time!"
-
-Maud nodded in agreement.
-
-"Indeed."
-
-As Sail, I really took to flying kites. Sail loved the peaceful and quiet time with friends. Chrysalis loved the meal. Each gained what they wanted, while ignoring what the other got from the activity.
+We each gained what they wanted, while ignoring what the other got from the activity.
 
 It'd been years since the last time I truly submerged myself in a role like this. Maybe… maybe this time I wouldn't resurface?
 
-It was the first time I considered it, yes. But I dismissed the thought. After all, I still had vengeance to mete out.
+I was worried I would live the rest of my life as Sail!
+
+Of course it would be that ba—
+
+Okay, it wouldn't have been that bad since I eventually started dating Starry…
+
+As Sail, it was the first time I considered it, but I dismissed the thought. After all, I still had vengeance to mete out.
 
 I shook my head to clear my thoughts.
 
-Starlight asked, "Sail, how'd your morning go?”
+Starlight asked me about my morning and I told her. Then when I asked how her morning was, she had the gall to remind me of the coffee machine I stole.
 
-"It went well. I got up and drank a little coffee before fixing Maud's kite. It took some time, but she should be flying better than ever. Then I helped Maud with her lecture and… now I’m here. How’d yours go?"
+I even felt guilty about it back then, okay.
 
-"It went well too. Twilight finally replaced the coffee machine. I still don't understand who would’ve stolen it in the first place, but it's nice to finally have coffee again in the morning,"
+One of us asked Maud how her morning was, and she said Pinkie threw her a party for some silly reason.
 
-I felt a pang of guilt for stealing from my friend, but I did my best to squash it. I reasoned with myself that it was actually Twilight I’d stolen from. "That's good. I hate getting up without coffee."
-
-"Maud, how was your morning?"
-
-"Good. Pinkie Pie surprised me with a party for my eighty-fourth day living in Ponyville."
-
-"Pinkie sure does love to throw parties for very specific occasions."
-
-Maud nodded.
-
-Eventually, they reached their destination. Each of them got their kites ready and started to fly them one after another. Starlight went first, then Maud, then Sail last.
+Eventually, we reached our destination. Each of us got our kites ready and started to fly them one after another. Starlight went first, then Maud, then me last.
 
 Starlight puts her kite in the air and holds on to the string. Her kite is the same simple diamond kite that she had when I met her. I had replaced a few parts from a couple of the times Starlight let me fly it in inclement weather. However, Starlight flew it like it was her special talent. They'd even joked on several occasions that Starlight's cutie mark was actually just a kite.
 
@@ -416,7 +406,7 @@ I raised my kite and let go. It flew in the wind, a representation of the wings 
 
 I'd done my best to hide the rift forming inside me, but somepony did notice. Starlight wordlessly put her hoof around me and held me as they flew kites together. I managed to recover and smiled at Starlight, who smiled back.
 
-After spending the entire afternoon flying their kites, the trio decide to break for dinner. Maud had a prior engagement with Mudbriar, leaving Starlight and I alone.
+After spending the entire afternoon flying our kites, we decide to break for dinner. Maud had a prior engagement with Mudbriar, leaving Starlight and I alone.
 
 ***
 
