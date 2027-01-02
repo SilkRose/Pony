@@ -6,11 +6,13 @@ I had just checked into Ponyville's Mane-Stay Inn. Renting the room was, of cour
 
 After putting away my luggage and my bag of completely legally-acquired bits, I looked around the room. It was quite spartan—barely fit for a pony, much less a Queen. The only decoration I saw was a painting with Starlight's colors.
 
-No, you can't see it.
+The painting? No, you can't see it.
 
 Where is it now? Well…
 
-It was, ah… I'm afraid that the painting ended up destroyed. Somehow.
+It was, ah…
+
+I'm afraid that the painting was destroyed. Somehow.
 
 Don't give me that look.
 
@@ -18,13 +20,17 @@ My fault? *Moi?*
 
 Come now, why must you always suspect—
 
+I didn't—
+
 —fine. Yes, it was my fault. I shredded it. Are you happy now?
 
 Don't you 'Chryssy' me! I've changed!
 
-Fine! I'll pay them back later. I still have some of those bits that I definitely earned legitimately.
+Fine! I'll pay them back later. I still have some of those bits I earned.
 
-Moving on, I had spent months crafting my plan. Just because all my other plans failed didn't mean this one would. I knew this time would be different. And I was right!
+Yes, of course I earned them legitimately.
+
+Let's move on. I had spent months crafting my plan. Just because all my other plans failed didn't mean this one would. I knew this time would be different. And I was right!
 
 I was going to do what I do best: befriend and seduce her.
 
@@ -34,7 +40,7 @@ I planned to feed on her love and use it as the instrument of her own destructio
 
 Well, yes, I know that *now.* But you have to understand, I was… in a different headspace back then.
 
-I called it a night. I was too tired to make a proper cocoon, but I was excited for the first day of Starlight's downfall.
+As soon as I checked in, I called it a night. I was too tired to make a proper cocoon, but I was excited for the first day of Starlight's downfall.
 
 I told you not to laugh!
 
@@ -52,7 +58,7 @@ Yes, my disguise. I picked a kite cutie mark to get Starlight's attention, and I
 
 Please don't interrupt me with pointless pedantry.
 
-Whatever you say. The backstory I gave Sail was perfectly crafted after Starlight's desires.
+Whatever you say. I perfectly crafted Sail to appeal to Starlight's desires.
 
 Quit giggling!
 
@@ -78,9 +84,7 @@ I swear, those were her exact words!
 
 Yes, I'm sure!
 
-Despite Pinkie Pie's incessant jabbering—I mean, highly engaging small talk—we somehow arrived in one piece.
-
-Don't tell her I said this, but at the time I saw her as little more than an unusually annoying food source.
+Despite Pinkie Pie's incessant jabbering—I mean, highly engaging small talk—we somehow both arrived in one piece. Don't tell her I said this, but at the time I saw her as little more than an unusually annoying food source.
 
 I already told you, that's how I thought of her back then! Obviously it isn't anymore!
 
@@ -90,9 +94,11 @@ Okay, maybe one or two.
 
 …I wanted to blast her in the face with a laser beam.
 
-Don't act all high and mighty, Glim. You told me all about your alternate timeline adventures. Remember? You did the exact same thing to Twilight!
+Don't act all high and mighty, Glim. You told me all about your alternate timeline adventures. Remember? You did the exact same thing to Twilight! A massive laser beam right to the face! I wish I was there to see you wipe that smug—
 
-You know, I still think we should visit the timeline where I beat you.
+I just meant it would be entertaining! Sheesh.
+
+You know, I still think we should visit the timeline where I won.
 
 Why not? It'd be fun!
 
@@ -124,23 +130,25 @@ I'll show *you* who's a "Drama Queen!" Get back here!
 
 …
 
-Now, where was I?
+That'll teach you! Now, where was I?
 
-Right. Some student interrupted us.
+Right, in Glim's school office. Some student interrupted us.
 
 A blue gryphon, I think. Does it matter?
 
-Yes, him. Right after he came in, Starlight asked me out. I scored a lunch date at our first meeting, just like I knew I would.
+Yes, him. Right after he came in, Starlight asked me out! I scored a lunch date at our first meeting, just like I knew I would.
 
-Admit it, Glim. I'm irresistable.
+Admit it, Glim. I'm irresistible.
 
-What did you say?
+*What* did you say?
 
 I'm "something, all right"? And what exactly would that *something* be?
 
-You know I am!
+Ahaha, you know I am!
 
 The next thing that happened was, well…
+
+Oh.
 
 Starlight? Do I need to tell her that part? 
 
@@ -152,11 +160,13 @@ Making it through my first meeting with Starlight left me feeling on top of the 
 
 I needed to find the library. So, I tried asking a student.
 
-No, she knew. That student knew exactly what I wanted to know, and she told me. It's who it was that…
+No, I found a student who knew. She knew exactly what I wanted to know. She knew it well, and she told me. It's *who* it was that…
 
 It was the last student I wanted to see.
 
 Ocellus.
+
+My own drone, a student in pony friendship school.
 
 Seeing her, I…
 
@@ -172,7 +182,7 @@ I had to pretend not to know her either. I even pretended that I'd never met a c
 
 Because I had to play dumb!
 
-After she *introduced herself*, I asked about the form she was wearing. What she said next… Give me a moment. The way she said it, I… ugh.
+After she *introduced herself*, I asked about the form she was wearing. What she said next… give me a moment. The way she said it, I… ugh.
 
 I remember it exactly. She said, "You're thinking of what we used to be. We’ve reformed, and with it came a new look!"
 
@@ -186,15 +196,15 @@ Thanks, Glimmy. I… I needed that.
 
 She showed me where to find books about kites, so I started my collection.
 
-Oh, all kinds. Books about different types, building them, their history…
+Oh, all kinds. Books about the different types, building them, their history…
 
 I didn't even need to steal saddlebags. They were just giving them away. So, I carefully placed the books in my new bags and went home to start studying.
 
-It took hours. *So many* hours. I learned more about kites than anypony should ever have to know. I even memorized *fun* facts about them to tell Starlight the next day. But I did it for the plan. I did it to get revenge.
+It took hours. *So many* hours. I learned more about kites than anypony should ever have to know. I even memorized boring facts about them to tell Starlight the next day. But I did it for my plan. I did it for revenge.
 
 After stuffing enough kite facts into my head to make it explode, I reviewed my progress. I'd successfully infiltrated Ponyville and established a base of operations for the semester. I'd secured a food source through Pinkie Pie, and Starlight soon enough. Those two proved more than sufficient. In fact, with Pinkie's friendship and Starlight's love, I knew I’d have to kiss my slim figure goodbye.
 
-Starry, please! Believe me, I know how much you appreciate my figure, but I'm trying to tell a story!
+Starry, please. Believe me, I know exactly how much you appreciate my figure, but I'm trying to tell a story!
 
 The next step of my plan was simply to get as close to Starlight as possible, so I could capture and replace her. I was going to steal Starlight's life for ruining mine.
 
@@ -236,7 +246,7 @@ First thing after we paid, Starlight asked me, "You wanna go fly?"
 
 Yes, Star. You sound *exactly* like that when you're excited.
 
-That's when she showed me her kite. From my highly extensive reading on the subject, I easily identified it as a simple diamond kite, with an extra—some might say superfluous—pair of reinforcing struts.
+That's when she showed me her kite. I could tell from what I'd read that it was a basic diamond kite. It had reinforcing struts that some might call superfluous.
 
 What? They are!
 
@@ -248,9 +258,9 @@ The kite, of course! What, did you think I meant her mane? Do you seriously thin
 
 See? Just look at her right now! Anypony can tell. It's obvious.
 
-We talked about kites for a while. I clearly impressed her with how much I knew.
+We talked about kites for a while. She was clearly impressed with how much I knew.
 
-You were too! You were totally impressed, Star. I sensed it.
+You were too! You were totally impressed, Glim. I sensed it.
 
 Then we flew her kite for a while. Maybe a couple hours?
 
@@ -264,51 +274,51 @@ And stealing your coffee machine, yes. That too.
 
 I didn't include that because it didn't seem very eventful! Besides, I already gave it back. I even apologized! What more do you want from me?
 
-I had been spending more and more time as Sail, even in private. It was *practical*, as getting caught out of disguise would ruin my plan. And, as the time went on, I hated it less and less. I even sometimes slept as Sail, outside of my cocoon.
+That's what I thought. As time went on, I felt more comfortable in Sail's skin. One time, I even woke up to find that I'd been wearing Sail all night!
 
-Have you seen my first kite? It's a work of art. I modeled it on myself. I dyed it a rich emerald-green and lovingly hoof-crafted it from the finest silk.
+At first I thought it was just a practical thing. I couldn't get caught out of my disguise. But to be honest, that wasn't the only reason.
 
-The silk? From that white unicorn's shop.
+Sometimes I simply forgot to change back. Other times, wearing her was… comfortable. I at least stopped hating it after the first couple months.
 
-No, I don't think Rarity has seen my kite. Why?
+Right, my first kite. Have you seen it? It's a work of art. I modeled it on myself. I dyed it a rich emerald-green and lovingly hoof-crafted it from the finest silk.
 
-What exactly are you implying?
+The silk? I got it from that white unicorn's shop.
 
-Are you accusing me of *theft?* What, are you still mad because I stole your coffee machine?
+No, I don't think she has ever seen my kite. Why?
 
-I purchased that silk fair and square! I'm sure that Rarity would back me up on this if she remembered, but it was a long time ago and she obviously won't remember—
+What are you trying to say?
+
+Are you accusing me of *theft?* Just because I stole your coffee machine? You're not still mad about that, are you?
+
+I bought that silk fair and square! I'm sure that prissy unicorn would back me up on this if she remembered, but it was a long time ago and she obviously won't remember—
 
 —the receipt? Nopony keeps receipts! Honestly, you steal one thing and—
 
 You steal two things and—
 
-Honestly, you steal a few things here and there and everypony automatically assumes you stole everything you own!
+Honestly, you steal a few things here and there and everypony automatically assumes you stole everything you own! Anyway, where was I?
 
-Anyway, where was I? Oh, yea, my kite workshop.
+Yes, my kite workshop. It proved instrumental to my plan, and not just by giving me a legitimate source of income. I mean, another legitimate source of income.
 
-My kite workshop had been instrumental in my plan to befri— destroy Starlight Glimmer.
+Obviously Starlight's and Sail's friends loved the kites I made them. I ate well on the days they came to collect. It was a good feeding day even if I had to endure all those hugs.
 
-I built my own kite and even made ones for Starlight's and Sail's friends. Of course they all loved them. It was a good feeding day even if I had to endure all those hugs.
+Yes, of course I like your hugs now.
 
-Yes, I like your hugs now—
+I don't need one *right* now, but—
 
-No I don't need one—
+Glimmy! I said I—
 
-Okay fine, I want a hug.
+Mmm… 
 
-…
+Thanks, dear. Getting back on track, Maud's kite was on my workbench at the time. It was damaged from hitting a tree.
 
-Getting back on track. Maud's kite was on my workbench at the time. It was damaged from hitting a tree.
+Glim—! You didn't need to mention that I was the one flying it when it hit the tree!
 
-You don't need to mention that I was the one flying it when it hit the tree!
+Anyway, I’d fixed the frame and sewn together a fresh sail. The fabric had spent the whole night drying from its dye job, and I just needed to put it all back together. 
 
-Anyway, I’d fixed the frame and sewn together a fresh sail; the fabric had spent the whole night drying, from its dye job, and I just needed to put it all back together. 
+I downed my third cup of coffee from my *borrowed* coffee machine and got to work. I needed to get it done in time for Maud's lecture I was helping with.
 
-I needed to get it done in time for Maud's lecture I was helping with.
-
-Of course it was about rocks! they're all about rocks.
-
-I downed my third cup of coffee from my *borrowed* coffee machine and got to work.
+Of course it was about rocks! They're all about rocks.
 
 ***
 
@@ -582,3 +592,211 @@ That brings us to…
 
 …Hearth's Warming Eve, right.
 
+[TODO CONVERT BELOW]
+
+Now, living in the castle, Sail hung out with Starlight a lot more, which she loved, while Chrysalis accepted it for the love it provided. She got a lot more familiar with Spike and Twilight. Both became a decent source of love, but nothing compared to Starlight.
+
+***
+
+After finishing their kite flying session on Hearth's Warming Eve, Sail and Starlight trotted back to the castle.
+
+*Is this what they call the holiday spirit?*
+
+They walked slowly, huddled close together. Neither tried to hide the blushes covering their faces.
+
+Sail guided them home as Starlight couldn't take her eyes off Sail. "Is there something on my face?" Sail joked.
+
+"No, I just can't get over how beautiful you are…"
+
+They stopped under a festive giant candy cane planted in the ground. Sail saw a bough of spiky leaves dangling below, their berries only slighly redder than Starlight's cheeks.
+
+"Hey, Sail. We’re under the mistle~toe," Starlight sang.
+
+*That's holly.* Chrysalis shook her head slightly. Sail grinned. *But I'll play along*.
+
+Starlight leaned in. Her lips met Sail's. Quickly recovering from her shock, Sail kissed back.
+
+Their lips parted, panting. A cloud of steam rose from between them. They composed themselves and then hugged tight.
+
+"I love you." Starlight said it first. 
+
+Sail did not hesitate. "I love you too!"
+
+One long hug later, they resumed their walk to the castle in silence, taking turns blushing and staring at each other.
+
+***
+
+Starlight and Sail snuggled in front of the hearth. The fire warmed their snow-packed hooves as their closeness melted their hearts.
+
+*No denying it now. Starlight and Sail Lite are in love.*
+
+But was Chrysalis?
+
+*Of course not.*
+
+Starlight's voice interrupted Chrysalis' musings. "I don't think I've ever felt this close to another pony."
+
+"Me neither." She squeezed Starlight in her hooves.
+
+Starlight giggled. "Do you think our friends already know?"
+
+Sail giggled in response. "Probably, I don't think subtlety is either of our strong suits."
+
+Subtlety was Chrysalis's strong suit.
+
+Starlight lifted a nearby mug of hot cocoa and took a sip. "You want some? Empathy cocoa, it’s good."
+
+Sail nodded. Starlight brought it to her lips and let her take a drink.
+
+"Did you know that you're the cutest pony ever?"
+
+"No, that's you."
+
+Both mares giggled, but Chrysalis wanted to gag. The love took on a sugary, saccharine, too-sweet taste that made her teeth buzz in her jaw. 
+
+The two mares gazed into the fire together. After a while, Sail noticed an abundance of cute little snores coming from the pony in her hooves. She nuzzled Starlight, and then gently set her down.
+
+Sail Lite stepped into her room. As soon as her door closed, Chrysalis dropped her disguise.
+
+*Now is the time to strike. Now is finally time for my revenge!*
+
+She transformed into Sail. Yet she hesitated.
+
+*What if I kept Starlight as my marefriend instead?*
+
+She transformed back into Chrysalis. *Absolutely not. We've come too far to turn back now. We are doing this now. I am doing this! I will not let a creation of my own mind stand in my way.*
+
+Sail wrestled for control. *We are not doing this! You love her! **We** love her. You can't let your hate blind you to this chance at a better life!*
+
+The changeling stood, engulfed in green flames, her form flicking between… 
+
+Which one was her true self anymore?
+
+*She loves **you**, not me! If she knew who we truly were, do you really expect her to act the same?*
+
+*She offered you her hoof in friendship. She'll do it again. Give her the same chance she gave you.*
+
+*No, she wouldn't… I can't let you convince me otherwise! I've put too much into this plan to give up now!*
+
+*I don't have to convince you. I can stop you.*
+
+Chrysalis tried to morph into her natural self, but the love Sail absorbed from Starlight was too powerful. Sail emerged from the flames instead. 
+
+Sail grabbed her kite—her new kite—wrote a note, and tied it to the string. Gently, the kite settled next to Starlight by the fireplace. Sail Lite kissed her marefriend on the cheek and whispered, "I love you, Glimmy."
+
+As tears escaped her eyes, Sail fled into the night. 
+
+***
+
+Starlight woke up alone.
+
+She looked around the room for Sail. Nopony was there.
+
+Sail's kite was laying beside her, and it had a note. She lifted it with her magic. A frown grew on her face as she read.
+
+> Dear Starlight,
+> 
+> I'm sorry, but we can't be together. I'm not who you think I am. I love you more than anything in this world, but I can't put you through the heartache of finding out who I am.
+> 
+> Love,  
+> Sail Lite
+
+Starlight bolted to Sail's room, but she found it empty. In a cyan flash, she teleported just outside the Castle's doors; the lazy evening snowfall threatened to fill in a set of hoofprints leading into the woods.
+
+Heart pounding, she galloped as fast as she could, following the tracks to the edge of the Everfree Forest. Without hesitation, she entered. The shadow of the forest hid her love's tracks, but Starlight refused to give up.
+
+Something caught her attention. There—in the corner of her eye, she caught a glimpse of Sail! Hope bloomed in her chest. "Sail! Come back!"
+
+A loud snarl to her left nearly startled her out of her skin, but she magically blasted the surly manticore without breaking her stride. She hopped across a half-frozen stream, stepping on a sleeping cragodile’s back in her pursuit.
+
+"Chrysalis! Get back here!"
+
+Starlight had known. She'd known for months, but she didn't care. She loved Sail, and wanted to give Chrysalis another chance, like she was given.
+
+She made it to a clearing where Sail was huddled up next to one of six destroyed tree stumps.
+
+"Chrysalis, please! I just want to talk!"
+
+Sail's eyes shot wide open. She transformed into a deer and bolted into the thicket.
+
+Starlight teleported in front of her and tried to grab her, but Sail slipped past. With Chrysalis about to get away, Starlight stood her ground, and teleported the deer back in front of her, each time she tried to run.
+
+"Chrysalis! Please!"
+
+Chrysalis transformed into a falcon and took to the air. She flew fast, trying to put distance between them. Starlight levitated herself and kept up with her effortlessly.
+
+"I love you, Chrysalis!"
+
+The falcon froze.
+
+"I…" Her voice hitched. "I love you."
+
+For one endless moment, the pony and the falcon stared at each other.
+
+Finally, she got through to her; Chrysalis glided down into a gully, the same one where the Tree of Harmony lived. She landed in front of the tree, and transformed back into her natural self.
+
+The changeling stood tall, proud, glaring at her down the length of her muzzle. Her breath came out in short, rough snorts, filling the cold air with steam. She waited. 
+
+Starlight ambled towards her after landing a few feet away, head low. "Chrysalis, I… I’ve known it was you for a while now."
+
+The changeling’s facade shattered. "Wh-what? *How*?"
+
+"Ocellus suspected that you were a changeling from the start. Then, a couple months ago, it looked like you were having some sort of… emotional breakdown in the park."
+
+"That proves nothing—"
+
+"Chrysalis, I’m a guidance counselor. I meet with students and help them sift through their feelings on a daily basis. And you, just like some of our hippogriff students, were clearly being torn between two mutually-exclusive worlds."
+
+"So you figured out I was a changeling. But how did you know it was me?"
+
+Starlight’s eyes gleamed. "Your coffee machine. When you moved in, I saw it. It’s the same one that went missing months ago. You stole it, didn’t you? There’re only two creatures I know that’d be petty enough to steal Twilight’s coffee machine."
+
+A tense silence settled on them both. Eventually, though, curiosity won the changeling over. "Two? Who’s the other one?"
+
+Starlight let out a muffled snicker. "Trixie, of course."
+
+Slowly, the corners of the changeling’s mouth wriggled their way upwards. Her head bobbed forward. She let out a single snort of laughter. Then another, and another. She threw her head back and *laughed*, high and melodic, her whole body moving with the joyous noise. 
+
+After no less than thirty seconds, Chrysalis finally composed herself. "Alright. So you knew about me… and yet… you kissed me. In town. After I’d moved in."
+
+"I was hoping you would come around to friendship and love. I should have said something sooner. I should have offered my hoof to *you*, and not just Sail."
+
+"Why does it even matter now… You fell in love with Sail, not me!"
+
+"Yes, I did fall in love with Sail, but that doesn't mean I wouldn't want you to be you."
+
+Chrysalis turned to face the Tree. "Do you know why I brought us here, Starlight?"
+
+"No, why?"
+
+Silence fell for a moment.
+
+"This was my previous plan to destroy you, seize the Elements of Harmony, and take over Equestria."
+
+"Did you go through with it?"
+
+"I *failed*."
+
+"Hey, who *hasn’t* tried to take over Equestria?" Starlight chuckled weakly. "You’re in good company."
+
+"How do I know you're not just saying that so I'll come back and pretend to be your marefriend again?"
+
+"You can't know for sure, but I'm willing to give this a shot. You can be you. If you could make me fall in love with Sail, why couldn’t I fall in love with you?"
+
+"How can you say that? You don't know the real me. Sail was just a pony I made up to fool you."
+
+"I can't promise that it will work out, but I can promise that I'll try. You don't have to be Sail. But can you really say that you didn't like *anything* you did as her?"
+
+"I suppose that I did like flying kites with you. And repairing kites had become a nice little hobby."
+
+"And?"
+
+"And…" Chrysalis looked down. "I liked spending time with you. Your love is delicious."
+
+"That's what I thought." Starlight stepped forward and embraced Chrysalis. 
+
+They stared into each other's eyes. In the soft, crystalline glow of the Tree of Harmony, they leaned in until their lips met. A tear traced a path down Chrysalis's face. Starlight squeezed her tighter.
+
+After the kiss ended, Starlight said, "I love you."
+
+Chrysalis wiped away her tears. "I love you too."
