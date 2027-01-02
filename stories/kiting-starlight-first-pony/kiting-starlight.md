@@ -398,15 +398,65 @@ One of us asked Maud how her morning was, and she said Pinkie threw her a party 
 
 Eventually, we reached our destination. Each of us got our kites ready and started to fly them one after another. Starlight went first, then Maud, then me last.
 
-Starlight puts her kite in the air and holds on to the string. Her kite is the same simple diamond kite that she had when I met her. I had replaced a few parts from a couple of the times Starlight let me fly it in inclement weather. However, Starlight flew it like it was her special talent. They'd even joked on several occasions that Starlight's cutie mark was actually just a kite.
+Starlight put her kite in the air and held on to the string. Her kite was the same simple diamond kite that she had when I met her.
 
-Maud lifted her kite into the air like a crane. It raised up slow and steady. Her kite even had a name, the Fool's Gold. It was a box kite, and I had rebuilt it to resemble the the cubic crystal structure of pyrite. The lustrous golden dye—again, stolen from the fashion menace's shop—glittered in the sun as the kite danced in the wind. She flew it like a brick, and I figured she wouldn't have it any other way.
+Yes, it did have a few parts replaced from when you let me fly it. That's not important though.
 
-I raised my kite and let go. It flew in the wind, a representation of the wings I didn't have anymore. As the kite got farther and farther away, I felt as though Sail Lite and Chrysalis were falling apart. Two halves pulled apart. One dead-set on the destruction and ruination of a life, while the other embraced newfound friendship and connections.
+Starlight flew it like it was her special talent. We'd even joked on several occasions that Starlight's cutie mark was actually just a kite.
 
-I'd done my best to hide the rift forming inside me, but somepony did notice. Starlight wordlessly put her hoof around me and held me as they flew kites together. I managed to recover and smiled at Starlight, who smiled back.
+You have to see it too. What even is it if not a kite?
 
-After spending the entire afternoon flying our kites, we decide to break for dinner. Maud had a prior engagement with Mudbriar, leaving Starlight and I alone.
+Maud lifted her kite into the air like a crane—
+
+No, that is not a joke about her weight!
+
+It raised up slow and steady.
+
+I even gave her kite a name, the Fool's Gold.
+
+Yes, I know, very fitting.
+
+It was a box kite, and I had rebuilt it to resemble the the cubic crystal structure of pyrite.
+
+The lustrous golden dye—
+
+Will you stop accusing me of stealing things!
+
+Anyway, the dye glittered in the sun as the kite danced in the wind.
+
+She flew it like a brick, and I figured she wouldn't have it any other way.
+
+Get it? Because a brick is heavy, like a rock.
+
+No, that is not another joke about her weight!
+
+You ponies take everything the wrong way.
+
+Not you Star… you take everything the right way.
+
+I raised my kite and let go. It flew in the wind, a representation of the wings I didn't have anymore.
+
+As the kite got farther and farther away, I felt as though Sail Lite and Chrysalis were falling apart.
+
+No, I don't need you to hold me…
+
+But I won't say no.
+
+It felt like my two halves were being pulled apart. One dead-set on the destruction and ruination of a life, while the other embraced newfound friendship and connections.
+
+I'm glad I chose friendship in the end too.
+
+And romance.
+
+I did my best to hide the rift that was forming inside me, but somepony did notice. Starlight wordlessly put her hoof around me and held me as we flew kites together.
+
+That moment is special to me.
+
+You too, glad to hear it.
+
+I managed to recover and smiled at Starlight, who smiled back.
+
+After spending the entire afternoon flying our kites, we decided to break for dinner. Maud had a prior engagement with Mudbriar, leaving Starlight and I alone.
 
 ***
 
