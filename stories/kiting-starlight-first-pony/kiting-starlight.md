@@ -312,45 +312,53 @@ I downed my third cup of coffee from my *borrowed* coffee machine and got to wor
 
 ***
 
-I stood off to the side of the lecture hall. I was helping Maud with a demonstration; my role was to levitate trays containing rock samples so everycreature in the audience could see them. I had completed my part and was just waiting for Maud to finish.
+Maud's lecture was exactly as exciting as you think it would be.
 
-"Limestone is full of imperfections, inclusions, and myriad flaws, which are what turn the naturally blank slab of white calcite into an infinite array of unique formations."
+No, that's not a dig at her! Nopony fell asleep this time… I think.
+
+I was holding a tray with different rocks on it and I used my magic to show the audience them.
+
+She was teaching about Limestone, something about how it sucks.
+
+No, that was not a dis at her sister. I don't even know her—
+
+Fine, she said, "Limestone is full of imperfections, inclusions, and myriad flaws, which are what turn the naturally blank slab of white calcite into an infinite array of unique formations."
+
+Happy now?
 
 Once the lecture was over, it took the audience a minute to break free from the trance Maud's monotone voice left them in.
 
-"Does anycreature have have questions?"
+She asked if anypony had any questions, and nopony raised their hoof.
 
-Nocreature raised their hoof.
+Maud trotted off stage and asked me how she did. I said, "Wonderful."
 
-Maud trotted off stage to me. "How'd I do?"
+We trotted together in silence to Starlight's office.
 
-"Wonderful."
+Of all of Starlight's friends, Maud was my favorite: she didn't talk much, she liked rocks, and best of all, she didn't ask questions.
 
-We trotted together in silence to Starlight's office. Of all of Starlight's friends, Maud was my favorite: she didn't talk much, she liked rocks, and best of all, she didn't ask questions. Sunburst was too much of a wimp for my liking. And Trixie? Trixie's love for herself could've fed half the hive, but setting that up would be a full-time project by itself. It was best to leave her be, for now.
+Come to think of it, she's still my favorite of our friends.
 
-Starlight's office door was ajar so the pair stepped inside.
+No, of course it's not you Sparkle—
 
-"Hello, girls," Starlight said.
+What do you mean! She doesn't complain when I steal from her!
 
-"Hi," Maud greeted.
+I mean borrow.
 
-"Hey," I said.
+Moving on…
 
-"You two ready to go fly kites?"
+Sunburst was too much of a wimp for my liking.
 
-"Yes."
+No comment?
 
-I nodded.
+Trixie's love for herself could've fed half the hive, but setting that up would be a full-time project by itself.
 
-Starlight levitated out their kites which she was storing in her office. I carried hers and Maud’s, and the trio left for our usual flying spot.
+I decided it wasn't worth the effort at the time.
 
-"How'd the lecture go?"
+Of course its not worth the effort now, I've changed!
 
-"Sail said it was wonderful."
+We met with Starlight in her office where all our kites were stored. We greeted each other and left to go fly kites.
 
-"And none of the students fell asleep this time!"
 
-"That's great."
 
 This trek would be a lot more talkative, but I didn't mind that much. I'd become accustomed to being Sail at this point. I found myself enjoying my talks with Starlight. The two were growing closer and closer each day.
 
