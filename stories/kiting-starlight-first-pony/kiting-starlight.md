@@ -432,9 +432,13 @@ No, that is not another joke about her weight!
 
 You ponies take everything the wrong way.
 
-Not you Star… you take everything the right way.
+Not you Star… you take *everything* the right way.
 
-I raised my kite and let go. It flew in the wind, a representation of the wings I didn't have anymore.
+What do I mean by everything? Nothing…
+
+No, I am not blushing!
+
+Anyway, I raised my kite and let go. It flew in the wind, a representation of the wings I didn't have anymore.
 
 As the kite got farther and farther away, I felt as though Sail Lite and Chrysalis were falling apart.
 
@@ -460,81 +464,59 @@ After spending the entire afternoon flying our kites, we decided to break for di
 
 ***
 
-[TODO/NOTE: EVERYTHING BELOW IS FROM THE PUBLISHED VERSION]
+Later that night, Star and I were eating dinner in your castle. You weren't there because you had some princess-y business to handle.
 
-Later that night, Sail found herself in one of the Castle of Friendship's many dining rooms. Sail slid into a seat across from Starlight. "Is it just us tonight?"
+After we ate half our food, Star asked me about how I was liking Ponyville.
 
-"I invited Maud and Twilight, but they couldn't make it. Maud said she had a prior obligation with Mudbriar. I think Twilight had some princess-y business to attend to."
+I told her what she wanted to hear. It also just so happened to be the truth.
 
-"Does that happen a lot?"
+I said I loved it here and all her friends. That kind of stuff.
 
-"Yeah." Starlight giggled. "So tonight it's just the two of us."
+Star was worried she was going to scare me off.
 
-They’d finished about half their food when Starlight interrupted the silence.
+As if you could *scare* me away.
 
-"Now that's its been a few months, how’re you liking Ponyville?"
+Star asked me about who I was friends with besides her friends.
 
-"I love it here! Everypony is so nice. It's been amazing integrating into the community. I love all your friends who've become my friends. I'm so glad to see more ponies getting into kites and flying. It’s been a dream come true."
+I asked if Pinkie counted. I did technically meet her before Star as Sail.
 
-Starlight smiled. "That's amazing to hear. I was worried we were going to scare you off!"
+What did I think of Pinkie?
 
-"Oh, no. You've been such a lovely friend!"
+She grew on me over the previous months. I also thought she was really cute.
 
-"That's good to hear. Beside me and my friends, have you made any other friends?"
+Ha! I knew that'd get a rise out of you.
 
-"I think I met Pinkie before you, so does she count? We've been trotting together everyday going to the school."
+This was also when Star told me you and Pinkie were secretly dating, but don't tell Star I told you this.
 
-"She's a good friend to have."
+Yes, I am funny.
 
-"I also made friends with the local glider salespony, Glider Glue. I talk with him all the time about repairs, and buy quite a few parts from him. There's a lot of crossover with kites and gliders."
+Anyway, I had also made friends with the local glider salespony, Glider Glue. I talked with him all the time about repairs, and bought quite a few parts from him. There's a lot of crossover with kites and gliders.
 
-"I don't think I've met him. Glad to see there's more ponies in your field."
+Of course Pinkie introduced me to him. Why'd you ask?
 
-"I think I've met all your friends, but I don't think I've met your special somepony."
+After that I asked Star about her special somepony. She said she didn't have one.
 
-Starlight blushed a little. "Oh, I don't have a special somepony yet."
+I asked her why she wasn't dating one of her friends. I mostly did this to read her and get a feel for how she felt about each of them.
 
-"None of your friends take your fancy?"
+I saw the love she had for Maud, but there were no romantic feelings for her.
 
-"Well… hm. Maud is dating Mudbriar, and as much as I love her, I don't think our personalities would match romantically."
+I saw the love she had for Sunburst. It was similar to the love for a brother.
 
-Chrysalis could see into Starlight's heart. Her words were true. The love she had for Maud was great, but only as a friend.
+I saw the love she had for Trixie. It was a turbulent maelstrom of conflicting feelings; just sampling it gave me a touch of heartburn.
 
-"Sunburst is more like family to me. He's like the brother I never had."
+Star, is it fine to tell her what I saw for her?
 
-Her love for Sunburst was greater than Maud's, but as a family member.
+Her love for you was the greatest, but more out of a respect and admiration.
 
-"Trixie is, well, *Trixie*. As much as I love her, we fight way too often to be in a relationship."
-
-Trixie’s place in Starlight’s heart was a turbulent malestrom of conflicting feelings; just sampling it gave Chrysalis a touch of heartburn.
-
-"Then there's Twilight. I'm extremely grateful for what she's done for me, but she's more of a mentor to me." Starlight leaned forward, and whispered conspiratorially, "And, of course, she's already dating Pinkie Pie. But you didn’t hear that from me." She winked.
-
-Her love for Twilight was the greatest, but more out of a respect and admiration.
-
-Starlight's blush had entirely consumed her face. "Last would be you…"
-
-Sail blushed in return as Starlight stammered through her feelings.
-
-"I do uh… really like you… my feelings are complicated… I uh…"
+Last would be me, or Sail. Star stammered out her feelings awkwardly. It was cute.
 
 Her heart brimmed over with love. 
 
-"Do you have a special somepony?"
+She asked me if I had a special somepony or somepony I was interested in.
 
-Sail shook her head. 
+I told her I had somepony in mind, and tried to hint it was her.
 
-"Is there…" Starlight hesitated, scuffing a hoof along the ground. "you know, somepony you're interested in?"
-
-"Well, there is… but I've been trying to take it slow with y— her. I really like her, and I don't want to screw things up between us."
-
-"That makes sense." Starlight sighed. "I'm great at screwing things up."
-
-"Don't say that! You're an amazing pony, and my best friend! I really like you, Starlight."
-
-"Thank you. I really like you too."
-
-As they ate the rest of dinner, they smiled at each other like a couple of school-fillies.
+We ate the rest of out food blushing like school fillies and staring at each other.
 
 ***
 
