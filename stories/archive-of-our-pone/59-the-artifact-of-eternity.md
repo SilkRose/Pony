@@ -24,7 +24,7 @@ She shrugged to herself. The title was interesting admittedly. She didn't know i
 
 ***
 
-> <p align=”center”>Chapter 1: Adventure Through The Deep</p>
+> Chapter 1: Adventure Through The Deep
 >
 > A hoof crunched through the dense leaves, then another, and another, the air deep within the jungle hot and sticky to a suffocating extent. If drowning in air was any possibility, Rainbow Dash figured it would probably happen any second now. She released a heavy breath and raised a hoof to wipe a few beads of sweat that glittered on her forehead.
 
@@ -60,7 +60,7 @@ Rainbow stared at the book again. The quality of the writing, descriptions, and 
 
 Twilight nodded and trotted away. Rainbow gulped nervously. That was a bold-faced lie. She had just finished the first chapter. It was true, normally she'd be speeding through a third story by now, but this one was not only way longer, but way better written too. She opened her book back up.
 
-> <p align=”center”>Chapter 2: Know Thy Foe</p>
+> Chapter 2: Know Thy Foe
 >
 > Rainbow spared a moment to peek over the edge of the brush at the temple before slipping back down, making sure to stay back from the clearing surrounding it. It was barely a half a second to take in the sight, but she couldn't afford to risk any more with the tribes ponies guarding on all sides.
 >
@@ -82,7 +82,7 @@ Rainbow licked her lips absentmindedly and turned the page.
 
 Rainbow squeaked in excitement at the chapter cliffhanger and turned to the next page.
 
-> <p align=”center”>Chapter 8: Igniting The Fuse</p>
+> Chapter 8: Igniting The Fuse
 >
 > Rainbow whipped her head to glare at the familiar, painted pony in the shadows, her eyebrows furrowing in a rage-filled scowl.
 >
@@ -168,7 +168,7 @@ Rainbow rubbed her back. "Mysteries? Rarity, this is an *adventure* story!"
 
 Rainbow's ears perked up as she snatched the book out of Rarity's magic and flipped to the table of contents.
 
-> <p align=”center”>The Artifact of Eternity</p>
+> The Artifact of Eternity
 >
 > Chapter 1: Adventure Through The Deep
 >
