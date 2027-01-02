@@ -516,47 +516,33 @@ She asked me if I had a special somepony or somepony I was interested in.
 
 I told her I had somepony in mind, and tried to hint it was her.
 
-We ate the rest of out food blushing like school fillies and staring at each other.
+We ate the rest of our food blushing like school fillies and staring at each other.
 
 ***
 
-The first day of winter break again found Sail and Starlight flying kites together.
+On the first day of winter break Star and I were flying kites together.
 
-They'd spent the last few months getting closer and closer; now, they were practically dating, but neither had made the first move yet.
+We'd spent the last few months getting closer and closer; now, we were practically dating, but neither of us had made the first move yet.
 
-The chilly wind whipped through their warm winter clothes. Their kite-flying sessions had dwindled in the cold, but they returned at least once a week to spend time together.
+The cold reduced out flying sessions, but we still did it at least once a week.
 
-About halfway through their session, Starlight said, "I had something I wanted to ask you."
+About halfway through the session, Star said she had something she wanted to ask me.
 
-Sail looked at Starlight. "What's up?"
+She wanted me to move into your castle.
 
-"I want you to move into the castle."
+I thought this was perfect. So, obviously I said yes.
 
-"Really?" *Perfect.*
+Star practically tackled me with a hug when I said yes.
 
-"Yeah! I already talked with Twilight, and she's fine with it. There's so many empty rooms."
+I told her she as too cute. It had kind of just slipped out.
 
-"Are you sure you want me to move in with you?" Sail blushed. "I mean, in the same place?"
+I think this was the moment I first realized I loved her.
 
-Starlight nodded, her own cheeks rosy.
+Star offered to help me move, but I declined with how little possessions I owned.
 
-Sail smiled. "I'd love to."
+She was extremely excited for me to move in. I guess I was to.
 
-"Yay!" Starlight practically tackled Sail with a hug.
-
-Sail hugged back. "You're too cute." Chrysalis blinked. *Wait, did I mean to say that?*
-
-"Thank you. Do you need any help moving?"
-
-"No. I don't have much to move, really. I'll get ready to move in a few days. Thank you."
-
-"You're welcome."
-
-Starlight danced on the tips of her hooves. "I'm so thrilled you're moving in! It's going to be so nice having another pony there. Especially one I'm so… y'know. Close with."
-
-"I'm glad you're happy. It'll be a lot of fun being able to see my special somepony whenever I want."
-
-Sail found herself wrapped in another tight hug from Starlight. She hugged back.
+We pretty much hugged each other for the rest of the kite flying session.
 
 ***
 
